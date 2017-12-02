@@ -10,7 +10,8 @@ Controller -  A reconciliation loop that Drives ccurrent state to desired state
 Service - A set of pods that work together
 
 Architecture:
-### Kubernetes Master: Main controlling unit. It runs multiple components to manage cluster wide workload and directs communication across system.
+### Kubernetes
+Master: Main controlling unit. It runs multiple components to manage cluster wide workload and directs communication across system.
 
 ### Etcd - Data store, Configuration representing the overall state of the cluster at any point of time is stored in etcd.
 
