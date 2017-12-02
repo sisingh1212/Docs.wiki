@@ -5,3 +5,5 @@ DevOps is the set of concepts, practices, tools, and team organizational structu
 •Functional unit testing
 •System integration testing
 •Service and infrastructure monitoring
+
+
