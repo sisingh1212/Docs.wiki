@@ -24,4 +24,7 @@ use export to define a variable when u want it to exist in a new shell - export 
 bash -x script_name
 source a variable from another file use source or '.' such as -    . /bin/sid.sh
 example of source /etc/init.d/netconsole or functions
+Quoting:
+SIngle = '' - if you dont want to be interpreted - want to print something as is
 
+Want to print something with $ - put a backslash or put it in single quotes
