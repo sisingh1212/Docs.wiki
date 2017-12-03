@@ -28,3 +28,16 @@ Quoting:
 SIngle = '' - if you dont want to be interpreted - want to print something as is
 
 Want to print something with $ - put a backslash or put it in single quotes
+
+-z ---- i sused to check if a string is empty
+
+Passing argumnets:
+$# - number of arguments
+$@ - all arguments one by one
+$* - All arguments as a single string( used seldom)
+
+/etc/profile - used to start the settings at the login /startup
+~/bash_profile - when starting bash
+
+check /etc/init.d/netconsole to see usage of source or "."
+
