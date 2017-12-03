@@ -1,0 +1,27 @@
+go to 
+
+/etc/profile* 
+/etc/init.d/*
+
+man bash - very large
+help - list of all internal commands
+Which does not give any info about internal commands
+### /etc/profile - processed when opening a login shell
+~/.bash_profile - user specif rpofile
+
+
+
+### /etc/bashrc - processed when opening a bash shel
+
+Variables and parameters
+Arguments - ls -l /etc - 2 arguments
+Options - specific kind of argument --- "-l" is an option
+Parameters - 
+Variable - Uppercase - better
+w* static, argumnet to the scrpt, read
+use export to define a variable when u want it to exist in a new shell - export the variable to be available to subshells
+
+bash -x script_name
+source a variable from another file use source or '.' such as -    . /bin/sid.sh
+example of source /etc/init.d/netconsole or functions
+
