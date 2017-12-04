@@ -75,4 +75,21 @@ ${VAR:offset:length} - VAR value is not changed, just tweaks the output
 
 ### PATTERN MATCHING(28 of 151)
 
-asdad
+##PATTERN MATCHING
+^text - line starts with text
+text$ - line ends with text
+. matches any single character
+* matched 0 to infinite character
+\{2\} - matches exactly 2 of the previous character
+
+### cut:
+cut -f 2 -d : /etc/passwd |sort -n
+sort -n -k3 -t : /etc/passwd
+
+### sed
+stream editor
+sed -n -5p /etc/passwd
+sed -i s/hello/bye/g myfile
+sed -i -e '5d' myfile
+AWS from GS
+ 
