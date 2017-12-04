@@ -49,3 +49,20 @@ s=$(ls -al)
 mkdir sid.$(date +%y%d-%m)
 
 
+
+### Here Document -- 
+cat <<<Enf-of-document 
+asascas
+asdasdas
+###End-of-document
+If there is need to enter huge number of data or multiple lines of info we can use here:
+wc -l << INFO
+Hi Goo 
+Awesome
+INFO
+out put would be 3
+
+
+
+
+asdad
