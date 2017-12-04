@@ -62,6 +62,15 @@ Awesome
 INFO
 out put would be 3
 
+### SUBSTITUTION OPERATOR
+
+${VAR:-word} - outputs word , but VAR is not set to word
+
+${VAR:=word} -  outputs word , but VAR is set to word
+
+${VAR:?message} -  outputs message
+
+${VAR:offset:length} - VAR value is not changed, just tweaks the output
 
 
 
