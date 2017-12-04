@@ -30,6 +30,7 @@ SIngle = '' - if you dont want to be interpreted - want to print something as is
 Want to print something with $ - put a backslash or put it in single quotes
 STRING Verification
 -z ---- i sused to check if a string is empty
+
 [[]] - check specific pattern
 Passing argumnets:
 $# - number of arguments
