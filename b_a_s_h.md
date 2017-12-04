@@ -41,3 +41,8 @@ $* - All arguments as a single string( used seldom)
 
 check /etc/init.d/netconsole to see usage of source or "."
 
+open a commnd in  new terminal - gnome terminal -e "command"
+
+command substitution:
+s=$(ls -al)
+mkdir sid.$(date +%y%d-%m)
