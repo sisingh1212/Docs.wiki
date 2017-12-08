@@ -92,4 +92,26 @@ sed -n -5p /etc/passwd
 sed -i s/hello/bye/g myfile
 sed -i -e '5d' myfile
 AWS from GS
+
+###Good use of select for menu see this always prompting command
+while true
+do
+        select TASK in 'Change password' 'run as sudo' 'exit'
+        do
+                case $s in
+                        1) TASK=passwd;;
+                        2) TASK="sudo su ";;
+                        3) TASK=exit;;
+                esac
+        echo "Hello"
+        sleep 1
+        COUNT=$(($COUNT+1))
+        echo $COUNT
+        if [ "$COUNT" == "4" ]
+        then
+                $TASK
+use :set list or set no list
+bash -x scriptname to see or deubug
+
+
  
