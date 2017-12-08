@@ -115,5 +115,6 @@ use :set list or set no list
 + executing line
 ++ subshell
 notihng - output
+### Good example of script for functions -  /etc/init.d/functions 
 
  
