@@ -116,5 +116,6 @@ use :set list or set no list
 ++ subshell
 notihng - output
 ### Good example of script for functions -  /etc/init.d/functions 
+###Read one init script daily
 
  
