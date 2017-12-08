@@ -111,7 +111,9 @@ do
         then
                 $TASK
 use :set list or set no list
-bash -x scriptname to see or deubug
-
+###bash -x scriptname to see or deubug
++ executing line
+++ subshell
+notihng - output
 
  
