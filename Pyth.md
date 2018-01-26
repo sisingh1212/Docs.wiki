@@ -32,3 +32,45 @@ Python is fun!
 Combiing lists using extend and +
 
 `http://python101.pythonlibrary.org/chapter3_lists_dicts.html`
+
+
+***
+
+### Dictionary
+Hash table or hash mapping
+my_dict={}
+dicti=dict()
+my_dict={"one":1,"two":2}
+to find some key in a dictionary or not -  "one" in my_dict  output is true
+
+also
+
+my_dicti.keys() >> one, two and will be a list
+
+***
+
+
+### COnditional statement
+if
+if else
+if elif else
+
+***
+
+Newline character - n, tab character - t
+use "\" to nullify the effects
+
+***
+
+if __name__=="__main"  this statement tells python to run the following code if and only if the program is run as a standalone file
+
+***
+
+Beauty of Break and Continue - 
+WHILE -they always take you to the start of while/for loop
+Break - to abort no execution after that come out of the loop
+Continue - To Skip that flow and go to the start of the loop
+ 
+
+***
+
