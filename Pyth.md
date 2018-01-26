@@ -85,4 +85,13 @@ Python comes with lots of pre-made code baked in. These pieces of code are known
 ***
 *args and **kwargs
 You can also set up functions to accept any number of arguments or keyword arguments by using a special syntax. To get infinite arguments, use *args and for infinite keyword arguments, use **kwargs.
+
+def learn(*sid, **sidd):
+	print(sid)
+	print(sidd)
+	for key, value in sidd.items():
+		print "The value of {} is {}".format(key, value)
+
+
+learn(2,4,5,'b',9,8,b=10)
 ***
