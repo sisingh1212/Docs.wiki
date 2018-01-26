@@ -95,3 +95,18 @@ def learn(*sid, **sidd):
 
 learn(2,4,5,'b',9,8,b=10)
 ***
+import logging
+from mullas import mulla
+from logging.handlers import RotatingFileHandler
+LOG_FILENAME='samplee.log'
+logger=logging.getLogger("sample")
+logger.setLevel(logging.DEBUG)
+fh=RotatingFileHandler(LOG_FILENAME, maxBytes=2000, backupCount=5)
+frmtr=logging.Formatter('%(asctime)s-%(levelname)s-%(message)s')
+fh.setFormatter(frmtr)
+logger.addHandler(fh)
+
+a=8
+logger.debug("set value of 'a' as %i" % (a))
+mulla(a)
+logger.info("multiply done")
