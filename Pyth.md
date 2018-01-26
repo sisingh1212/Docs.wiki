@@ -73,4 +73,16 @@ Continue - To Skip that flow and go to the start of the loop
  
 
 ***
+List comprehension
+Dict comprehension
+>>> my_dict = {1:"dog", 2:"cat", 3:"hamster"}
+>>> print( {value:key for key, value in my_dict.items()} )
+{'hamster': 3, 'dog': 1, 'cat': 2}
 
+***
+Python comes with lots of pre-made code baked in. These pieces of code are known as modules and packages
+
+***
+*args and **kwargs
+You can also set up functions to accept any number of arguments or keyword arguments by using a special syntax. To get infinite arguments, use *args and for infinite keyword arguments, use **kwargs.
+***
