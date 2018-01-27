@@ -110,3 +110,11 @@ a=8
 logger.debug("set value of 'a' as %i" % (a))
 mulla(a)
 logger.info("multiply done")
+
+***
+
+Substitution
+>>> print("This is {0}".format(good)
+... )
+This is ssss
+>>> 
