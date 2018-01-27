@@ -1,3 +1,4 @@
+http://python-packaging.readthedocs.io/en/latest/dependencies.html
 .gitignore 
 
 /gitattributes 
