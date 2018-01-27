@@ -37,3 +37,4 @@ Example
 
 reference:
 https://github.com/softwaresaved/build_and_test_examples/blob/master/travis/HelloWorld.md
+https://docs.travis-ci.com/user/for-beginners/
