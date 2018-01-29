@@ -1,4 +1,10 @@
-  cat id_rsa.pub 
+git checkout Check
+this is used to switch branch on local git repo
+
+Additionaly `git status` shows that which branch you are actually at a particular point of time
+  
+
+cat id_rsa.pub 
 
     git clone git@github.com:si****/****.git
 
