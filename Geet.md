@@ -1,0 +1,79 @@
+  cat id_rsa.pub 
+    git clone git@github.com:si****/****.git
+    ls
+    cd ****/
+    ls
+    cd ..
+    ls
+    cp id_rsa ~
+    pwd
+    cp id_rsa /home/si/gittest/
+    cd /home/sin/gittest/
+    ls
+    git clone git@github.com:si****/****.git
+    ls
+    cd ****/
+    ls
+    git status
+    touch check
+    git status
+    git add .
+    git status
+    git commit m adding a check file
+   git commit m "adding a check file"
+   git config global user.name "Si"
+   git config global user.email "sis*******@8888
+  git commit amend author='Si <sisi**@***com>'
+   git status
+   git remote add origin https://github.com/si****/****
+   git branch
+   git branch a
+   git branch r
+   git remote v
+   git push origin master
+   git push origin check
+   git remote add origin https://github.com/si****/****/tree/Check
+   git push origin check
+   touch check
+   git add .
+   got commit m "New check"
+   git commit m "New check"
+   git push origin check
+   git status
+   git remote v
+   cd ..
+   mkdir si
+   cd si/
+   git clone git@github.com:si****/****.git
+   ls
+   cd ****/
+   ls
+   touch si
+   git status
+   git add .
+ * git 
+   git status
+   git push origin check
+   git checkout
+   git branch a
+   git checkout Check
+   git pust remote Check
+   git push remote Check
+   git push origin Check
+   ls
+   touch test_file
+   git status
+   git add .
+   git commit m "Adding test_file"
+   git push origin Check
+   touch new
+   git add .
+   git commit m "adding a new file"
+   git push origin Check
+   vi new 
+   git status
+   git add .
+   git commit m "Edited new file"
+   git push origin Check
+   cat new 
+   git pull
