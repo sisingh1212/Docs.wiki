@@ -1,9 +1,9 @@
 git checkout Check
 this is used to switch branch on local git repo
-
+http://www.ndpsoftware.com/git-cheatsheet.html#loc=workspace
 you can also try git checkout -b "name of new branch" >> This will create a new branch with contents of the branch from where you are currently on
 
-
+git checkout -b new-branch existing-branch >> to create  a  new branch with contents of branch of your choice
 
 Additionaly `git status` shows that which branch you are actually at a particular point of time
   
