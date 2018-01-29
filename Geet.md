@@ -1,22 +1,31 @@
   cat id_rsa.pub 
+
     git clone git@github.com:si****/****.git
+
     ls
+
     cd ****/
+
     ls
     cd ..
+
     ls
     cp id_rsa ~
     pwd
     cp id_rsa /home/si/gittest/
     cd /home/sin/gittest/
     ls
+
     git clone git@github.com:si****/****.git
     ls
     cd ****/
     ls
+
     git status
     touch check
-    git status
+    
+git status
+
     git add .
     git status
     git commit m adding a check file
