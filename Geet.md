@@ -96,3 +96,7 @@ git status
    git push origin Check
    cat new 
    git pull
+
+***
+Add another remote repo and its branch
+git remote add upstream git@github.ibm.com:cloud-operations/occ-bot.git you can specify branch here
