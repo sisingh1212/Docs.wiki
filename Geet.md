@@ -115,3 +115,9 @@ git checkout  upstream/master
 git merge  upstream/master 
 git checkout  master 
 git merge  upstream/master 
+
+
+
+***
+
+https://2buntu.com/articles/1459/keeping-your-forked-repo-synced-with-the-upstream-source/
