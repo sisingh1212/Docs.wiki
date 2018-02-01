@@ -100,3 +100,18 @@ git status
 ***
 Add another remote repo and its branch
 git remote add upstream git@github.ibm.com:cloud-operations/occ-bot.git you can specify branch here
+
+
+***
+
+
+git remote add upstream git@github.com:lo/nabo.git 
+
+git remote -v 
+git fetch upstream 
+git checkout "upstream/nabo" 
+git checkout upstream/nabo 
+git checkout  upstream/master 
+git merge  upstream/master 
+git checkout  master 
+git merge  upstream/master 
