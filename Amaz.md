@@ -1,1 +1,188 @@
 Details
+
+VPC
+
+
+Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
+
+Complerre control pver your Virtual networking environemnt
+1 vPC > 1 Regio > multiple As
+VPC is free, VPN connection si charged as well as NAT gateways'
+
+Advances security features
+
+
+New VPC - 
+
+Specify range IPv4 addresses in form of Classless Inter domain routing - 10.0.0.0/16
+1 VPV >> 1 CIDR block
+Allowed block size - /16 netmask and /28 netmask
+16 to 65536 IN address
+Single IPv6 CIDR block with an exiting VPC
+CIDR used a fixed prefix length of /56
+cannot choosed the range of addresses
+assigns block to your VPC from their pool of IPv6 IP adress
+
+Subnet - Range of IP address for your VPC
+Subnet must reside within one AZ
+subnet cannnot span AZ
+subnet first 4 and last IP address in each subnet CIDR block are not alloweds  to be used
+Must be assocaited with a route table
+Newly created subnets are automatically associated with the main route table
+
+
+Internet Gateways
+
+Horizontally scaled, redundant and HA VPC components
+No availbility risks or BW constraints on your neytwork traffic imposed
+Max 1 IGW /VPC
+
+
+Network ACLs - act as a firewall for assocaited subnets
+SEcuirty grp - Act as firewall for assocated EC@ instances
+
+ACLS -  act as a firewall for associated subnets controllign both inbound and outboud traffic at subnet evel
+Default ACl is created as part of your VPC
+! Subnet is assocaited with 1 ACL
+
+1 NACL should be assocation with 1 or more sunets
+however 1 subnet is associated with only one NACL
+NACL - Stateless
+
+******************************************************************************************************************************************************************************************************************************************************************************************************************
+******************************************************************************************************************************************************************************************************************************************************************************************************************
+
+AWS administration
+
+Security and access management
+
+Security is core requirement of any application(on-premise/cloud)
+Fundamental service that protects your applications and data from a variety of cyber-attacks, security breaches, accidental or deliberate data deletions, theft and much more.
+
+AWS infrastructure is certified against:
+SOC1,2,3
+HIPAA
+ISO27001
+FISMA, DIACAP and FedRAMP 
+
+###IAM
+Identifty and access amnagement - Web service to provide secure access control mechanisms for all AWS services.
+Login to AWS management console > Security , Identity and compliance
+Navigation pane on the left and main dashboard at the right
+We can only assign 2 policies per group
+
+### Amazon EC2 and Amazon Elastic Block store
+
+EC2 - Primary web service that provides compute capacity in the cloud.
+
+Compute refers to the computational power required to fulfill your workload
+
+concept of launchin ginstance in AWS:
+Amount of virtual h/w
+Software loaded on the instance
+the two dimensions of  the instance is controlled by instance type and AMI
+Enhanced networking reduces the impact of virtualization on network performance by enabling a capability called Single Root I/O Virtualization (SR-IOV)
+
+
+Bootstrapping
+Providing Code to be run on the instance at launch
+
+
+###ELB - Elastic block storage
+While instance store economical way to fullfill appropriate workloads; there limited persistence make it ill suited for  many other workloads
+
+For workloads requiring more durable block storage AWS provides ELB - Elastic Block store
+https://www.druva.com/blog/object-storage-versus-block-storage-understanding-technology-differences/
+
+
+
+###DB and AWS
+In a pefect well architected system, the data base system will need to meet performance demands, availability needs and recoverability characteritics of a system
+
+
+Database systems and engines can be grouped into two major categories;
+Relational DBs - MySQL, Postgress, SQL Server, Oracle
+Unique number - Primary key
+
+Database columns contains a specfic attribute of the record
+
+Rel DB can be categorized as Online transaction processing, and Online Analytical processing
+
+Non relational( No SQL ) DBs
+
+***
+Route 53
+internet namespaces
+au, uk,com,gov
+
+
+
+Name server that loads entire zone is authoritative  to that zone as route 53
+
+
+Resolvers - client half of DNS client server system
+
+Resolvers take applications request for data in DNS and transalte them into dns queries
+Resolver then awaits for response
+It may retranmits the query after timeout 
+It may fallback to querying a different name serer or different nming service entirely
+
+Reolution is a process by which resolvers and name servers ooperate to locate dta stored in DNS
+
+
+resource records
+units of data stored in the DNS nsamespace
+in DNS message theyh have binary formay
+in zone data file textual format
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
