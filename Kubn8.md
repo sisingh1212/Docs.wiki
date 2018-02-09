@@ -40,38 +40,38 @@ K8
 Namespaces in kubernetes 
 
 
-kubectl get ns
+`kubectl get ns`
 
 Describe the name space: 
 
-kubectl describe ns auth
+`kubectl describe ns auth`
 
 list namespaced objects such as our pod podintest, run following command as 
 
-kubectl get pods --namespace=namespace_name
+`kubectl get pods --namespace=namespace_name`
 
 Create  
 
-kubectl create -f https://raw.githubusercontent.com/mhausenblas/kbe/master/specs/ns/ns.yaml
-namespace "test" created
+`kubectl create -f https://raw.githubusercontent.com/mhausenblas/kbe/master/specs/ns/ns.yaml`
+`namespace "test" created`
 
 launch 
               
 
-kubectl create --namespace=test -f https://raw.githubusercontent.com/mhausenblas/kbe/master/specs/ns/pod.yaml
+`kubectl create --namespace=test -f https://raw.githubusercontent.com/mhausenblas/kbe/master/specs/ns/pod.yaml`
 
 
 PODs are collection of containers sharing network and namespaces and is basic unit of kubernetes.
 
 ### PODs
-kubectl get pods
+`kubectl get pods`
 
 
 ### Labels 
 
 Labels are a mechanism you use to organize Kubernetes objects
 
-kubectl get pods --show-label
+`kubectl get pods --show-label`
 
 ### Replication controller is supervisor of long running pods 
 
@@ -83,11 +83,11 @@ A deployment is a supervisor for pods and replica sets, giving you fine-grained 
 ### Services 
 A service is an abstraction for pods, providing a stable, virtual IP (VIP) address. While pods may come and go, services allow clients to reliably connect to the containers running in the pods, using the VIP. The virtual in VIP means it’s not an actual IP address connected to a network interface but its purpose is purely to forward traffic to one or more pods. Keeping the mapping between the VIP and the pods up-to-date is the job of kube-proxy, a process that runs on every node, which queries the API server to learn about new services in the cluster.
 
-kubectl get svc 
+`kubectl get svc `
 
 
 ***
 logs:
 
- kubectl logs pods -n name_space_name
+` kubectl logs pods -n name_space_name`
 
