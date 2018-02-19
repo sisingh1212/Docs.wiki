@@ -22,11 +22,11 @@ Logical volume
 * Volumes attach to one instance at a time
 * Many volumes can attach to an instance
 * separate boot volume from the data volume  
+*  EBS (each block)volume is replicated within the same avilability zone.  
+* paying for storage not for replicated data
+* 99.999 SA
+* 0.1% to .2 % AFR
 
-# EBS (each block)volume is replicated within the same avilability zone.  
-paying or storage not for replicated data
-99.999 SA
-0.1% to .2 % AFR
 # EBS snapshot
 point in time b/ks of data on your volumes which are stored in S3( regional service) and hads a greated magnitude with 11 9 durability.  
 Snapshot works -- first time u take a snapshot - copy every modified block on your volume to S3, any subsequent snapshots in same volume is going to be incremental  
@@ -42,5 +42,6 @@ Enabled by default - c4, d2, , m4, p2 and x1
 can b enabled at instance launch or later
 Not an option for top end of c3, r3, i2 8xl 's (10 Gbps instance types)
 
-# Encryption - its a chek box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted
+# Encryption -   
+its a chek box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted
 
