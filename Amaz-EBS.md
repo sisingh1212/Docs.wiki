@@ -45,3 +45,11 @@ Not an option for top end of c3, r3, i2 8xl 's (10 Gbps instance types)
 # Encryption -   
 its a chek box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted
 
+# SSD(parallel)  and HDD (sequential)
+#SSD
+* gp2  - general purpose SSD
+* io1   - Provisioned IOPS
+
+#HDD 
+st1 - Throughput optimized  
+sc1 - cold HDD
