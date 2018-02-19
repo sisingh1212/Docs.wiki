@@ -1,6 +1,9 @@
-# Block storage- OS interacts with device at byte level and transfers data fixed size block - AMAZ EBS  
-# File storage - Ama Elastic file system - instead of byte level, now you are talking file system semantics(NFS)  
-# Object storage - Amazon S3/Glacier - Application is actually talking with restful interface, http, to web service where you are storing objects, using API  
+# Block storage-  
+ OS interacts with device at byte level and transfers data fixed size block - AMAZ EBS  
+# File storage -   
+Ama Elastic file system - instead of byte level, now you are talking file system semantics(NFS)  
+# Object storage -   
+Amazon S3/Glacier - Application is actually talking with restful interface, http, to web service where you are storing objects, using API  
 
 
 # AWS block storage offering - 
@@ -8,12 +11,12 @@
 * EBS SSD Backed volumes
 * EBS HDD backed volumes
 
-# EBS -   
+# EBS -     
 Block storage as a service with api call u are able to configure set amount of volume block with certain performnce characteristics and attach to EC2 instances
 
-Massive distributed systems  
-Logical volume
-# EBS specific to a AZ - Vol and instance must be in same AZ
+Massive distributed systems    
+Logical volume  
+# EBS specific to a AZ -   Vol and instance must be in same AZ
 # Volumes attach to one instance at a time
 Many volumes can attach to an instance
 separate boot volume from the data volume  
