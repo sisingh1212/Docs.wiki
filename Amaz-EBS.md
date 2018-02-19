@@ -15,11 +15,13 @@ Amazon S3/Glacier - Application is actually talking with restful interface, http
 Block storage as a service with api call u are able to configure set amount of volume block with certain performnce characteristics and attach to EC2 instances
 
 Massive distributed systems    
-Logical volume  
-# EBS specific to a AZ -   Vol and instance must be in same AZ
-# Volumes attach to one instance at a time
-Many volumes can attach to an instance
-separate boot volume from the data volume  
+Logical volume 
+
+# EBS characteristics   
+* EBS specific to a AZ -  Vol and instance must be in same AZ
+* Volumes attach to one instance at a time
+* Many volumes can attach to an instance
+* separate boot volume from the data volume  
 
 # EBS (each block)volume is replicated within the same avilability zone.  
 paying or storage not for replicated data
