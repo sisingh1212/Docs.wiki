@@ -55,12 +55,11 @@ use case of using dict in a code is
 - fetching keys: for k in dict:  
           print k   
 
-keys+values: for k, v in dict.items():\ 
-                  print k,v \
-values: for v in dict.values():\ 
-            print v \
-values based on key: \
-`a=dict['a'] \
+- keys+values: for k, v in dict.items():  
+                  print k,v   
+- values: for v in dict.values():  
+            print v   
+- values based on key: a=dict['a'] 
  
 get the value of a key (if key does not exists , this returns none) 
 dict.get('a') 
