@@ -48,7 +48,7 @@ to find some key in a dictionary or not -  "one" in my_dict  output is true
 also
 
 my_dicti.keys() >> one, two and will be a list
-` use case of using dict in a code is - fetching 
+use case of using dict in a code is - fetching 
 keys: for k in dict: 
           print k 
 keys+values: for k, v in dict.items(): 
