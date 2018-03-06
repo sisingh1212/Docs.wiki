@@ -29,7 +29,7 @@ Python is fun!
 
 ***
 ### List 
-Combiing lists using extend and +
+Combining lists using extend and +
 
 `http://python101.pythonlibrary.org/chapter3_lists_dicts.html`
 
@@ -51,9 +51,9 @@ also
 
 my_dicti.keys() >> one, two and will be a list
 
-use case of using dict in a code is \
-- fetching keys: for k in dict:\
-          print k \
+use case of using dict in a code is 
+- fetching keys: for k in dict:  
+          print k   
 
 keys+values: for k, v in dict.items():\ 
                   print k,v \
