@@ -52,8 +52,8 @@ also
 my_dicti.keys() >> one, two and will be a list
 
 use case of using dict in a code is - fetching 
-keys: for k in dict: 
-          print k 
+keys: for k in dict:\
+          print k \
 keys+values: for k, v in dict.items(): 
                   print k,v 
 values: for v in dict.values(): 
