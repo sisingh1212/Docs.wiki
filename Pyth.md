@@ -41,12 +41,25 @@ Hash table or hash mapping
 my_dict={}
 dicti=dict()
 my_dict={"one":1,"two":2}
+or
+my_dict=dict(one=1, two=2)
 to find some key in a dictionary or not -  "one" in my_dict  output is true
 
 also
 
 my_dicti.keys() >> one, two and will be a list
+` use case of using dict in a code is - fetching 
+keys: for k in dict:
+          print k
+keys+values: for k, v in dict.items():
+                  print k,v
+values: for v in dict.values():
+            print v
+values based on key:
+`a=dict['a']
 
+get the value of a key (if key does not exists , this returns none)
+dict.get('a')
 ***
 
 
