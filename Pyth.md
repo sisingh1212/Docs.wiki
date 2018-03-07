@@ -63,7 +63,8 @@ use case of using dict in a code is
  
 get the value of a key (if key does not exists , this returns none) 
 dict.get('a') 
-`
+`  
+ printing/fetching value from dict and passing as per the keys associated : print ('{a}::: {h}'.format(**d))
 ***
 
 
