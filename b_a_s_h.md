@@ -1,3 +1,5 @@
+
+***
 go to 
 
 /etc/profile* 
@@ -123,3 +125,13 @@ netstat -tulpn
 ### nslookup - Query DN lookup name
 ### telnet - communicate with other hostnames
 ### traceroute - Internediary nodes packet is trasferring from host to destination
+
+***
+### Adding deleting users
+adduser 
+ 
+userdel -r user_name 
+
+visudo and make same setting for the new user for user privilege specification
+ 
+***
