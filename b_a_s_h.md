@@ -118,4 +118,8 @@ notihng - output
 ### Good example of script for functions -  /etc/init.d/functions 
 ###Read one init script daily
 
- 
+### Check open ports on linux machines - Network connectiona d routing tables, sockets
+netstat -tulpn
+### nslookup - Query DN lookup name
+### telnet - communicate with other hostnames
+### traceroute - Internediary nodes packet is trasferring from host to destination
