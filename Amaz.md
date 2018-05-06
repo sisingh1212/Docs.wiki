@@ -9,6 +9,9 @@ Complerre control pver your Virtual networking environemnt
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
 
+****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
+
+****Private Subnets**** -  These subnets are used buy resources that need not be connected to internet or which you want to protect from internet
 Advances security features
 
 
