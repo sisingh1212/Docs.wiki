@@ -16,6 +16,8 @@ VPC is free, VPN connection si charged as well as NAT gateways'
 
 ****Internet Gateway****  IG is horizontally scaled, redundant , highly available component of VPC, it allows AWS resources under the VPC to connect to the internet 
 
+****Route Tables**** RT contains set of rules, called routes which are used to determine where network traffic is directed 
+
 Advances security features 
 
 New VPC - 
