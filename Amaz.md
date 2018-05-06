@@ -18,6 +18,9 @@ https://www.youtube.com/watch?annotation_id=annotation_1308360029&feature=iv&src
 ****Internet Gateway****  IG is horizontally scaled, redundant , highly available component of VPC, it allows AWS resources under the VPC to connect to the internet 
 
 ****Route Tables**** RT contains set of rules, called routes which are used to determine where network traffic is directed 
+Each subnet in your  vpc ****must be associated with a route table****; table controls routing for the subnet. 
+A subnet can only be assocaited with one route table at a time, but the multiple subnets can be associated with the same route table. 
+
 
 Advances security features 
 
