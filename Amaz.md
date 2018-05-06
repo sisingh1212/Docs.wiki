@@ -4,7 +4,7 @@ VPC
 
 
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
-
+Enables to launch AWS resources into virtual network that you have defined
 Complerre control pver your Virtual networking environemnt
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
