@@ -44,6 +44,12 @@ NACL is placed between route table and subnet
 
 https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Security.html#VPC_Security_Comparison 
 
+****NACL Rules****
+* Each subnet in your VPC must be assocaited with an ACL
+* Subnet associated with only one ACL, but one ACL can be assocaited with multiple subnets
+* ACL consists of number rules which are evaluated in order, starting with the lowest
+* ACLs are stateless; responses to allowed inbound traffic are subject to the rules for outbound traffic 
+
 Advances security features 
 
 New VPC - 
