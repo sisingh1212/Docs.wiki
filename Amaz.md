@@ -11,9 +11,12 @@ VPC is free, VPN connection si charged as well as NAT gateways'
 
 ****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
 
-****Private Subnets**** -  These subnets are used buy resources that need not be connected to internet or which you want to protect from internet
-Advances security features
+****Private Subnets**** -  These subnets are used buy resources that need not be connected to internet or which you want to protect from internet 
 
+
+****Internet Gateway****  IG is horizontally scaled, redundant , highly available component of VPC, it allows AWS resources under the VPC to connect to the internet 
+
+Advances security features 
 
 New VPC - 
 
