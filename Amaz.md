@@ -50,6 +50,12 @@ https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Security.html#VPC_Sec
 * ACL consists of number rules which are evaluated in order, starting with the lowest
 * ACLs are stateless; responses to allowed inbound traffic are subject to the rules for outbound traffic 
 
+5 VPC /region
+200 subnets per VPC
+500 riutetables per vpc
+500 SG per vpc
+50 in/outboud per vpc
+
 Advances security features 
 
 New VPC - 
