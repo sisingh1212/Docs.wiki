@@ -21,6 +21,17 @@ https://www.youtube.com/watch?annotation_id=annotation_1308360029&feature=iv&src
 Each subnet in your  vpc ****must be associated with a route table****; table controls routing for the subnet. 
 A subnet can only be assocaited with one route table at a time, but the multiple subnets can be associated with the same route table. 
 
+****NAT**** NAT devices enables instances in a private subnet to connect to the internet or other AWS services, but prevents the internet from initiating connections with the instances 
+AWS provides 2 kind of NAT services - NAT gateway and NAT instance 
+****NAT Gateway**** Must be launched in Public subnet 
+
+****NAT instance 
+
+****In nutshell - three kinds ==ds of services - No internet whatsoever, both way in and out - Internet gateway or NAT one way traffic 
+
+****Security Groups **** ACts as a virtual firewall that controls the traffic for one or more instance. You add rules to each SG group that allow traffic to or from its associated instances. 
+SG control what can and cannot access our instances that reside in the VPC.  
+* 
 
 Advances security features 
 
