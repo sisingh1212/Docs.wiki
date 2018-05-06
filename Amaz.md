@@ -29,9 +29,16 @@ AWS provides 2 kind of NAT services - NAT gateway and NAT instance
 
 ****In nutshell - three kinds ==ds of services - No internet whatsoever, both way in and out - Internet gateway or NAT one way traffic 
 
-****Security Groups **** ACts as a virtual firewall that controls the traffic for one or more instance. You add rules to each SG group that allow traffic to or from its associated instances. 
+****Security Groups**** ACts as a virtual firewall that controls the traffic for one or more instance. You add rules to each SG group that allow traffic to or from its associated instances. 
 SG control what can and cannot access our instances that reside in the VPC.  
-* 
+* By default SG all all outbound traffic
+* Security groups are always permissive
+* Security groups are stateful
+* Modify rules at any time and rules are applied immediately 
+
+
+****NACL**** Optional layer of security for VPC that acts as a firewall for controlling traffic in and out of one or more subnets. 
+NACL is placed between route table and subnet 
 
 Advances security features 
 
