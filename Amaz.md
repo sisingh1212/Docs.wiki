@@ -54,7 +54,12 @@ https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Security.html#VPC_Sec
 200 subnets per VPC
 500 riutetables per vpc
 500 SG per vpc
-50 in/outboud per vpc
+50 in/outboud per vpc 
+
+SG >> Whitelist
+NACLs >> Blacklist 
+
+
 
 Advances security features 
 
