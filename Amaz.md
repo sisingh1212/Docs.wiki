@@ -185,8 +185,37 @@ Reolution is a process by which resolvers and name servers ooperate to locate dt
 resource records
 units of data stored in the DNS nsamespace
 in DNS message theyh have binary formay
-in zone data file textual format
+in zone data file textual format 
 
+
+***
+
+List of services you should know.
+
+Identity and access management -AWS Identity and Access Management
+EC2 -What Is Amazon EC2?
+EC2 container service-What is Amazon EC2 Container Service?
+Lambda-What Is AWS Lambda?
+Elastic Bean stalk-What Is AWS Elastic Beanstalk?
+Virtual private cloud-What is Amazon VPC?
+S3 storage-What Is Amazon S3?
+Relational database service-What Is Amazon Relational Database Service (Amazon RDS)?
+Dynamo DB-What Is Amazon DynamoDB?
+Elasti Cache-Step 1: Create an ElastiCache Redis Cluster
+Redshift-Amazon Redshift – Data Warehouse Solution – AWS
+Simple Mail service-Amazon Simple Email Service (SES) - Cloud Email Sending Service
+Simple Queue service-What is Amazon Simple Queue Service?
+Simple Notification service-Amazon SNS — Pub/Sub Messaging and Mobile Notifications Service - AWS
+Simple workflow service-Amazon Simple Workflow Service
+Cloud watch-Amazon CloudWatch - Cloud & Network Monitoring Services
+Cloud trail-Logging Amazon CloudWatch API Calls in AWS CloudTrail
+Cloud formation-AWS CloudFormation - Infrastructure as Code & AWS Resource Provisioning
+Opswork-AWS OpsWorks – Configuration Management
+Route 53-Managed Cloud DNS - Domain Name System - Amazon Route 53 | AWS
+Cloud front-What Is Amazon CloudFront?
+AWS Import/Export-What Is AWS Import/Export?
+Storage Gateway-AWS Storage Gateway – Hybrid Cloud Storage – Amazon Web Services (AWS)
+Read each of these services FAQ from the below link.
 
 
 
@@ -222,19 +251,4 @@ in zone data file textual format
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+***
