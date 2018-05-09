@@ -192,29 +192,51 @@ in zone data file textual format
 
 List of services you should know.
 
-Identity and access management -AWS Identity and Access Management
-EC2 -What Is Amazon EC2?
-EC2 container service-What is Amazon EC2 Container Service?
-Lambda-What Is AWS Lambda?
-Elastic Bean stalk-What Is AWS Elastic Beanstalk?
-Virtual private cloud-What is Amazon VPC?
-S3 storage-What Is Amazon S3?
-Relational database service-What Is Amazon Relational Database Service (Amazon RDS)?
-Dynamo DB-What Is Amazon DynamoDB?
-Elasti Cache-Step 1: Create an ElastiCache Redis Cluster
-Redshift-Amazon Redshift – Data Warehouse Solution – AWS
-Simple Mail service-Amazon Simple Email Service (SES) - Cloud Email Sending Service
-Simple Queue service-What is Amazon Simple Queue Service?
-Simple Notification service-Amazon SNS — Pub/Sub Messaging and Mobile Notifications Service - AWS
-Simple workflow service-Amazon Simple Workflow Service
-Cloud watch-Amazon CloudWatch - Cloud & Network Monitoring Services
-Cloud trail-Logging Amazon CloudWatch API Calls in AWS CloudTrail
-Cloud formation-AWS CloudFormation - Infrastructure as Code & AWS Resource Provisioning
-Opswork-AWS OpsWorks – Configuration Management
-Route 53-Managed Cloud DNS - Domain Name System - Amazon Route 53 | AWS
-Cloud front-What Is Amazon CloudFront?
-AWS Import/Export-What Is AWS Import/Export?
-Storage Gateway-AWS Storage Gateway – Hybrid Cloud Storage – Amazon Web Services (AWS)
+Identity and access management -[AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) 
+
+EC2 -[What Is Amazon EC2?](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) 
+
+EC2 container service-[What is Amazon EC2 Container Service?](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) 
+
+Lambda-[What Is AWS Lambda?](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) 
+
+Elastic Bean stalk-[What Is AWS Elastic Beanstalk?](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) 
+
+Virtual private cloud-[What is Amazon VPC?](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html) 
+
+S3 storage-[What Is Amazon S3?](https://docs.aws.amazon.com/AmazonS3/latest/dev/Welcome.html) 
+
+Relational database service-[What Is Amazon Relational Database Service (Amazon RDS)?](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+Dynamo DB-[What Is Amazon DynamoDB?](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) 
+
+Elasti Cache-[Step 1: Create an ElastiCache Redis Cluster](https://docs.aws.amazon.com/opsworks/latest/userguide/other-services-redis-cluster.html) 
+
+Redshift-[Amazon Redshift – Data Warehouse Solution – AWS](https://aws.amazon.com/redshift/) 
+
+Simple Mail service-[Amazon Simple Email Service (SES) - Cloud Email Sending Service](https://aws.amazon.com/ses/) 
+
+Simple Queue service-[What is Amazon Simple Queue Service?](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html) 
+
+Simple Notification service-[Amazon SNS — Pub/Sub Messaging and Mobile Notifications Service - AWS](https://aws.amazon.com/sns/) 
+
+Simple workflow service-[Amazon Simple Workflow Service](https://docs.aws.amazon.com/amazonswf/latest/apireference/Welcome.html) 
+
+Cloud watch-Amazon CloudWatch - [Cloud & Network Monitoring Services](https://aws.amazon.com/cloudwatch/) 
+
+Cloud trail-[Logging Amazon CloudWatch API Calls in AWS CloudTrail](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/logging_cw_api_calls.html) 
+
+Cloud formation-[AWS CloudFormation - Infrastructure as Code & AWS Resource Provisioning](https://aws.amazon.com/cloudformation/) 
+
+Opswork-AWS OpsWorks – [Configuration Management](https://aws.amazon.com/opsworks/) 
+
+Route 53-Managed Cloud DNS - [Domain Name System - Amazon Route 53 | AWS](https://aws.amazon.com/route53/) 
+
+Cloud front-[What Is Amazon CloudFront?](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) 
+
+AWS Import/Export-[What Is AWS Import/Export?](https://docs.aws.amazon.com/AWSImportExport/latest/DG/whatisdisk.html) 
+
+Storage Gateway-AWS Storage Gateway – [Hybrid Cloud Storage – Amazon Web Services (AWS)](https://aws.amazon.com/storagegateway/) 
 Read each of these services FAQ from the below link.
 
 
