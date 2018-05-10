@@ -239,7 +239,9 @@ Cloud front-[What Is Amazon CloudFront?](https://docs.aws.amazon.com/AmazonCloud
 AWS Import/Export-[What Is AWS Import/Export?](https://docs.aws.amazon.com/AWSImportExport/latest/DG/whatisdisk.html) 
 
 Storage Gateway-AWS Storage Gateway – [Hybrid Cloud Storage – Amazon Web Services (AWS)](https://aws.amazon.com/storagegateway/) 
-Read each of these services FAQ from the below link.
+Read each of these services FAQ from the below link. 
+Informative video - https://www.youtube.com/watch?v=D6qB7MEFOe0 
+
 
 
 
