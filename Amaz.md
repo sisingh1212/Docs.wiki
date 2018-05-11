@@ -5,6 +5,8 @@ https://www.quora.com/Can-anyone-explain-AWS-Certifications-details-like-syllabu
 AWS certified solutions architect-Associate 
 
 http://jayendrapatil.com/ 
+https://www.youtube.com/watch?v=Jqzw5Wxw9Lo 
+
 
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
 Enables to launch AWS resources into virtual network that you have defined
