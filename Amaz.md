@@ -2,7 +2,9 @@ Details
 
 VPC
 https://www.quora.com/Can-anyone-explain-AWS-Certifications-details-like-syllabus-training-material-etc 
-AWS certified solutions architect-Associate 
+AWS certified solutions architect-Associate   
+https://www.youtube.com/watch?v=n_xUYEKBeIU . 
+
 
 http://jayendrapatil.com/ 
 https://www.youtube.com/watch?v=Jqzw5Wxw9Lo 
