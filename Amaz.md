@@ -7,7 +7,10 @@ https://www.youtube.com/watch?v=n_xUYEKBeIU .
 
 
 http://jayendrapatil.com/ 
-https://www.youtube.com/watch?v=Jqzw5Wxw9Lo 
+https://www.youtube.com/watch?v=Jqzw5Wxw9Lo   
+AWS Blueprint - https://d0.awsstatic.com/training-and-certification/docs-sa-assoc/AWS_certified_solutions_architect_associate_blueprint.pdf . 
+Top paying certifications - https://www.globalknowledge.com/us-en/content/articles/top-paying-certifications/ . 
+
 
 
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
