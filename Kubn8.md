@@ -93,3 +93,11 @@ logs:
 
 ` kubectl logs pods -n name_space_name`
 
+***
+###Take logs from container running on a particular pod   
+kubectl logs toscana-service-chat-5bb7948db5-74jnx -c init-container-tls
+***
+
+###Find if a pod has init container  
+kubectl describe pod toscana-service-chat-5bb7948db5-74jnx|grep  -i tls
+***
