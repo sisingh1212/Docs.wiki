@@ -101,3 +101,6 @@ kubectl logs toscana-service-chat-5bb7948db5-74jnx -c init-container-tls
 ###Find if a pod has init container  
 kubectl describe pod toscana-service-chat-5bb7948db5-74jnx|grep  -i tls
 ***
+### Get config maps
+kubectl get configmaps .  
+kubectl get configmaps moments -o yaml
