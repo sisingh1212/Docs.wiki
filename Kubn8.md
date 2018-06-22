@@ -87,6 +87,8 @@ A service is an abstraction for pods, providing a stable, virtual IP (VIP) addre
 
 
 ***
+https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-initialization/ .  
+***
 logs:
 
 ` kubectl logs pods -n name_space_name`
