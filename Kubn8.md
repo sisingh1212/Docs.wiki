@@ -103,4 +103,7 @@ kubectl describe pod toscana-service-chat-5bb7948db5-74jnx|grep  -i tls
 ***
 ### Get config maps
 kubectl get configmaps .  
-kubectl get configmaps moments -o yaml
+kubectl get configmaps moments -o yaml  
+
+### Get list of pads with names spaces and all the  internal containers
+kubectl get pods --all-namespaces -o=custom-columns=NameSpace:.metadata.namespace,NAME:.metadata.name,CONTAINERS:.spec.containers[*].name
