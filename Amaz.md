@@ -11,6 +11,8 @@ https://www.youtube.com/watch?v=Jqzw5Wxw9Lo
 AWS Blueprint - https://d0.awsstatic.com/training-and-certification/docs-sa-assoc/AWS_certified_solutions_architect_associate_blueprint.pdf . 
 Top paying certifications - https://www.globalknowledge.com/us-en/content/articles/top-paying-certifications/ . 
 
+https://www.quora.com/What-are-the-important-whitepapers-to-study-for-AWS-Certified-Solutions-Architect-Associate-certification-exam
+
 
 
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
