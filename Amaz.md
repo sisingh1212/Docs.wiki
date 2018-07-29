@@ -252,6 +252,10 @@ Read each of these services FAQ from the below link.
 Informative video - https://www.youtube.com/watch?v=D6qB7MEFOe0 
 
 
+***
+
+
+
 
 
 
@@ -289,3 +293,5 @@ Revision- style - https://www.youtube.com/watch?v=LDSMIvUuFOE
 
 
 ***
+
+The IT infrastructure that AWS provides to its customers is designed and managed in alignment with security best practices and a variety of IT security standards
