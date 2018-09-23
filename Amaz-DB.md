@@ -61,7 +61,13 @@ MPMA - RR
 2. Spread across 3 geo distinct data centers.
 
 **Eventual Consistent Reads** - Consistency across all copies of data usually reached within a second. Repeating a read after a short time should return the updated data.(**Best Read performance**)  
-**Strongly consistent reads** - Returns a result that reflects all writes that recived a successful response prior to the read.
+**Strongly consistent reads** - Returns a result that reflects all writes that received a successful response prior to the read.  
+
+# DynamoDB pricing
+* Provisioned throughput Capacity.
+* Write throughout capacity - every 10 units.  
+* Read throughput capacity - every 50 units.  
+
 
 
 
