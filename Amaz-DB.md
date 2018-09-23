@@ -7,6 +7,7 @@
 * MariaDB
 
 # Non Relational DB
+**No SQL** - DB - DynamoDB
 Database > Collection(Table) > Document(ROW) > Key Value Pairs(Fields)
 
 # Data warehousing
@@ -18,3 +19,5 @@ Webservice which makes it easy to deploy, operate, and scale an in-memory cache 
 Support 2 open-source in-memory caching engines:
 * Memcached
 * Redis
+
+
