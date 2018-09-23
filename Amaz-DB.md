@@ -11,6 +11,7 @@
 Database > Collection(Table) > Document(ROW) > Key Value Pairs(Fields)
 
 # Data warehousing
+**Redshift** - OLAP
 Cognos, Jaspersoft, SQL Server, Oracle Hyperion - Used to pull very large and complex data
 
 #Elastic cache
