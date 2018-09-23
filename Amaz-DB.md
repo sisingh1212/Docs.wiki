@@ -53,6 +53,16 @@ RR allows you to have read only copy of your prod DB. Achived by asynchrounous r
  
 MPMA - RR  
 
+# DynamoDB - fast and flexible NoSQL DB service for all applications that need consistent, single digit millisecond latency at any scale.  
+* Fully managed, supports both document and key-value data models.
+* Due to flexible Data model and reliable performance its great fit for mobile, web, gaming and many other applications  
+
+1. Stored on SSD storage
+2. Spread across 3 geo distinct data centers.
+
+**Eventual Consistent Reads** - Consistency across all copies of data usually reached within a second. Repeating a read after a short time should return the updated data.(**Best Read performance**)  
+**Strongly consistent reads** - Returns a result that reflects all writes that recived a successful response prior to the read.
+
 
 
 
