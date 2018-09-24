@@ -60,13 +60,56 @@ MPMA - RR
 1. Stored on SSD storage
 2. Spread across 3 geo distinct data centers.
 
-**Eventual Consistent Reads** - Consistency across all copies of data usually reached within a second. Repeating a read after a short time should return the updated data.(**Best Read performance**)  
+**Eventual Consistent Reads** (default)- Consistency across all copies of data usually reached within a second. Repeating a read after a short time should return the updated data.(**Best Read performance**)  
 **Strongly consistent reads** - Returns a result that reflects all writes that received a successful response prior to the read.  
 
 # DynamoDB pricing
 * Provisioned throughput Capacity.
 * Write throughout capacity - every 10 units.  
-* Read throughput capacity - every 50 units.  
+* Read throughput capacity - every 50 units. 
+
+# Redshift- Fast and powerful, fully managed, petabyte-scale data warehouse service in the cloud.
+Data warehousing databases use different type of architecture both from a db perspective and infrastructure layer.  
+Single node - 160 GB
+Multi node -
+* Leader node - managed client connections and receives queries
+* Compute node( store data and perform queries and computations. upto 128 compute nodes.  
+
+ **Columnar Data Storage**
+* Instead of storing data as a series of row, RS organizes the data by column.
+Row based systems are ideal for transaction processing, columns based systems are ideal for data warehousing and analytics, where queries often involve aggregates performed over large data sets.  
+Since queries involved in the queries are processed and columnar data is stored sequentially on the storage media, column-based systems require far fewer I/Os, greatly improving query performance.  
+**Advances compression**  - Columnar data stores can be compressed much more than row based data stores because similar data is stored sequentially on disk.  
+* Employs multiple compression teqniques, often archives significant compression relative to traditional relational data stores.
+* Does not requires indexes or materialized views and so uses lesss space that trad relationa databases systems.
+* When lloading data into empty table, RS autimatically samples your data and selects the most appropriate compression scheme.  
+* **MPP** - Massively parally processing - automatically distributes data and query load across all nodes.Easy to add nodes to data warehouse and enabes to maintain fast query performance as your data warehouse grows.  
+* **Pricing** - 
+* Compute Node hours
+* Baskup
+* Data tranfer within VPC
+
+* **Security**
+1. Encrypted in transit using SSL
+2. Encrypted at rest using AES-256 encryption
+3. By default RS takes care of key management
+Manage your keyusing AWS KMS or hardware key management  
+
+**Availability**
+* Only 1 AZ
+* Restore snapshots to new AZ in event of an outage.
+
+**Elasticache**
+Caching improves application performance by storing critical pieces of data in memory for low latency access.
+* Caches informaiton may incluede the result of I/O intensive DB queries  or result of computationally-intensive calculations.  
+* Used in read heavy application , social media, sharing gaming, q&A appls.  
+
+**Types**
+* Memcached- Widely adopted memory object caching system. Elastic cache is protocol compliant with Memcached, so popular tools that you use today with existing Memcaches envs will work seamlessly with the service. (multi AZ not supported) 
+* Redis - Open source in-memory key-value sotre that supports structures such as sorted sets and lists.Master slave replication is supported, so is Multi AZ which can be used to achieve cross AZ redundancy.
+
+
+
 
 
 
