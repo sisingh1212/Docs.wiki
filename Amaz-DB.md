@@ -106,7 +106,20 @@ Caching improves application performance by storing critical pieces of data in m
 
 **Types**
 * Memcached- Widely adopted memory object caching system. Elastic cache is protocol compliant with Memcached, so popular tools that you use today with existing Memcaches envs will work seamlessly with the service. (multi AZ not supported) 
-* Redis - Open source in-memory key-value sotre that supports structures such as sorted sets and lists.Master slave replication is supported, so is Multi AZ which can be used to achieve cross AZ redundancy.
+* Redis - Open source in-memory key-value sotre that supports structures such as sorted sets and lists.Master slave replication is supported, so is Multi AZ which can be used to achieve cross AZ redundancy.  
+# Aurora - Mysql compatible , rdb engine
+* **Scaling** - Start with 10 GB, scales in 10 GB increments to 64 TB(auto scaling)
+* Compute resources can scale up to 32vCPUs and 244 GB of memeory.
+* 2 copy of your data is contained in each availbilyt zone, with min of 3 availbilty zones ,6 copies of your data.  
+* transparently handle loss of up to 2 copies of data without affecting db write availivibty and up to 3 copiies without read availability.
+* Storage is self healing. Data blocks and diska re scnaned and repaired automatically.
+
+**Replicas**  
+2 Types:
+Aurora replicas( currently 15)
+MySQL read replicas( currently 5)
+
+
 
 
 
