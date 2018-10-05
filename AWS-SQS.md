@@ -3,7 +3,10 @@ First ever AWS service - Web service give you access to message queue, which can
 
 Its is a distributed queue system that enables web service applications to quickly and reliably queue messages that one component  in one application generates to be consumed by another component.
 
-pull based
+* pull based
+* Messages are 256 kb insize.
+* default 4 days, can be kept from 1 min to 14 days.
+
 
 Acts as a buffer betwenn the component producing and saving data and the component receiving  the data prom processing.
 
