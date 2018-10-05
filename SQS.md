@@ -7,4 +7,20 @@ pull based
 
 Acts as a buffer betwenn the component producing and saving data and the component receiving  the data prom processing.
 
+Types - Standard)(default) and FIFO ( First in first out)
+### Standard:
+* Unlimited no of trx /sec
+* Gurantees messages are delivered atleast once
+* More than one copy of message might be delivered out of order.
+* Best effort ordering which ensures that messages are generally delivered in the same order as they are sent.
+
+### FIFO - 
+* Complements Standard quque.
+* FIFO and exactly one processing.
+* Order in which messages are sent and recieved are striclty preserved.
+* Message is delivered once and remains available until consumer processes and deletes it( duplicates are not introduced into the queue)
+* Support message grps that allow multiple ordered message groups within single queue.
+* 300 trx per second, but have all capabilitues of std queues
+
+
 
