@@ -25,5 +25,12 @@ Types - Standard)(default) and FIFO ( First in first out)
 * Support message grps that allow multiple ordered message groups within single queue.
 * 300 trx per second, but have all capabilitues of std queues
 
+ visibility timeout, a period of time during which Amazon SQS prevents other consumers from receiving and processing the message. 
+
+The default visibility timeout for a message is **30 seconds**. The minimum is **0 seconds**. The maximum is **12 hours**.
+
+### SQL Long polling - Way to retrieve messages from SQL queues. unitl meesage arrives in meesage queue/long polling times out.
+
+
 
 
