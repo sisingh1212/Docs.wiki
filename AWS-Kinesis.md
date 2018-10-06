@@ -9,4 +9,4 @@
 ### Kinesis firehose- 
 Analytics is optional.no data retentions - either analysed or sent to S3 then to redshift.
 
- analytics
+### Kinesis analytics - SQL to stream and firehouse and store in S3, Redshift etc
