@@ -48,6 +48,6 @@ Storage tiered classes
 |------|------|------|
 |Glacier|||Very cheap - used for archival only, Expedited, Standard, or Bulk - std time for retrival is 3-5 hrs|
 
-![Classes](Docs/AWS.png)
+![Classes](https://github.com/sisingh1212/Docs/blob/master/AWS.png)
 
 
