@@ -46,7 +46,8 @@ Storage tiered classes
 |------|------|--------|
 |S3 One zone - IA|||Lower cost option for infrequently acess data but do not required the multiple AZ data resilience(data easier recreatable)|
 |------|------|------|
-|Glacier|||Very cheap - used for archival only, Expedited, Standard, or Bulk - std time for retrival is 3-5 hrs
+|Glacier|||Very cheap - used for archival only, Expedited, Standard, or Bulk - std time for retrival is 3-5 hrs|
 
+![AWS classes](         Docs/Screenshot-2018-10-9 Cloud Storage Classes – Amazon Simple Storage Service (S3) – AWS.png       )
 
 
