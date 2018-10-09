@@ -50,4 +50,12 @@ Storage tiered classes
 
 ![Classes](https://github.com/sisingh1212/Docs/blob/master/AWS.png)
 
+### Charges
+Storage
+Requests
+Storage management pricing
+Data transfer Pricing
+Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed edge lcations
+
+
 
