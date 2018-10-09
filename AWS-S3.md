@@ -48,6 +48,6 @@ Storage tiered classes
 |------|------|------|
 |Glacier|||Very cheap - used for archival only, Expedited, Standard, or Bulk - std time for retrival is 3-5 hrs|
 
-![AWS classes](         Docs/Screenshot-2018-10-9 Cloud Storage Classes – Amazon Simple Storage Service (S3) – AWS.png       )
+![Classes](Docs/AWS.png   )
 
 
