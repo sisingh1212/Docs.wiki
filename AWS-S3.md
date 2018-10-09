@@ -14,7 +14,13 @@ Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a ma
 * Each bucket has a Universal namespace, unique  DNS.
 * https://s3-eu-west-1.amazonaws.com/bucket_name.
 * when upload file, you should receive http 200 code , if upload is successful
+* Build for 99.99 availability for the S3 platform
+* Amazon guarantees **99.9 availability**(SLA)
 
+* Amazon guarantees **11 9 durability** for S3 info
+* Tiered storage aviable
+* Versionsing/Encryptions
+* Securte your data using ACLs(individual files) and Buckets policies.
 
 ### Data consistency model for S3
 * Read after write consistency for PUTS of new objects
@@ -29,6 +35,18 @@ Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a ma
 * Subresources
 1. ACLs
 2. Torrent
+
+
+Storage tiered classes  
+
+| Storage Tier  | Availaibily |Durability|Misc|
+| ------------- | ------------- |----------------|-------------|
+| S3 Standard  | 99.99(4)  | 99.999999999(11)|Stored redundantly across multiple devices in multiple facilities, designed to sustain the loss of 2 facilities concurrently|
+| S3 IA(infrequently accesses  |   | .      |Data that is accesses less frequently, but required rapid access when needd. Lower fee , but you are charged retrieval fee|
+|------|------|--------|
+|S3 One zone - IA|||Lower cost option for infrequently acess data but do not required the multiple AZ data resilience(data easier recreatable)|
+|------|------|------|
+|Glacier|||Very cheap - used for archival only, Expedited, Standard, or Bulk - std time for retrival is 3-5 hrs
 
 
 
