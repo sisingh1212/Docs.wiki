@@ -85,6 +85,16 @@ S3 buckets can be configured to  to create access logs  which logs all requests 
 3. SSE with customer provded keys - SSE - C
 Client side encryption 
 
+# SNOWBALL  
+Snowball
+Snowball edge
+Snowmobile
+
+Snowball is Petabyte scale data transport solution that uses secure appliances to transfer large amount of data into and out of AWS
+Snowball edge- storage + compute
+Snowmobile - Exabyte data transfer used to move extremely large amount of data into AWS
+100 PB per snowmobile
+
 
 
 
