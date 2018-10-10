@@ -17,5 +17,28 @@ Types(4) of storage gatways:
 * Cached
 3. Tape gateway(VTL)
 
+File Gateway(NFS)
+Volume Gateway(iSCSI)
+	Stored
+	Cached
+        Tape Gateway(VTL)
+
+File gatway - Files are stored as objects in S3 buckets, accessed though NFS mount coins.
+Ownership. Permissions and timestamps are durably storred in S3 in user-matadata of object associated with the file.
+
+Once objects are transferred to S3, they can be managed as native S3 objects, and buckets policies such as versioning, CRR, and lifecycle management apply directly.
+
+Volume gateway - 
+Volume gateway interface  presents your application with disk volumes, using iscsi block protocol.
+Data written in this volumes can be asynchronously backed up as point in time snapshots of your volume and stored in the cloud as MAazon EBS snapshots
+
+Snapshots are incremental backups that capture only changed blocks. All snapshot storage is also compressed to minimize your storage charges.
+
+**Stored volumes** - 
+Let you store primary data locally, while asynchronously backing that data to  AWS.
+Provide on-premise application  low latency access to their entire datasets, while providing durable, off-site backups.
+Create storage volumes and mount them as iSCSI devices from your on premises application servers.
+Data is asynchronously backed up on AWS S# in form of EBS snapshots ( 1 GB to 16 TB)
+
 
 
