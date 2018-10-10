@@ -71,6 +71,20 @@ can have versionaing on or off for LCM
 ** default time to expiration of 365 days.**
 **"S3 Standard-Infrequent Access and S3 One Zone-Infrequent Access storage have a minimum billable object size of 128KB. Smaller objects may be stored but will be charged for 128KB of storage."**  
 
+### Security  and encryption
+* Newly created buckets aor **Private**
+* Access control using 
+1. Bucket policy
+2. ACL - individual object
+S3 buckets can be configured to  to create access logs  which logs all requests made to S3 bucket
+
+* **Encryption** - TLS/SSL(HTTPS)
+* AT Rest
+1. Server  side encryption  - S3 managed keys  - SSE-S3
+2.  AWS Key manage,ent  Service, managed keys - SSE - KMS
+3. SSE with customer provded keys - SSE - C
+Client side encryption 
+
 
 
 
