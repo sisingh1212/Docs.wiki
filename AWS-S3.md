@@ -96,5 +96,5 @@ Snowmobile - Exabyte data transfer used to move extremely large amount of data i
 100 PB per snowmobile
 
 
-
+**Your IAM policies bump up against the size limit (up to 2 kb for users, 5 kb for groups, and 10 kb for roles). S3 supports bucket policies of up 20 kb.**
 
