@@ -57,5 +57,20 @@ Storage management pricing
 Data transfer Pricing
 Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed edge lcations
 
+### Cross region replication 
+* Versioning shoud be enabled on both the buckets( from either region)
+* Only new objects or  updated bucckets, not the existing buckets
+* Delete markers are not replicated
+
+### Lifecycle management
+can have versionaing on or off for LCM
+* can be applied to current as well as previous version 
+* Can be used to permanently delete  the object
+
+**Default transition period is 30 days**  
+** default time to expiration of 365 days.**
+**"S3 Standard-Infrequent Access and S3 One Zone-Infrequent Access storage have a minimum billable object size of 128KB. Smaller objects may be stored but will be charged for 128KB of storage."**  
+
+
 
 
