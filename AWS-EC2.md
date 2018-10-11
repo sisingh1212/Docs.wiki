@@ -66,13 +66,14 @@ Performewncea consistency - 99.9%
 30 IOPS/GiB
 
 Magnetic storage volumes
-* Throughput optimized HDD(ST1)
-* Cold HDD(SC1)
-* Magnetic (Standard)
+* Throughput optimized HDD(ST1)(cannot be root volume) - big data, data warehouse, log processing
+* Cold HDD(SC1)(not bootable) - File server, lowest cost store for infrequently access workload
+* Magnetic (Standard)(bootable) Lowest cost and infrequently access data
 IOPS- 100
 Throughput - 40-90 MB/s
 Latency - read 10-40 ms, write 2-10 ms
 Best of infrequently access data
+
 
 
 
