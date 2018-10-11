@@ -44,7 +44,7 @@ Can be purchased as a reservation for up to 70% off the on-demand price
 EBS - automatically replicated to protect you from the faillure of a single compnents.
 
 ### EBS types:
-* General purpose SSD (GP2)
+* General purpose SSD (GP2)- boot volumes
      1. Balances price and performance
      2. Ratio of 3 IOPS per GB with up to 10,000 IOPS and ability to burst up to 3000 IOPS for extended periods of time for volumes at 3334 GiB and above.
 **IOPS Baseline**: 100-10,000(3 IOPS/GiB/sec)
