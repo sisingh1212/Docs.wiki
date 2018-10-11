@@ -47,14 +47,51 @@ EBS - automatically replicated to protect you from the faillure of a single comp
 * General purpose SSD (GP2)
      1. Balances price and performance
      2. Ratio of 3 IOPS per GB with up to 10,000 IOPS and ability to burst up to 3000 IOPS for extended periods of time for volumes at 3334 GiB and above.
-* Provisioned IOPS SSD(I01)
+**IOPS Baseline**: 100-10,000(3 IOPS/GiB/sec)
+**IOPS Burst** : 30 mins @3000
+**Latency**: Single digit
+**Performance consistency**: 99%
+
+General Purpose SSD (gp2) volumes offer cost-effective storage that is ideal for a broad range of workloads. These volumes deliver single-digit millisecond latencies and the ability to burst to 3,000 IOPS for extended periods of time. Between a minimum of 100 IOPS (at 33.33 GiB and below) and a maximum of 10,000 IOPS (at 3,334 GiB and above), baseline performance scales linearly at 3 IOPS per GiB of volume size. A gp2 volume can range in size from 1 GiB to 16 TiB.
+
+
+* Provisioned IOPS SSD(I01) mission critical applications
      1. Designed for I/O intensive applications such as large relational or No SQL DBs
-     2. Use if you need ore than 10,000 IOPs
+     2. Use if you need more than 10,000 IOPs
+IOPS:100-20,000(Customer provisioned)
+Throughput - 320 MS/s
+Latency same
+Performewncea consistency - 99.9%
+1 GiB to 16 TiB.
+30 IOPS/GiB
 
 Magnetic storage volumes
 * Throughput optimized HDD(ST1)
 * Cold HDD(SC1)
 * Magnetic (Standard)
+IOPS- 100
+Throughput - 40-90 MB/s
+Latency - read 10-40 ms, write 2-10 ms
+Best of infrequently access data
+
+
+
+
+# IOPS extra info . 
+
+Actually, IOPS means Input/Output PER SECOND. When you choose your EBS Type it has a baseline IOPS value, meaning that the quantity of operations per second is limited by the volume architecture.
+
+With 3000 IOPS/Gib you have 3000 operations of input/output per second, with the capacity to transfer 1Gib. There are some techinal details here that I'm no the best one to tell you about block sizes and all. But this is a summary.
+
+One thing you must understand is that the IOPS is not just a techical thing but also a comercial thing for Amazon. They sell the EBS with a limited IOPS (baseline), but if you need more IOPS you can pay an extra and create volumes with Provisioned IOPS (that can fo up to 20000).
+
+About the burst, what I tell here is not exactly how it works, but can help you understand a little more that you undersand now. Some volumes can upgrade your IOPS for a brief periodo of time in case is needed without extra costs. This is a temporary burst, an normally with works for just a few minutes. It means that if receive a request for data that extends your defined IOPS, the service will provide with more of your defined for a brief period, to keep your service quality consistent. But if you need it for a long period will need to pay for it.
+
+I think that this burst is based on some type of credits, like if you don't use your availabe IOPS for a time it generate some credits to be used in burst. But this last information must be confirmed with more experienced people.
+
+How does this work? Well, as stated earlier, the gp2 volumes start with I/O credit that, if fully used, works out to 3000 IOPS for 30 minutes. The burst credit is always being replenished at the rate of 3 IOPS per GiB per second. Consider a daily ETL workload that uses a lot of I/O. For the daily job, gp2 can burst, and during downtime, burst credit can be replenished for the next day’s run. Now let’s consider a workload that never consumes more IOPS than the burst. Such a workload will continue to see very good IOPS as long as credits are replenished faster than they are consumed.
+
+
 
 
 
