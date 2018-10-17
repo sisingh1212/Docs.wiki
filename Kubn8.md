@@ -95,19 +95,19 @@ logs:
 
 ***
 ###Take logs from container running on a particular pod   
-kubectl logs toscana-service-chat-5bb7948db5-74jnx -c init-container-tls
+kubectl logs pod_name -c init-container-tls
 ***
 
 ###Find if a pod has init container  
-kubectl describe pod toscana-service-chat-5bb7948db5-74jnx|grep  -i tls
+kubectl describe pod pod_name|grep  -i tls
 ***
 ### Get config maps
 kubectl get configmaps .  
-kubectl get configmaps moments -o yaml  
+kubectl get configmaps podname -o yaml  
 
 ### Get list of pads with names spaces and all the  internal containers
 kubectl get pods --all-namespaces -o=custom-columns=NameSpace:.metadata.namespace,NAME:.metadata.name,CONTAINERS:.spec.containers[*].name
 
 ### https://www.weave.works/blog/kubernetes-best-practices - K8 best practices  
 
-### kubectl delete pod mw-proxy-file-service-4133336167-bbl75 -n connections
+### kubectl delete pod pod_name -n namespace_name
