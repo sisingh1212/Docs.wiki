@@ -22,3 +22,21 @@ Always choose alias record over cname
 
 
 ### SOA Records - INformation stored in DNS zone about that zone.Each zone consists a single SOA record.
+
+### Alias resource record set   
+Amazon route53 recognizes the change in recordset that alias resource record set refers to 
+# Routing policy  
+### Simple -    
+Default routing policy when you creata a new record set.  
+Used when you have a single resource that performs given fucntion for your domain
+### Weighted routing  
+Let you split your traffic based on different weights assigned
+### Latency routing policy  
+Traffic is routed to low latency servers
+### Failover routing policy
+
+### Geolocation routing policy
+### Multivalue  answers
+
+default limit of 50 domani  names
+
