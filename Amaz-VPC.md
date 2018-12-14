@@ -66,7 +66,16 @@ Yes. Instances in one region can communicate with each other using Inter-Region 
 
 ### You can use the Amazon VPC Flow Logs feature to monitor the network traffic in your VPC.
 
+Subnet cant span availability zones
+When you launch an Amazon EC2 instance, you must specify the subnet in which to launch the instance. The instance will be launched in the Availability Zone associated with the specified subnet.
 
+You can run any number of Amazon EC2 instances within a VPC, initially limited to launching 20 instacnes at one itme  
+
+You can use AMIs in Amazon VPC that are registered within the same region as your VPC.   
+
+However, your instance reservation will be specific to Amazon VPC.
+
+ ****Default VPCs are attached to the Internet**** and all ****instances launched in default subnets in the default VPC automatically receive public IP addresses. ****
 
 ****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
 
