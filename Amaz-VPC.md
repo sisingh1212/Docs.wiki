@@ -77,6 +77,18 @@ However, your instance reservation will be specific to Amazon VPC.
 
  ****Default VPCs are attached to the Internet**** and all ****instances launched in default subnets in the default VPC automatically receive public IP addresses. ****
 
+### We can always attach detach Network interfaces while an instacne is in runing state
+
+Network interfaces can only be attached to instances residing in the same Availability Zone /VPCs
+
+### Inter region - inter account peering is possible 
+
+No. “Edge to Edge routing” isn’t supported in Amazon VPC.  
+
+Inter region vpc peering Traffic is encrypted using modern AEAD (Authenticated Encryption with Associated Data) algorithms. Key agreement and key management is handled by AWS.   
+
+
+
 ****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
 
 ****Private Subnets**** -  These subnets are used buy resources that need not be connected to internet or which you want to protect from internet 
