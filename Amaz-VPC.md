@@ -13,13 +13,50 @@ Top paying certifications - https://www.globalknowledge.com/us-en/content/articl
 
 https://www.quora.com/What-are-the-important-whitepapers-to-study-for-AWS-Certified-Solutions-Architect-Associate-certification-exam
 
-
-
+Amazon VPC lets you provision a logically isolated section of the Amazon Web Services (AWS) cloud where you can launch AWS resources in a virtual network that you define.  
+Custome defined virtual network within AWS cloud.  
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
 Enables to launch AWS resources into virtual network that you have defined
-Complerre control pver your Virtual networking environemnt
+Complete control over your Virtual networking environment including selection of IP address, subnets, routing tables and network gateways.You can also create hardware VPN between your corporate dc and VPC  
+ leverage multiple layers of security, including security groups and network access control lists  
+
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
+
+Gateway type endpoints are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
+
+Interface type endpoints - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect  
+VPN connection-hours are billed for any time your VPN connections are in the "available" state.   
+
+
+Data transfer charges are not incurred when accessing Amazon Web Services, such as Amazon S3, via your VPC’s Internet gateway.  
+you access AWS resources via your VPN connection, you will incur Internet data transfer charges.  
+
+### When traffic goes over internet  
+Two instances in a region - traffic stays with in amazon
+Two instacnes in a different region - traffic stays whithin azamaon if instances belong to inter region vpc peering peered vpcs
+Two instances in a different regions with now peerring, traffic may go out of amazon network  
+Amazon VPC supports five (5) IP address ranges, one (1) primary and four (4) secondary for IPv4.   
+Currently you can *create 200 subnets per VPC*. If you would like to create more, please submit a case at the support center.  
+Min size of subnet is /28 - 14 IP addresses(IPv4)
+for IPv6 size is fixed to /64  
+
+Amazon reserves the first four (4) IP addresses and the last one (1) IP address of every subnet for IP networking purposes.   
+
+Primary private IP addresses are retained for the instance's or interface's lifetime. Secondary private IP addresses can be assigned, unassigned, or moved between interfaces or instances at any time.
+
+An IP address assigned to a running instance can ****only be used again****
+ by another instance once that original running instance is in ****a “terminated” state.****
+ 
+### EIPs
+* EIP addresses will only be reachable from the Internet (not over the VPN connection)  
+*  Each EIP address must be associated with a unique private IP address on the instance.  
+*  EIP addresses should only be used on instances in subnets configured to route their traffic directly to the Internet gateway. EIPs cannot be used on instances in subnets configured to use a NAT gateway or a NAT instance to access the Internet.   
+* Amazon vpcs dont support EIPs for IPv6  
+
+
+
+
 
 ****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
 
