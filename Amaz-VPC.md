@@ -54,7 +54,17 @@ An IP address assigned to a running instance can ****only be used again****
 *  EIP addresses should only be used on instances in subnets configured to route their traffic directly to the Internet gateway. EIPs cannot be used on instances in subnets configured to use a NAT gateway or a NAT instance to access the Internet.   
 * Amazon vpcs dont support EIPs for IPv6  
 
+### Security   
+Amazon EC2 security groups can be used to help secure instances within an Amazon VPC   
+Security groups in a VPC enable you to specify both inbound and outbound network traffic that is allowed to or from each Amazon EC2 instance.  
 
+In addition to security groups, network traffic entering and exiting each subnet can be allowed or denied via network Access Control Lists (ACLs).   
+
+network ACLs perform stateless filtering while security groups perform stateful filtering.  
+
+Yes. Instances in one region can communicate with each other using Inter-Region VPC Peering, public IP addresses, NAT gateway, NAT instances, VPN Connections or Direct Connect connections.  
+
+### You can use the Amazon VPC Flow Logs feature to monitor the network traffic in your VPC.
 
 
 
