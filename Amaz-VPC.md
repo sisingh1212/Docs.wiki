@@ -89,6 +89,45 @@ Inter region vpc peering Traffic is encrypted using modern AEAD (Authenticated E
 
 
 
+Amazon Virtual Private Cloud (VPC) ClassicLink allows EC2 instances in the EC2-Classic platform to communicate with instances in a VPC using private IP addresses
+
+### AWS Private link
+
+
+
+Allows customers to access services hosted on AWS in high available and scaleable manner, while keeping all the network traffic within AWS network
+
+
+
+****Service user **** create interface type VPC endpoints for services that are powered by PrivateLink.
+
+These service endpoints will appear as Elastic Network Interfaces (ENIs) with private IPs in your VPCs.
+
+Once these endpoints are created, any traffic destined to these IPs will get privately routed to the corresponding AWS services.
+
+
+
+As a ****service owner**** , you can onboard your service to AWS PrivateLink by establishing a Network Load Balancer (NLB) to front your service
+
+create a PrivateLink service to register with the NLB. 
+
+
+
+Amazon Elastic Compute Cloud (EC2), Elastic Load Balancing (ELB), Kinesis Streams, Service Catalog, EC2 Systems Manager, and Amazon SNS.  Support private link
+
+
+
+You can have:
+
+Five Amazon VPCs per AWS account per region
+Two hundred subnets per Amazon VPC
+Five Amazon VPC Elastic IP addresses per AWS account per region
+One Internet gateway per VPC
+Five virtual private gateways per AWS account per region
+Fifty customer gateways per AWS account per region
+Ten IPsec VPN Connections per virtual private gateway  
+
+
 ****Public Subnets**** - These subnets are used for resources that need to be connected to internet 
 
 ****Private Subnets**** -  These subnets are used buy resources that need not be connected to internet or which you want to protect from internet 
