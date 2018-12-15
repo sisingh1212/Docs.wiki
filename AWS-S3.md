@@ -66,6 +66,8 @@ Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed
 can have versionaing on or off for LCM
 * can be applied to current as well as previous version 
 * Can be used to permanently delete  the object
+* Trasition to standard IA storage class (after 30 days of object creation)
+*  Trasition to glacier(after 30 days in IA)
 
 ### Versioning
 * Default buckets and objects are not public
