@@ -17,7 +17,6 @@ Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a ma
 * when upload file, you should receive http 200 code , if upload is successful
 * Build for 99.99 availability for the S3 platform
 * Amazon guarantees **99.9 availability**(SLA)
-
 * Amazon guarantees **11 9 durability** for S3 info
 * Tiered storage aviable
 * Versionsing/Encryptions
