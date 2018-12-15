@@ -67,6 +67,12 @@ can have versionaing on or off for LCM
 * can be applied to current as well as previous version 
 * Can be used to permanently delete  the object
 
+### Versioning
+* Default buckets and objects are not public
+* Properties > Versioning (enable or suspend)
+* Versions - hide or show
+* Hide - shows current version, if you delete the object from hide , theobject will disappeaar, however, it would be in Show section with a delete marker
+* Show -
 **Default transition period is 30 days**  
 ** default time to expiration of 365 days.**
 **"S3 Standard-Infrequent Access and S3 One Zone-Infrequent Access storage have a minimum billable object size of 128KB. Smaller objects may be stored but will be charged for 128KB of storage."**  
