@@ -1,7 +1,7 @@
 # S3 Simple storage service
 
 Secure , durable, highly scalable object storage. Simple web service to retrieve any amountof data from anywhere in the world.
-
+S3  is aglobal resource, not dependent on regions
 Object storage - you save data files, pdfs , media files, cant install oS, applications, DBs
 Block storage - allows you to format the block and then partition it with the file system of your choice.
 
