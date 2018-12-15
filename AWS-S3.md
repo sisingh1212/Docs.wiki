@@ -92,6 +92,16 @@ Client side encryption
 * Permission - Public access settings, ACL, Bucket policy, CORS configuration
 * Management - Lifecycle,replication, Analytics, Metrics, inventory
 
+### Bucket characteristics:
+* When we create a bucket - objects and buckets are not public
+* To make public:(****Block public access settings can be applied on account level as well****)
+
+Edit Public access settings
+Uncheck Manage public ACLs
+Uncheck Manage Public Bucket policy
+
+Once file gets uploaded, go to actions > make public
+
 # SNOWBALL  
 Snowball
 Snowball edge
