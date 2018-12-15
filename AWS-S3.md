@@ -61,7 +61,7 @@ Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed
 * Versioning shoud be enabled on both the buckets( from either region)
 * Only new objects or  updated bucckets, not the existing buckets
 * Delete markers are not replicated
-
+* We can change the storge class while initiating a replication
 ### Lifecycle management
 can have versionaing on or off for LCM
 * can be applied to current as well as previous version 
