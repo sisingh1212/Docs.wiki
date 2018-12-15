@@ -85,6 +85,13 @@ S3 buckets can be configured to  to create access logs  which logs all requests 
 3. SSE with customer provded keys - SSE - C
 Client side encryption 
 
+### UI of a S3 bucket:  
+* Overview - 
+* Properties - versioning, server access logging, Static website hosting, object level logging, default encryption
+(adv settings - Tags, transfer acceleration, events, requestor pays)
+* Permission - Public access settings, ACL, Bucket policy, CORS configuration
+* Management - Lifecycle,replication, Analytics, Metrics, inventory
+
 # SNOWBALL  
 Snowball
 Snowball edge
