@@ -11,3 +11,112 @@ Used for :
 * Edge locations are not only read only, you can write into them too
 * Objects are cached for the life of the TTL
 * You can clear cached objects but you will be charged
+
+
+### Cloudfront:
+
+Yes. You do not need to make any changes to your CloudFront distributions; this feature is enabled by default for all new and existing CloudFront distributions. 
+
+Yes, the Geo Restriction feature lets you specify a list of countries in which your users can access your content. 
+
+Alternatively, you can specify the countries in which your users cannot access your content. I
+
+By default, if no cache control header is set, each edge location checks for an updated version of your file whenever it receives a request more than 24 hours after the previous time it checked the origin for changes to that file. This is called the “expiration period.” You can set this expiration period as short as 0 seconds, or as long as you’d like, by setting the cache control headers on your files in your origin.
+
+
+
+multiple options for removing a file from the edge locations:
+
+You can simply delete the file from your origin and as content in the edge locations reaches the expiration period defined in each object’s HTTP header,
+you can use the Invalidation API to remove the object from all Amazon CloudFront edge locations(which will be charged)
+
+
+Amazon CloudFront currently supports GET, HEAD, POST, PUT, PATCH, DELETE and OPTIONS requests.
+
+
+
+
+
+Amazon CloudFront does not cache the responses to POST, PUT, DELETE, and PATCH requests – these requests are proxied back to the origin server. You may enable caching for the responses to OPTIONS requests.
+
+
+
+HTTP/2 is automatically enabled for all new CloudFront distributions.
+
+
+
+WebSocket is a real-time communication protocol that provides bidirectional communication between a client and a server over a long-held TCP connection. By using a persistent open connection, the client and the server can send real-time data to each other without the client having to frequently reinitiate connections checking for new data to exchange. WebSocket connections are often used in chat applications, collaboration platforms, multiplayer games, and financial trading platforms. 
+
+
+Many web applications collect sensitive data such as credit card numbers from users that is then processed by application services running on the origin infrastructure. All these web applications use SSL/TLS encryption between the end user and CloudFront, and between CloudFront and your origin. Now, your origin could have multiple micro-services that perform critical operations based on user input. 
+
+
+
+With field-level encryption, CloudFront’s edge locations can encrypt the credit card data. F
+
+
+
+Server Name Indication (SNI) is an extension of the Transport Layer Security (TLS) protocol. 
+
+
+
+Yes, Amazon CloudFront has an optional private content feature. 
+
+
+
+As an AWS customer, you get AWS Shield Standard at no additional cost. 
+
+
+
+
+
+can integrate your CloudFront distribution with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing you to configure rules based on IP addresses, HTTP headers, and custom URI strings. 
+
+
+
+AWS WAF can block, allow, or monitor (count) web requests for your web application. 
+
+
+
+Yes, Amazon CloudFront provides you with multiple options to deliver on-demand video content. 
+
+
+
+For the current limit on the number of distributions that you can create for each AWS account
+
+
+
+The maximum size of a single file that can be delivered through Amazon CloudFront is 20 GB. 
+
+
+
+When you create or modify a CloudFront distribution, you can enable access logging. When enabled, this feature will automatically write detailed log information in a W3C e
+
+
+
+Yes. Amazon CloudFront supports cost allocation tagging. 
+
+
+
+Lambda@Edge allows you to run code at global AWS edge locations without provisioning or managing servers, responding to end users at the lowest network latency. You just upload your Node.js code to AWS Lambda and configure your function to be triggered in response to Amazon CloudFront requests (i.e., when a viewer request lands, when a request is forwarded to or received back from the origin, and right before responding back to the end user). The code is then ready to execute at every AWS edge location when a request for content is received, and scales with the volume of requests across CloudFront edge locations.
+
+
+
+
+
+Amazon CloudFront charges are based on actual usage of the service in four areas: 
+
+Data Transfer Out - 
+
+data transferred out from Amazon CloudFront edge locations,(GB)
+****If you use an AWS origin (such as Amazon S3, Amazon EC2, and so on), effective December 1, 2014, we do not charge for AWS data transfer out to Amazon CloudFront. This applies to data transfer from all AWS Regions to all global CloudFront edge locations.****
+
+the volume of data transferred out, measured in GB, from the Amazon CloudFront edge locations to your origin (both AWS origins and other origin servers). 
+ HTTP/HTTPS Requests, 
+
+Invalidation Requests, and - You can request up to 1,000 paths each month from Amazon CloudFront at no additional charge. Beyond the first 1,000 paths, you will be charged per path listed in your invalidation requests.
+
+ 
+
+Dedicated IP Custom SSL certificates associated with a CloudFront distribution.
+
