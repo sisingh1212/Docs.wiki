@@ -115,8 +115,8 @@ Snowball
 Snowball edge
 Snowmobile
 
-Snowball is Petabyte scale data transport solution that uses secure appliances to transfer large amount of data into and out of AWS
-Snowball edge- storage + compute
+Snowball is Petabyte scale data transport solution that uses secure appliances to transfer large amount of data into and out of AWS.80 TB all regions
+Snowball edge- storage + compute - 100 TB - can cluster togather to form a local storage tier  for  large local datasets or to support local workloads in remote or offline locations
 Snowmobile - Exabyte data transfer used to move extremely large amount of data into AWS
 100 PB per snowmobile
 
@@ -125,5 +125,9 @@ Snowmobile - Exabyte data transfer used to move extremely large amount of data i
 
 Cached volumes can range from 1 GiB to 32 TiB in size and must be rounded to the nearest GiB. Each gateway configured for cached volumes can support up to 32 volumes for a total maximum storage volume of 1,024 TiB (1 PiB). 
 
-Static website hsoting URL - http://name.s3-website-us-east-1.amazonawn.com
+Static website hosting URL - http://name.s3-website-us-east-1.amazonawn.com
+We can use S3 to host statis websites(movie preview for example)
+### Transfer acceleration  
+http://name.s3-acceleration.amazonaws.com
+
 
