@@ -117,8 +117,8 @@ Snowmobile
 
 Snowball is Petabyte scale data transport solution that uses secure appliances to transfer large amount of data into and out of AWS.80 TB all regions
 Snowball edge- storage + compute - 100 TB - can cluster togather to form a local storage tier  for  large local datasets or to support local workloads in remote or offline locations
-Snowmobile - Exabyte data transfer used to move extremely large amount of data into AWS
-100 PB per snowmobile
+Snowmobile - Exabyte data transfer used to move an extremely large amount of data into AWS
+100 PB per snowmobile - video library, image repo, or complete data center.
 
 
 **Your IAM policies bump up against the size limit (up to 2 kb for users, 5 kb for groups, and 10 kb for roles). S3 supports bucket policies of up 20 kb.**
