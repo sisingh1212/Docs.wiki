@@ -2,6 +2,7 @@
 
 Secure , durable, highly scalable object storage. Simple web service to retrieve any amountof data from anywhere in the world.
 S3  is aglobal resource, not dependent on regions
+****S3 Storage Classes can be configured at the object level**** and a single bucket can contain objects stored across S3 Standard, S3 Intelligent-Tiering, S3 Standard-IA, and S3 One Zone-IA
 Object storage - you save data files, pdfs , media files, cant install oS, applications, DBs
 Block storage - allows you to format the block and then partition it with the file system of your choice.
 
@@ -9,11 +10,11 @@ Block storage - allows you to format the block and then partition it with the fi
 * S3 object based -  allows uploading files
 * Files can be from **0 Bytes to 5 TB**
 Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a maximum of 5 terabytes. The largest object that can be uploaded in a single PUT is 5 gigabytes. For objects larger than 100 megabytes, customers should consider using the Multipart Upload capability.
-
+* Low latency and high throughput.
 * Files stored in buckets(folders in side a buckets)
 * Each bucket has a Universal namespace, unique  DNS.
-* S3 URL - https://s3-eu-west-1.amazonaws.com/bucket_name.
-* Static website hosting URL - http://name.s3-website-us-east-1.amazonaws.com
+* S3 URL - ****https://s3-eu-west-1.amazonaws.com/bucket_name****
+* Static website hosting URL - ****http://name.s3-website-us-east-1.amazonaws.com****
 * when upload file, you should receive http 200 code , if upload is successful
 * Build for 99.99 availability for the S3 platform
 * Amazon guarantees **99.9 availability**(SLA)
@@ -21,6 +22,34 @@ Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a ma
 * Tiered storage aviable
 * Versionsing/Encryptions
 * Securte your data using ACLs(individual files) and Buckets policies.
+
+ ****S3 Storage Classes which store data in a minimum of three Availability Zones (AZs), except S3 IA one zone****
+Durability availibility
+S3 Standard - 11-4
+S3 Intelligent tiering - 11-3
+S3 IA - 11-3
+S3 IA One zone - 11-99.5
+
+
+
+### Amazon S3 Intelligent-Tiering (S3 Intelligent-Tiering) — NEW
+* The S3 Intelligent-Tiering storage class is designed to optimize costs by automatically moving data to the most cost-effective access tier, without performance impact or operational overhead. 
+* It works by storing objects in two access tiers: one tier that is optimized for frequent access and another lower-cost tier that is optimized for infrequent access. 
+*  For a small monthly monitoring and automation fee per object, Amazon S3 monitors access patterns of the objects in S3 Intelligent-Tiering, and moves the ones that have not been accessed for 30 consecutive days to the infrequent access tier. If an object in the infrequent access tier is accessed, it is automatically moved back to the frequent access tier. 
+
+### S3 IA
+* Data which is accessed infrequnetly but required rapid access when needed.
+* Low per GB storage price and retrieval fee
+* S3 Standard-IA ideal for long-term storage, backups, and as a data store for disaster recovery files. 
+
+
+### S3 IA One zone
+*  Data which is accessed infrequnetly but required rapid access when needed.
+* S3 One Zone-IA stores data in a single AZ and costs 20% less than S3 Standard-IA. 
+* S3 One Zone-IA is ideal for customers who want a lower-cost option for infrequently accessed data but ****do not require the availability and resilience of S3 Standard or S3 Standard-IA****. 
+*  good choice for storing secondary backup copies of on-premises data or easily re-creatable data. 
+*  also use it as cost-effective storage for data that is replicated from another AWS Region using S3 Cross-Region Replication.
+
 
 ### Data consistency model for S3
 * Read after write consistency for PUTS of new objects
