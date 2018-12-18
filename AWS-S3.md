@@ -52,6 +52,10 @@ S3 IA One zone - 11-99.5
 *  good choice for storing secondary backup copies of on-premises data or easily re-creatable data. 
 *  also use it as cost-effective storage for data that is replicated from another AWS Region using S3 Cross-Region Replication.
 
+* As with S3 Standard-Infrequent Access, if you delete a S3 One Zone-IA object within 30 days of creating it, you will incur an early delete charge. For example, if you PUT an object and then delete it 10 days later, you are still charged for 30 days of storage.
+
+S3 Restore Speed Upgrade is an override of an in-progress restore to a faster restore tier if access to the data becomes urgent.&nbsp; You can use S3 Restore Speed Upgrade by issuing another restore request to the same object with a new “tier” job parameter. When issuing an S3 Restore Speed Upgrade, you must choose a faster restore speed than the in-progress restore. 
+
 
 ### Data consistency model for S3
 * Read after write consistency for PUTS of new objects
@@ -117,6 +121,7 @@ can have versionaing on or off for LCM
 * Can be used to permanently delete  the object
 * Trasition to standard IA storage class (after 30 days of object creation)
 *  Trasition to glacier(after 30 days in IA)
+* A transition request is charged per object when an object becomes eligible for transition according to the Lifecycle rule.
 
 ### Versioning
 * Default buckets and objects are not public
@@ -187,4 +192,13 @@ We can use S3 to host statis websites(movie preview for example)
 ### Transfer acceleration  
 http://name.s3-acceleration.amazonaws.com
 
-Amazon Macie is an AI-powered security service that helps you prevent data loss by automatically discovering, classifying, and protecting sensitive data stored in Amazon S3. Amazon Macie uses machine learning to recognize sensitive data such as personally identifiable information (PII) or intellectual property, assigns a business value, and provides visibility into where this data is stored and how it is being used in your organization. Amazon Macie continuously monitors data access activity for anomalies and delivers alerts when it detects risk of unauthorized access or inadvertent data leaks.
+Amazon Macie is an AI-powered security service that helps you prevent data loss by automatically discovering, classifying, and protecting sensitive data stored in Amazon S3. Amazon Macie uses machine learning to recognize sensitive data such as personally identifiable information (PII) or intellectual property, assigns a business value, and provides visibility into where this data is stored and how it is being used in your organization. Amazon Macie continuously monitors data access activity for anomalies and delivers alerts when it detects risk of unauthorized access or inadvertent data leaks.  
+
+Amazon Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL queries. Athena is serverless, so there is no infrastructure to setup or manage, and you can start analyzing data immediately. You don’t even need to load your data into Athena, it works directly with data stored in any S3 storage class. To get started, just log into the Athena Management Console, define your schema, and start querying. Amazon Athena uses Presto with full standard SQL support and works with a variety of standard data formats, including CSV, JSON, ORC, Apache Parquet and Avro. 
+
+Amazon Redshift Spectrum is a feature of Amazon Redshift that enables you to run queries against exabytes of unstructured data in Amazon S3 with no loading or ETL required. When you issue a query, it goes to the Amazon Redshift SQL endpoint, which generates and optimizes a query plan. Amazon Redshift determines what data is local and what is in Amazon S3, generates a plan to minimize the amount of Amazon S3 data that needs to be read, requests Redshift Spectrum workers out of a shared resource pool to read and process data from Amazon S3.
+
+Amazon S3 Object Lock is a new Amazon S3 feature that blocks object version deletion during a customer-defined retention period so that you can enforce retention policies as an added layer of data protection or for regulatory compliance. 
+
+
+
