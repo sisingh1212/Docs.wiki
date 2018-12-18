@@ -80,12 +80,30 @@ Storage tiered classes
 ![Classes](https://github.com/sisingh1212/Docs/blob/master/AWS.png)
 
 ### Charges
-Storage
-Requests
-Storage management pricing
-Data transfer Pricing
-Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed edge lcations
+* Storage - Average storage used throughout the month.(object data + Matadata)
+* Network transferred in and network transferred out
+In - amount of data sent to your Amazon S3 buckets. 
+Out - data is read from any of your buckets from a location outside of the given Amazon S3 Region.
 
+Data Transfer Out pricing rate tiers take into account your aggregate Data Transfer Out from a given region to the Internet across Amazon EC2, Amazon S3, Amazon RDS, Amazon SimpleDB, Amazon SQS, Amazon SNS and Amazon VPC. These tiers do not apply to Data Transfer Out from Amazon S3 in one AWS Region to another AWS Region.
+
+
+* Requests - (PUT. GET. DELETE)
+* Storage management pricing
+* Data transfer Pricing()
+* NO Data Transfer charge for data transferred within an ****Amazon S3 Region via a COPY request****. 
+* YES Data Transfer charge for data transferred via a COPY request between AWS Regions.
+* NO  Data Transfer charge for data transferred between Amazon EC2 and Amazon S3 within the same region.
+
+* Data retrieval only for S3 IA, S3 IA one soze and glacier only
+
+****
+Data Returned by S3 Select	$0.0007 per GB
+Data Scanned by S3 Select	$0.002 per GB
+PUT, COPY, POST, or LIST Requests	$0.005 per 1,000 requests
+GET, SELECT and all other Requests	$0.0004 per 1,000 requests
+Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed edge lcations
+****
 ### Cross region replication 
 * Versioning shoud be enabled on both the buckets( from either region)
 * Only new objects or  updated bucckets, not the existing buckets
