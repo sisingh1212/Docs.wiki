@@ -33,15 +33,17 @@ S3 IA One zone - 11-99.5
 
 
 ### Amazon S3 Intelligent-Tiering (S3 Intelligent-Tiering) — NEW
+*  data with unknown access patterns or changing access patterns that are difficult to learn.
 * The S3 Intelligent-Tiering storage class is designed to optimize costs by automatically moving data to the most cost-effective access tier, without performance impact or operational overhead. 
 * It works by storing objects in two access tiers: one tier that is optimized for frequent access and another lower-cost tier that is optimized for infrequent access. 
 *  For a small monthly monitoring and automation fee per object, Amazon S3 monitors access patterns of the objects in S3 Intelligent-Tiering, and moves the ones that have not been accessed for 30 consecutive days to the infrequent access tier. If an object in the infrequent access tier is accessed, it is automatically moved back to the frequent access tier. 
+* S3 Intelligent-Tiering has no minimum billable object size, but objects smaller than 128KB are not eligible for auto-tiering and will always be stored at the frequent access tier rate.
 
 ### S3 IA
 * Data which is accessed infrequnetly but required rapid access when needed.
 * Low per GB storage price and retrieval fee
 * S3 Standard-IA ideal for long-term storage, backups, and as a data store for disaster recovery files. 
-
+*S3 Standard-IA is designed for larger objects and has a minimum object storage charge of 128KB. Objects smaller than 128KB in size will incur storage charges as if the object were 128KB.
 
 ### S3 IA One zone
 *  Data which is accessed infrequnetly but required rapid access when needed.
@@ -145,7 +147,9 @@ S3 buckets can be configured to  to create access logs  which logs all requests 
 2.  AWS Key manage,ent  Service, managed keys - SSE - KMS
 3. SSE with customer provded keys - SSE - C
 Client side encryption 
+encrypt data using SSE-S3, SSE-C, SSE-KMS, or a client library such as the Amazon S3 Encryption Client. 
 
+An Amazon VPC Endpoint for Amazon S3 is a logical entity within a VPC that allows connectivity only to S3. The VPC Endpoint routes requests to S3 and routes responses back to the VPC.  
 ### UI of a S3 bucket:  
 * Overview - 
 * Properties - versioning, server access logging, Static website hosting, object level logging, default encryption
@@ -183,4 +187,4 @@ We can use S3 to host statis websites(movie preview for example)
 ### Transfer acceleration  
 http://name.s3-acceleration.amazonaws.com
 
-
+Amazon Macie is an AI-powered security service that helps you prevent data loss by automatically discovering, classifying, and protecting sensitive data stored in Amazon S3. Amazon Macie uses machine learning to recognize sensitive data such as personally identifiable information (PII) or intellectual property, assigns a business value, and provides visibility into where this data is stored and how it is being used in your organization. Amazon Macie continuously monitors data access activity for anomalies and delivers alerts when it detects risk of unauthorized access or inadvertent data leaks.
