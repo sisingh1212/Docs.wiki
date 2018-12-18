@@ -131,7 +131,13 @@ can have versionaing on or off for LCM
 * Access control using 
 1. Bucket policy
 2. ACL - individual object
-S3 buckets can be configured to  to create access logs  which logs all requests made to S3 bucket
+S3 buckets can be configured to  to create access logs  which logs all requests made to S3 bucket.
+* controlling access to Amazon S3 resources: 
+* Identity and Access Management (IAM) policies,
+* bucket policies- With bucket policies, customers can define rules which apply broadly across all requests to their Amazon S3 resources, such as granting write privileges to a subset of Amazon S3 resources. Customers can also restrict access based on an aspect of the request, such as HTTP referrer and IP address. 
+*Access Control Lists (ACLs)- With ACLs, customers can grant specific permissions (i.e. READ, WRITE, FULL_CONTROL) to specific users for an individual bucket or object.
+* Query String Authentication:With Query String Authentication, customers can create a URL to an Amazon S3 object which is only valid for a limited time 
+*
 
 * **Encryption** - TLS/SSL(HTTPS)
 * AT Rest
