@@ -27,7 +27,11 @@ File gatway - Files are stored as objects in S3 buckets, accessed though NFS mou
 Ownership. Permissions and timestamps are durably storred in S3 in user-matadata of object associated with the file.
 
 Once objects are transferred to S3, they can be managed as native S3 objects, and buckets policies such as versioning, CRR, and lifecycle management apply directly.
+You can create up to 10 file shares per gateway.
 
+The maximum size of an individual file is 5 TB, which is the maximum size of an individual object in S3. If you write a file larger than 5 TB, you will get a "file too large" error message and only the first 5 TB of the file will be uploaded.
+
+Yes. Your bucket policies for versioning, lifecycle management, cross-region replication, and S3 event notification, apply directly to objects stored in your bucket through AWS Storage Gateway.
 Volume gateway - 
 Volume gateway interface  presents your application with disk volumes, using iscsi block protocol.
 Data written in this volumes can be asynchronously backed up as point in time snapshots of your volume and stored in the cloud as MAazon EBS snapshots
