@@ -31,11 +31,13 @@ You can create up to 10 file shares per gateway.
 
 The maximum size of an individual file is 5 TB, which is the maximum size of an individual object in S3. If you write a file larger than 5 TB, you will get a "file too large" error message and only the first 5 TB of the file will be uploaded.
 
+File gateway will not use the accelerated endpoints even if your bucket is configured for S3 Transfer Acceleration.
+
 Yes. Your bucket policies for versioning, lifecycle management, cross-region replication, and S3 event notification, apply directly to objects stored in your bucket through AWS Storage Gateway.
-Volume gateway - 
+### Volume gateway - 
 Volume gateway interface  presents your application with disk volumes, using iscsi block protocol.
 Data written in this volumes can be asynchronously backed up as point in time snapshots of your volume and stored in the cloud as MAazon EBS snapshots
-
+Each volume gateway can support up to 32 volumes. In cached mode, each volume can be up to 32 TB for a maximum of 1 PB of data per gateway (32 volumes, each 32 TB in size). In stored mode, each volume can be up to 16 TB for a maximum of 512 TB of data per gateway (32 volumes, each 16 TB in size).
 Snapshots are incremental backups that capture only changed blocks. All snapshot storage is also compressed to minimize your storage charges.
 
 **Stored volumes** - 
