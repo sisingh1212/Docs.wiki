@@ -46,5 +46,15 @@ Provide on-premise application  low latency access to their entire datasets, whi
 Create storage volumes and mount them as iSCSI devices from your on premises application servers.
 Data is asynchronously backed up on AWS S# in form of EBS snapshots ( 1 GB to 16 TB)
 
+### Virtual tape volume 
+A single tape gateway can have up to 1,500 virtual tapes in the VTL with a maximum aggregate capacity of 1 PB, 
+
+
+There are 3 elements to how you will be billed for AWS Storage Gateway: Storage, requests, and data transfer. 
+
+If a virtual tape is deleted within three months of being archived, you will be charged an early deletion fee. If the virtual tape has been stored for three months or longer there is no charge for deletion.
+
+
+
 
 
