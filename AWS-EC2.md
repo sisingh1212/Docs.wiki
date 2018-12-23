@@ -43,6 +43,100 @@ Can be purchased as a reservation for up to 70% off the on-demand price
 ### EBS - Elastic block storage - allows you to create storage volums and attach them to a EC2 instances, once attached you can create a file system on top of these volumes , run databases or use them as block device.
 EBS - automatically replicated to protect you from the faillure of a single compnents.
 
+
+
+***
+
+
+### EC2
+
+* If you wish to run more than 20 On-Demand instances, complete the Amazon EC2 instance request form.
+
+* If you have a running instance using an Amazon EBS boot partition, you can also use the ****StopInstances API call to release the compute resources but preserve the data on the boot partition.**** You can use the StartInstances API when you are ready to restart the associated instance with the Amazon EBS boot partition.
+
+
+
+* Local instance store and Elastic block store - Option to store your data in Elastic block store or local instance store; Data on EBS will will persist independently from the lifetime of the instance; the local instance store only persists during the life of the instance. some customers use this option to run large websites where each instance is a clone to handle web traffic. some customers use this option to run large websites where each instance is a clone to handle web traffic.
+
+
+
+* Amazon EC2 is used jointly with Amazon S3 for instances with root devices backed by local instance storage. 
+
+* When you stop an instance, we shut it down but don't charge hourly usage for a stopped instance, or data transfer fees, but we do charge for the storage for any Amazon EBS volumes. 
+
+* Each instance is charged for its data in and data out at corresponding Data Transfer rates. Therefore, if data is transferred between these two instances, it is charged at "Data Transfer Out from EC2 to Another AWS Region" for the first instance and at "Data Transfer In from Another AWS Region" for the second instance. Please refer to this page for detailed data transfer. 	
+
+
+
+### Amazon EC2 instances are grouped into:
+
+* ****General purpose**** :General Purpose Instances have ****memory to CPU ratios suitable for most general purpose applications**** and come with fixed performance (M5, M4) or burstable performance (T2);
+
+
+
+* ****Compute optimized**** :Compute Optimized instances (C5, C5n, C4) have ****proportionally more CPU resources than memory (RAM)**** and are well suited for scale out compute-intensive applications and High Performance Computing (HPC) workloads; 
+
+
+
+* ****Storage optimized**** :Storage Optimized Instances (H1, I3, D2) that provide very high, low latency, I/O capacity using SSD-based local instance storage for I/O-intensive applications, with D2 or H1, the dense-storage and HDD-storage instances, provide local high storage density and sequential I/O performance for data warehousing, Hadoop and other data-intensive applications. 
+
+
+
+* ****Memory optimized**** :Memory Optimized Instances (X1e, X1, R5, R4) offer larger memory sizes for memory-intensive applications, including database and memory caching applications; 
+
+
+
+* ****Accelerated computing****:Accelerating Computing instances (P3, P2, G3, F1) take advantage of the parallel processing capabilities of NVIDIA Tesla GPUs for high performance computing and machine/deep learning; 
+
+
+
+* ****GPU Graphics instances****  (G3) offer high-performance 3D graphics capabilities for applications using OpenGL and DirectX; 
+
+* ****F1 instances**** deliver Xilinx FPGA-based reconfigurable computing; 
+
+
+
+
+***
+* all accounts are limited to 5 Elastic IP addresses per region. I
+* Customers are charged when my Elastic IP address is not associated with a running instance.
+* By default, every instance comes with a private IP address and an internet routable public IP address. 
+* The private IP address remains associated with the network interface when the instance is stopped and restarted, and is released when the instance is terminated. 
+* The public address is associated exclusively with the instance until it is stopped, terminated or replaced with an Elastic IP address.
+* Compute clusters, web crawling, and backend services are all examples of applications that typically do not require Elastic IP addresses.
+* Thus, an Elastic IP is a combination of a public IP address and a static IP address. It allows you to continue to advertise AWS instances within your AWS network infrastructure.  
+
+
+****AWS Elastic Network Interface**** is simply a virtual interface that can be attached to an instance in a Virtual Private Cloud (VPC). Followings are the attributes of a network interface:
+
+* A primary private IPv4 address
+* One Elastic IP address (IPv4) per private IPv4 address
+* One or more secondary private IPv4 addresses
+* One public IPv4 address
+* One or more security groups
+* One or more IPv6 addresses
+* A source/destination check flag
+* A MAC address
+* A description
+
+
+***
+
+
+****C5 instances are on Nitro hypervisor****
+****The Nitro Hypervisor **** provides consistent performance and increased compute and memory resources for EC2 virtualized instances by removing host system software components. It allows AWS to offer larger instance sizes (like c5.18xlarge) that provide practically all of the resources from the server to customers. Previously, C3 and C4 instances each eliminated software components by moving VPC and EBS functionality to hardware designed and built by AWS. This hardware enables the Nitro Hypervisor to be very small and uninvolved in data processing tasks for networking and storage.
+Yes. For example, instances running under the Nitro Hypervisor boot from EBS volumes using an NVMe interface. Instances running under Xen boot from an emulated IDE hard drive, and switch to the Xen paravirtualized block device drivers.
+
+
+***
+
+### EBS 
+EBS provides four current generation volume types and are divided into two major categories: **SSD-backed storage** for transactional workloads and HDD-backed storage for throughput intensive workloads. 
+
+SSD - transactional
+
+HDD - throughput
+
 ### EBS types:
 * General purpose SSD (GP2)- boot volumes
      1. Balances price and performance
@@ -73,10 +167,117 @@ IOPS- 100
 Throughput - 40-90 MB/s
 Latency - read 10-40 ms, write 2-10 ms
 Best of infrequently access data
+***
+
+
+
+* Amazon EC2 Fleet is a new feature that simplifies the provisioning of Amazon EC2 capacity across different Amazon EC2 instance types, Availability Zones and across On-Demand, Amazon EC2 Reserved Instances (RI) and Amazon EC2 Spot purchase models.
+
+
+
+* take advantage of the capacity reservation, then you should buy an RI in a specific Availability Zone.
+
+
+
+* Yes, you can modify the Availability Zone of the RI, change the scope of the RI from Availability Zone to region (and vice-versa), change the network platform from EC2-VPC to EC2-Classic (and vice versa) or modify instance sizes within the same instance family (on the Linux/Unix platform).
+
+* If you change the scope from Availability Zone to a region, you lose the capacity reservation benefit.
+
+* If you change the scope from region to Availability Zone, you lose Availability Zone flexibility and instance size flexibility (if applicable). For more information, see 
+
+* RI is associated with a specific region, which is fixed for the duration of the reservation's term.
+
+* You can also exchange a Convertible Reserved Instance for another Convertible Reserved Instance with a different configuration, including instance family
+
+* You can choose to have your Spot instances terminated, stopped or hibernated upon interruption. Stop and hibernate options are available for persistent Spot requests and Spot Fleets with the “maintain” option enabled. 
+
+
+
+* you will not be able to re-start a stopped instance or resume a hibernated instance directly. Stop-start and hibernate-resume cycles are controlled by Amazon EC2. If an instance is stopped or hibernated by Spot, it will be restarted or resumed by Amazon EC2 when the capacity becomes available. 
+
+Spot Instances are a natural fit for compute pools that handle stateless workloads like Big Data / Distributed/HPC/Batch computing as the software framework is inherently fault tolerant.  
+
+
+
+### Micro
+
+Therefore, if you have a relatively low throughput application or web site with an occasional need to consume significant compute cycles, we recommend using Micro instances.
+
+
+
+## Compute
+
+The c4.8xlarge instance type provides the ability for an operating system to control processor C-states and P-states. 
+
+
+
+Accelerated Computing instances use hardware accelerators, or co-processors, to perform some functions, such as floating-point number calculation and graphics processing, more efficiently than is possible in software running on CPUs. 
+
+Amazon EC2 provides three types of Accelerated Computing instances – 
+
+GPU compute instances for machine learning and HPC, P3
+
+GPU graphics instances for graphics intensive applications, and  G3
+
+FPGA programmable hardware compute instances for advanced scientific workloads.
 
 
 
 
+
+       	 Amazon EC2 F1 is a compute instance with programmable hardware you can use for application acceleration. 	 	
+
+
+
+Cluster Compute Instances combine high compute resources with a high performance networking for High Performance Compute (HPC) applications and other demanding network-bound applications. 
+
+
+
+When launched in a placement group, select EC2 instances can utilize up to 10 Gbps for single-flow traffic.
+
+
+
+general-purpose graphics processing units (GPUs)
+
+
+
+A cluster placement group is a logical entity that enables creating a cluster of instances by launching instances as part of a group. The cluster of instances then provides low latency connectivity between instances in the group. Cluster placement groups are created through the Amazon EC2 API or AWS Management Console.
+
+
+
+Yes. A stopped instance will be started as part of the cluster placement group it was in when it stopped. If capacity is not available for it to start within its cluster placement group, the start will fail.
+
+
+
+
+
+You can hibernate an instance to get your instance and applications up and running quickly, if they take long time to bootstrap (e.g. load memory caches). You can start instances, bring them to a desired state and hibernate them. These “pre-warmed” instances can then be resumed to reduce the time it takes for an instance to return to service. Hibernation retains memory state across Stop/Start cycles.
+
+
+
+In the case of hibernate, your instance gets hibernated and the RAM data persisted. In the case of Stop, your instance gets shutdown and RAM is cleared.
+
+In both the cases, data from your EBS root volume and any attached EBS data volumes is persisted. Your private IP address remains the same, as does your elastic IP address (if applicable). The network layer behavior will be similar to that of EC2 Stop-Start workflow. Stop and hibernate are available for Amazon EBS backed instances only. Local instance storage is not persisted.
+
+
+
+
+
+Hibernation needs to be enabled when you launch the instance.
+
+
+
+As with the Stop feature, root device and attached device data are stored on the corresponding EBS volumes. Memory (RAM) contents are stored on the EBS root volume
+
+
+
+High Memory instances are EC2 bare metal instances, and do not run on a hypervisor. T
+
+
+
+
+
+non-volatile memory express (NVMe) SSD instance store
 
 # IOPS extra info . 
 
