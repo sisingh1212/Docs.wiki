@@ -195,15 +195,11 @@ Best of infrequently access data
 
 * you will not be able to re-start a stopped instance or resume a hibernated instance directly. Stop-start and hibernate-resume cycles are controlled by Amazon EC2. If an instance is stopped or hibernated by Spot, it will be restarted or resumed by Amazon EC2 when the capacity becomes available. 
 
-Spot Instances are a natural fit for compute pools that handle stateless workloads like Big Data / Distributed/HPC/Batch computing as the software framework is inherently fault tolerant.  
-
-
+* Spot Instances are a natural fit for compute pools that handle stateless workloads like Big Data / Distributed/HPC/Batch computing as the software framework is inherently fault tolerant.  
 
 ### Micro
 
 Therefore, if you have a relatively low throughput application or web site with an occasional need to consume significant compute cycles, we recommend using Micro instances.
-
-
 
 ## Compute
 
@@ -211,73 +207,41 @@ The c4.8xlarge instance type provides the ability for an operating system to con
 
 
 
-Accelerated Computing instances use hardware accelerators, or co-processors, to perform some functions, such as floating-point number calculation and graphics processing, more efficiently than is possible in software running on CPUs. 
+**Accelerated Computing instances use hardware accelerators, **or co-processors, to perform some functions, such as floating-point number calculation and graphics processing, more efficiently than is possible in software running on CPUs. 
 
 Amazon EC2 provides three types of Accelerated Computing instances – 
 
-GPU compute instances for machine learning and HPC, P3
+* GPU compute instances for machine learning and HPC, P3
 
-GPU graphics instances for graphics intensive applications, and  G3
+* GPU graphics instances for graphics-intensive applications, and  G3
 
-FPGA programmable hardware compute instances for advanced scientific workloads.
+* FPGA programmable hardware compute instances for advanced scientific workloads.
+* Amazon EC2 F1 is a compute instance with programmable hardware you can use for application acceleration. 	 	
 
-
-
-
-
-       	 Amazon EC2 F1 is a compute instance with programmable hardware you can use for application acceleration. 	 	
-
-
-
-Cluster Compute Instances combine high compute resources with a high performance networking for High Performance Compute (HPC) applications and other demanding network-bound applications. 
+* Cluster Compute Instances combine high compute resources with a high-performance networking for High-Performance Compute (HPC) applications and other demanding network-bound applications. 
+* When launched in a placement group, select EC2 instances can utilize up to 10 Gbps for single-flow traffic.
+* general-purpose graphics processing units (GPUs)
+* A cluster placement group is a logical entity that enables creating a cluster of instances by launching instances as part of a group. The cluster of instances then provides low latency connectivity between instances in the group. Cluster placement groups are created through the Amazon EC2 API or AWS Management Console.
 
 
 
-When launched in a placement group, select EC2 instances can utilize up to 10 Gbps for single-flow traffic.
+* Yes. A stopped instance will be started as part of the cluster placement group it was in when it stopped. If capacity is not available for it to start within its cluster placement group, the start will fail.
+
+* You can hibernate an instance to get your instance and applications up and running quickly, if they take long time to bootstrap (e.g. load memory caches). You can start instances, bring them to the desired state and hibernate them. These “pre-warmed” instances can then be resumed to reduce the time it takes for an instance to return to service. Hibernation retains memory state across Stop/Start cycles.
 
 
 
-general-purpose graphics processing units (GPUs)
+* In the case of hibernate, your instance gets hibernated and the RAM data persisted. In the case of Stop, your instance gets shutdown and RAM is cleared.
+
+* In both the cases, data from your EBS root volume and any attached EBS data volumes is persisted. Your private IP address remains the same, as does your elastic IP address (if applicable). The network layer behavior will be similar to that of EC2 Stop-Start workflow. Stop and hibernate are available for Amazon EBS backed instances only. Local instance storage is not persisted.
+* Hibernation needs to be enabled when you launch the instance.
+* As with the Stop feature, root device and attached device data are stored on the corresponding EBS volumes. Memory (RAM) contents are stored on the EBS root volume
 
 
 
-A cluster placement group is a logical entity that enables creating a cluster of instances by launching instances as part of a group. The cluster of instances then provides low latency connectivity between instances in the group. Cluster placement groups are created through the Amazon EC2 API or AWS Management Console.
+* High Memory instances are EC2 bare metal instances, and do not run on a hypervisor. T
 
-
-
-Yes. A stopped instance will be started as part of the cluster placement group it was in when it stopped. If capacity is not available for it to start within its cluster placement group, the start will fail.
-
-
-
-
-
-You can hibernate an instance to get your instance and applications up and running quickly, if they take long time to bootstrap (e.g. load memory caches). You can start instances, bring them to a desired state and hibernate them. These “pre-warmed” instances can then be resumed to reduce the time it takes for an instance to return to service. Hibernation retains memory state across Stop/Start cycles.
-
-
-
-In the case of hibernate, your instance gets hibernated and the RAM data persisted. In the case of Stop, your instance gets shutdown and RAM is cleared.
-
-In both the cases, data from your EBS root volume and any attached EBS data volumes is persisted. Your private IP address remains the same, as does your elastic IP address (if applicable). The network layer behavior will be similar to that of EC2 Stop-Start workflow. Stop and hibernate are available for Amazon EBS backed instances only. Local instance storage is not persisted.
-
-
-
-
-
-Hibernation needs to be enabled when you launch the instance.
-
-
-
-As with the Stop feature, root device and attached device data are stored on the corresponding EBS volumes. Memory (RAM) contents are stored on the EBS root volume
-
-
-
-High Memory instances are EC2 bare metal instances, and do not run on a hypervisor. T
-
-
-
-
-
-non-volatile memory express (NVMe) SSD instance store
+* non-volatile memory express (NVMe) SSD instance store
 
 # IOPS extra info . 
 
