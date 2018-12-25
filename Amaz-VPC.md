@@ -411,6 +411,28 @@ Fifty customer gateways per AWS account per region
 Ten IPsec VPN Connections per virtual private gateway
 ***
 
+***
+
+
+
+AWS security groups (SGs) are associated with EC2 instances and provide security at the protocol and port access level. 
+
+There are no ‘Deny’ rules. Rather, if there is no rule that explicitly permits a particular data packet, it will be dropped.
+
+100 security groups per VPC. You can request that AWS increases the limit, but you may notice a network performance impact.
+
+
+
+There is also a limit of 250 rules per network interface on your instances. With this in mind, you could create five security groups with 50 rules each, or ten security groups with 25 rules in each. As long as you stay below the overall limit of 250. Also, it’s worth noting that you can’t have more than sixteen security groups per network interface.
+
+
+
+ 	
+
+
+
+***
+
 List of services you should know.
 
 Identity and access management -[AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) 
