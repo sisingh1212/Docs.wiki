@@ -87,7 +87,72 @@ No. “Edge to Edge routing” isn’t supported in Amazon VPC.
 
 Inter region vpc peering Traffic is encrypted using modern AEAD (Authenticated Encryption with Associated Data) algorithms. Key agreement and key management is handled by AWS.   
 
+***
 
+
+https://cloudacademy.com/blog/aws-network-acl-vpc-subnets-network-security/
+
+
+
+A subnet is a distinct network segment with its own IP address range within the larger VPC CIDR 
+
+Also, remember that AWS won’t let you create masks lower than /16 or higher than /28.
+
+Splitting up your CIDR address space into subnets means that each subnet will have its own ACL and Routing Table.
+
+You will have to decide whether each subnet should be public or private. A public subnet is defined by its connection (through a Routing Table) to an Internet Gateway (IGW) within your VPC . 
+
+
+
+If you plan to implement VPC peering, you should be aware that the peered subnets must not use overlapping CIDR blocks!
+
+
+
+keeping the number of instances within your public subnet(s) to a minimum, using Elastic Load Balancing and Autoscaling for increased availability while, at the same time, minimizing exposure. 
+
+
+
+AWS Network ACLs are the network equivalent of the security groups we’ve seen attached to EC2 instances.
+
+
+
+NACLs provide a ****rule-based tool**** for controlling network traffic ingress and egress at the ****protocol and subnet level.**** 
+
+
+
+VPC’s ****default ACL which ‘Allows’ all traffic****  to flow into and out of the network.
+
+
+
+AWS Network ACL rule base works much the same way as the rules within security groups. However, ACL rules include an additional field called ‘Rule #’, which allows you to number your rules. 
+
+
+
+because ACL rules are read in ascending order, with each rule applied against matching packets regardless of whether a later rule might also match. 
+
+
+
+asterisk (*) in the ‘Rule #’ column, rather than a number. This rule appears at the end of every rule base and can not be removed or edited. Its job is to act as an automatic fail-safe, to ensure that traffic that doesn’t match any of your custom ACL rules is dropped.
+
+
+
+there will only be a default rule that will ‘Deny’ all traffic that’s either inbound or outbound (as opposed to a default AWS Network ACL which starts off fully open). 
+
+
+
+
+
+ACLs be aware that there is a default limit of 20 inbound and 20 outbound rules per list. 
+
+
+
+
+
+absolute maximum is 40, and network performance could be affected by any increase. There is also a top end limit of 200 ACLs per VPC.
+
+
+
+***
 
 Amazon Virtual Private Cloud (VPC) ClassicLink allows EC2 instances in the EC2-Classic platform to communicate with instances in a VPC using private IP addresses
 
