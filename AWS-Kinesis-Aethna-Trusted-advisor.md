@@ -54,3 +54,23 @@ Amazon Kinesis makes it easy to collect, process, and analyze real-time, streami
 
 
 ***
+
+### Trusted advisor
+* An online resource to reduce cost, increase performance and improve security by optimizing  your AWS environment
+* real time guidance to help you provision your resources following AWS best practices.
+* AWS Trusted Advisor analyzes your AWS environment and provides best practice recommendations in five categories:
+1. Cost optimization
+1. Performance
+1. Security
+1. Fault tolerance
+1. Service limits
+
+Available to all AWS users:
+****Security****
+S3 Bucket Permissions, 
+Security Groups - Specific Ports Unrestricted, 
+IAM Use 
+MFA on Root Account
+EBS Public Snapshots
+RDS Public Snapshots
+Service Limits
