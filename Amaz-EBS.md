@@ -51,5 +51,46 @@ its a chek box -- boot and data volumes can be encrytped, u can attach encrypted
 * io1   - Provisioned IOPS
 
 #HDD 
+
+
+### EBS
+
+https://cloudacademy.com/blog/how-to-encrypt-an-ebs-volume-the-new-amazon-ebs-encryption/
+
+
+
+While creating a EBS storage you can specify which kind f encryption is needed/needs to be done
+
+While attaching an unencrypted volume to EC2 you can select to encrypt the volume to be attached
+
+
+
+any snapshots created from these encrypted volumes (and any volumes created from these snapshots) will also be encrypted.
+
+
+
+
+
+KMS uses ****Customer Master Keys (CMK) to create Data Encryption Keys (DEK),****
+
+When a volume is defined as an encrypted volume, EBS sends a request to KMS asking for a Data Encryption Key. The DEK is generated AND encrypted by the Customer Master Key, which by default will be a unique, regional CMK provided by AWS unless otherwise specified. The encrypted DEK is then stored with the metadata on the EBS volume. which enables data encryption across EBS and a range of AWS services.
+
+
+
+
+
+
+
+The data encryption process is driven from the EC2 instance, not the EBS volume, so your data will be encrypted when it is connected to an associated EC2 instance.
+
+The DEK uses the AES-256 (Advanced Encryption Standard – 256 bit) algorithm to encrypt any data written. 
+
+
+
+An existing unencrypted volume and the data it contains may not be encrypted.; for this create a point in time snapshot, copy this snapshot to a new encrypted snapshot > finally create a volume which would be implicitly encrypted
+
+
+
+***
 st1 - Throughput optimized  
 sc1 - cold HDD
