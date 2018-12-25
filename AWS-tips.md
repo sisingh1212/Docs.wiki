@@ -8,6 +8,8 @@ The allowed block size is between a /28 netmask and /16 netmask.
 
 https://vceguide.com/which-of-the-following-are-use-cases-for-amazon-dynamodb/
 
+b/c while snapshot of an AWS EBS is taking place, that data is accessible
+
  
 
 
