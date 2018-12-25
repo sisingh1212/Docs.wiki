@@ -116,7 +116,38 @@ the volume of data transferred out, measured in GB, from the Amazon CloudFront e
 
 Invalidation Requests, and - You can request up to 1,000 paths each month from Amazon CloudFront at no additional charge. Beyond the first 1,000 paths, you will be charged per path listed in your invalidation requests.
 
+
+
  
 
 Dedicated IP Custom SSL certificates associated with a CloudFront distribution.
+
+
+***
+
+
+
+### Cloudfront
+
+a CDN can:
+
+Offload traffic served directly from the content provider’s origin infrastructure.
+Help manage denial-of-service attacks by absorbing some of the traffic.
+Offer higher availability, lower network latency, and lower packet loss.
+Sometimes reduce your hosting costs.
+Handle increased numbers of concurrent users.
+
+
+Amazon CloudFront, you can also:
+
+Enable AWS WAF (Web Application Firewall) which can help secure your content.
+Engage in many e-commerce activities, since CloudFront is PCI DSS Compliant.
+Configure the default TTL & Max TTL values (to control how long CloudFront will hold items in cache).
+Invalidate Multiple Objects.
+Add signed cookies for private content.
+Add support for advanced SSL features: Perfect Forward Secrecy, OCSP Stapling, and Session Tickets.
+Use CloudFront as part of the AWS Free Usage Tier.
+
+
+***
 
