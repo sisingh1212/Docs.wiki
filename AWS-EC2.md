@@ -243,6 +243,57 @@ Amazon EC2 provides three types of Accelerated Computing instances –
 
 * non-volatile memory express (NVMe) SSD instance store
 
+***
+
+### Network load balancer
+
+NLB doesn’t have to be “pre-warmed” before traffic arrives.
+
+ It makes a single static IP address available per Availability Zone, and it operates at the connection level (Layer 4) to route inbound connections to AWS targets. 
+
+Network Load Balancer is tightly integrated with other AWS managed services such as Auto Scaling, ECS (Amazon EC2 Container Service), and CloudFormation. 
+
+
+
+It also supports static and elastic IP addresses and load balancing to multiple ports on the same instance.
+
+
+
+Classic Load Balancer, Application Load Balancer, and Network Load Balancer. 
+
+If you need to support a static or elastic IP address: Use Network Load Balancer
+if you need control over your SSL cipher: Use Classic Load Balancer
+If using container services and/or ECS: Use Application Load Balancer or Network Load Balancer
+If you need to support SSL offloading: Use Application Load Balancer or Classic Load Balancer
+
+
+
+
+Application Load Balancer is arguably the most protocol-oriented load balancing service. Because the service enforces the latest SSL/TLS ciphers and protocols, it is ideal for negotiating HTTP requests. Application Load Balancer also operates at the request level (layer 7), but provides more advanced routing capabilities than the Classic and Network Load Balancers. 
+
+
+
+So, should I consider upgrading from Classic Load Balancer to the new Network Load Balancer? The answer should probably be yes if you:
+
+Want to support spiky and unpredictable TCP traffic without pre-warming.
+Need to support an IP address or an IP target outside of the VPC.
+Want to support and monitor multiple services running on ports on an EC2 instance.
+
+
+
+
+Application Load Balancer
+
+You are charged for each hour or partial hour that an Application Load Balancer is running and the number of Load Balancer Capacity Units (LCU) used per hour.
+Network Load Balancer
+
+You are charged for each hour or partial hour that a Network Load Balancer is running and the number of Load Balancer Capacity Units (LCU) used by Network Load Balancer per hour.
+Classic Load Balancer
+
+You are charged for each hour or partial hour that a Classic Load Balancer is running and for each GB of data transferred through your load balancer.
+
+***
+
 # IOPS extra info . 
 
 Actually, IOPS means Input/Output PER SECOND. When you choose your EBS Type it has a baseline IOPS value, meaning that the quantity of operations per second is limited by the volume architecture.
