@@ -52,7 +52,9 @@ its a chek box -- boot and data volumes can be encrytped, u can attach encrypted
 
 #HDD 
 
-
+st1 - Throughput optimized  
+sc1 - cold HDD
+*** 
 ### EBS
 
 https://cloudacademy.com/blog/how-to-encrypt-an-ebs-volume-the-new-amazon-ebs-encryption/
@@ -92,5 +94,4 @@ An existing unencrypted volume and the data it contains may not be encrypted.; f
 
 
 ***
-st1 - Throughput optimized  
-sc1 - cold HDD
+
