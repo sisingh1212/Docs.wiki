@@ -192,6 +192,43 @@ We can use S3 to host statis websites(movie preview for example)
 ### Transfer acceleration  
 http://name.s3-acceleration.amazonaws.com
 
+***
+
+### S3
+
+Amazon S3 provides a number of encryption mechanisms to secure and protect your data when at rest, giving you the flexibility to select the most appropriate way of managing your keys.
+These include:
+
+Server-Side encryption with S3 managed keys (SSE-S3)
+Server-Side encryption with KMS Managed keys (SSE-KMS)
+Server-Side encryption with customer managed keys (SSE-C)
+Client-Side encryption with customer managed keys (CSE-C)
+Client-Side encryption with KMS Managed keys (CSE-KMS)
+
+
+S3 Bucket Policies allow you to set conditions with the Policy, for example allowing specific IP subnets to access the Bucket and perhaps restricting a specific IP address. 
+
+An explicit deny within the policy will always take precedence over an ‘allow’. Access of least privilege will always over-rule where conflicts between policies exist. 
+
+granting access to specific objects through the use of Access Control Lists (ACLs), allowing a more finely grained access approach than a Bucket Policy. 
+
+
+
+This will generate an additional line for a new Grantee. The Grantee options are as follows:
+o Everyone – This will allow access to this object by anyone, and that doesn’t just mean any AWS users, but anyone with access to the Internet
+o Authenticated AWS Users – This option will only allow IAM users or other AWS Accounts to access the object via a signed request
+o Log Delivery – This allows logs to be written to the Bucket when it is being used to store server access logs
+o Me – This relates to your current IAM AWS User Account
+
+
+To ensure that no-one can access your Origin Bucket unless they are going via your CDN then you can create an Origin Access Identity (OAI) and associate that with your CloudFront Distribution. 
+
+
+
+
+
+***
+
 Amazon Macie is an AI-powered security service that helps you prevent data loss by automatically discovering, classifying, and protecting sensitive data stored in Amazon S3. Amazon Macie uses machine learning to recognize sensitive data such as personally identifiable information (PII) or intellectual property, assigns a business value, and provides visibility into where this data is stored and how it is being used in your organization. Amazon Macie continuously monitors data access activity for anomalies and delivers alerts when it detects risk of unauthorized access or inadvertent data leaks.  
 
 Amazon Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL queries. Athena is serverless, so there is no infrastructure to setup or manage, and you can start analyzing data immediately. You don’t even need to load your data into Athena, it works directly with data stored in any S3 storage class. To get started, just log into the Athena Management Console, define your schema, and start querying. Amazon Athena uses Presto with full standard SQL support and works with a variety of standard data formats, including CSV, JSON, ORC, Apache Parquet and Avro. 
