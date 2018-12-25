@@ -4,6 +4,10 @@ I passed the exam a week ago. I just want to mention that there were a lot of qu
 
 /32 subnet is valid - generally yes but in AWS there are 5 IPs reserved in any subnet by default so you can not create a subnet less then /28 https://aws.amazon.com/vpc/faqs/ Q. Is there a limit on how large or small a subnet can be? The minimum size of a subnet is a /28 (or 14 IP addresses.) for IPv4. Subnets cannot be larger than the VPC in which they are created. For IPv6, the subnet size is fixed to be a /64. Only one IPv6 CIDR block can be allocated to a subnet.
 
-The allowed block size is between a /28 netmask and /16 netmask. 
+The allowed block size is between a /28 netmask and /16 netmask.
+
+https://vceguide.com/which-of-the-following-are-use-cases-for-amazon-dynamodb/
+
+ 
 
 
