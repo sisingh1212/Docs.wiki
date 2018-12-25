@@ -172,3 +172,33 @@ request temporary security credentials for your federated user using an AssumeRo
 
 Depending on the API used to create the temporary security credentials, you can specify a session limit between 15 minutes and 36 hours (for GetFederationToken and GetSessionToken) and between 15 minutes and 12 hours (for AssumeRole* APIs), during which time the federated user can access the console.
 
+***
+
+### Federated users:
+
+Federated access simply allows external entities to temporarily connect and access AWS resources without requiring an existing IAM user account. Unlike the restriction with IAM users, there are no limits on the number of federated users you can have.
+
+Enterprise Identity Federation and Web Identify Federation. 
+
+
+
+The Security Token Service (STS) is an AWS web service that allows you to gain temporary security credentials for federated users via IAM benefiting from existing access roles and policies. 
+
+
+
+### The AWS Trusted Advisor 
+
+
+
+
+
+The AWS Trusted Advisor is like having your own AWS specialist constantly looking over your shoulder ensuring you are keeping an eye on your infrastructure for optimal performance, security and best practises. 
+
+From here it can displays checks for up to 47 different elements across 4 different areas:
+
+Cost optimisation
+Security
+Fault Tolerance
+Performance Improvement
+
+
