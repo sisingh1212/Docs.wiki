@@ -293,7 +293,13 @@ Classic Load Balancer
 You are charged for each hour or partial hour that a Classic Load Balancer is running and for each GB of data transferred through your load balancer.
 
 ***
+AWS provides the root or system privileges only for a limited set of services, which includes
+Elastic Cloud Compute (EC2)
+Elastic MapReduce (EMR)
+Elastic BeanStalk
+Opswork
 
+***
 # IOPS extra info . 
 
 Actually, IOPS means Input/Output PER SECOND. When you choose your EBS Type it has a baseline IOPS value, meaning that the quantity of operations per second is limited by the volume architecture.
