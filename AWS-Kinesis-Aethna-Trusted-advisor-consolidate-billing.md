@@ -74,3 +74,32 @@ MFA on Root Account
 EBS Public Snapshots
 RDS Public Snapshots
 Service Limits
+
+***
+### Consolidate billing
+Consolidated billing enables consolidating payments from multiple AWS accounts (Linked Accounts) within the organization to a single account by designating it to be the Payer Account.
+* Strictlyt accounting and billing feature
+* Payer account cannot access data belonging to the linked account owners
+However, access to the Payer account users can be granted through Cross Account Access roles
+
+### Process 
+* Owner of the paying account simply needs to send a request to the account owner from the Consolidated Billing page.
+* If the linked account owner accepts the request, the linked account becomes part of the consolidated bill.
+* Process cannot be initated from the linked account
+
+Consolidated billing works best with Resource tagging, as tags are included in the detailed billing report, which enables cost to be analyzed and decomposed across multiple dimensions and aggregation levels.
+
+### Consolidated billling benefits
+* One bill
+* Easy tracking
+* Usage and volume discounts
+1. For billing purposes, AWS treats all the accounts on the consolidated bill as if they were one account.
+2. AWS combines the usage from all accounts to determine which volume pricing tiers to apply, giving you a lower overall price whenever possible
+* Free tier 
+
+
+EC2 Reserved Instances
+*All Linked accounts on a consolidated bill can receive the hourly cost benefit of EC2 Reserved Instances purchased by any other account
+* Linked accounts receive the cost benefit from other’s Reserved Instances only if instances are launched in the same Availability Zone where the Reserved Instances were purchased
+* Capacity reservation only applies to the product platform, instance type, and Availability Zone specified in the purchase
+For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan has 5 Reserved Instances of the same type, and Bob has none. During one particular hour, Susan uses 3 instances and Bob uses 6, for a total of 9 instances used on Bob’s consolidated bill. AWS will bill 5 as Reserved Instances, and the remaining 4 as normal instances.
