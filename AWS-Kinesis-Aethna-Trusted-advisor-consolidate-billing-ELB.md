@@ -103,3 +103,35 @@ EC2 Reserved Instances
 * Linked accounts receive the cost benefit from other’s Reserved Instances only if instances are launched in the same Availability Zone where the Reserved Instances were purchased
 * Capacity reservation only applies to the product platform, instance type, and Availability Zone specified in the purchase
 For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan has 5 Reserved Instances of the same type, and Bob has none. During one particular hour, Susan uses 3 instances and Bob uses 6, for a total of 9 instances used on Bob’s consolidated bill. AWS will bill 5 as Reserved Instances, and the remaining 4 as normal instances.
+
+***
+
+### ELB
+
+### ELB Monitoring
+* ELB publishes data points about load balancers and back-end servers
+* ELB reports etric only when requsts are flowing through the Load balancer(duration is 60 seconds, metric is not sent if no request flows in or out)
+
+### Metrics available:
+* Healthyhostcount, unhealthy host count
+* Requestcount - No of requests completed or connections made
+* Latency - TIme elapsed  after the request leaves the load balancer  until headers of the response are recived
+* Surgequeue length -  No of requests pending routing
+1.  Load balancer queues a request if its unable to  establish connection with a healthy instance;  max size is 1024 , additional request are rehected if queue  is full
+* Spillover count - total number of requests rejects  due to surge queue leangth
+* ELB 400, 500, backend 200, 300, 400, 500
+
+### ELB access logs
+* Capture detailed logs about requests sent to the load balancer
+* Each log contains -  time the request was received;  Client IP address; latencies;  request paths and server responses.
+* ELB captures the log and stores it in S3 buckets
+* Access logging is  disabled by default and can be enabled without extra charges.
+
+### Cloudtrail
+* captures  all calls  to ELB API  made by or on behalf of  your AWS account
+* Stores information in log files stored in S3
+* Logs collected by CloudTrail can be used to monitor the activity of your load balancers and determine what API call was made, what source IP address was used, who made the call, when it was made, and so on
+
+***
+ 
+
