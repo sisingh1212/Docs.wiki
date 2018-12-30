@@ -134,4 +134,120 @@ For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan
 
 ***
  
+ELB
 
+
+allows the incoming traffic to be distributed automatically across multiple healthy EC2 instances.
+
+ single point of contact to the client
+
+ increases the application availability by allowing addition or removal of multiple EC2 instances across one or more availability zones, 
+
+
+ELB benefits:
+
+    Fault tolerant;actively monitoring
+    Abstracts out the complexity of managing maintaining and scaling load balancers
+
+    offers integration with Auto Scaling, which ensures enough back-end capacity available to meet varying traffic levels
+
+engineered to not be a single point of failure
+
+
+### Application Load Balancer
+
+
+Operates at application layer, layer 7 
+
+allows defining routing rules based on content across multiple services or containers running on one or more EC2 instances.
+
+
+### Application load balancer benefits:
+
+    Supports path based routing:Support for Path-based routing,  where listener rules can be configured to forward requests based on the URL in the request. This enables structuring application as smaller services, and route requests to the correct service based on the content of the URL.
+    Support for routing requests to multiple services on a single EC2 instance by registering the instance using multiple ports.
+    Support for containerized applications. EC2 Container Service (ECS) can select an unused port when scheduling a task and register the task with a target group using this port, enabling efficient use of the clusters.
+
+Support for monitoring the health of each service independently, as health checks are defined at the target group level and many CloudWatch metrics are reported at the target group level. 
+
+
+****Cloudwatch****
+
+Healthyhost count
+
+Latency
+
+Rejected connection count
+
+
+Individual request - ****access logs**** - every request Delivered to S3 every 5 or 60 minutes
+
+
+****Request tracing**** add customer reader
+
+
+
+### Application load balancing features:
+
+http://jayendrapatil.com/aws-elb-application-load-balancer/
+
+https://medium.com/containers-on-aws/using-aws-application-load-balancer-and-network-load-balancer-with-ec2-container-service-d0cb0b1d5ae5
+
+
+https://www.youtube.com/watch?v=qy7zNaDTYGQ
+
+Supports load balancing  of applications using HTTP, HTTPs, and HTTp/2(improved page load times from most of todays modern browsers)
+
+    supports WebSockets and Secure WebSockets natively -  supporting full duplex communication channel over single TCP connections
+
+Supports  request tracing
+
+    supports Sticky Sessions (Session Affinity) using load balancer generated cookies, to route requests from the same client to the same target
+    Improved  performance for  real time  and streaming applications
+    supports SSL termination, to decrypt the request on ALB before sending it to the underlying targets.
+    Supports X- forwarded for features
+    Scales automatically
+    Provides high availability
+    Integrates with ACM to  to provision and  bind SSL/TLS  certificate  to load balancer thereby making the entire  entire SLL offload process very easy 
+    Supports IPv6
+    Support requests tracking
+    supports Request Tracking, where in a new custom identifier “X-Amzn-Trace-Id” HTTP header is injected on all requests to help track in the request flow across various services
+    supports Security Groups to control the traffic allowed to and from the load balancer.
+    provides Access Logs, to record all requests sent the load balancer, and store the logs in S3 for later analysis in compressed format
+    provides Delete Protection, to prevent the ALB from accidental deletion
+
+Cloud watch support 1 min granularity
+
+Metrics provided at load balancer and target group levels
+
+
+    integrates with CloudWatch to provide metrics such as request counts, error counts, error types, and request latency
+
+
+    integrates with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing rules configuration based on IP addresses, HTTP headers, and custom URI strings
+    integrates with CloudTrail to receive a history of ALB API calls made on the AWS account
+
+
+### Application  load balancers listeners
+
+    Listener is a process that checks connections request   using configured port  or protocol
+    Supports HTTP/HTTPS and 1- 65535 
+    ALB SUPPORTS  SSL termination  doe HTTP listeners
+    Each listener has a default rule - consists of priority,  Action (the and target group)and optional host condition and path condition
+
+ALB can have 10 rules per ALB
+
+Use API
+
+
+    If end to end encryption is a requirement it would make more sense to use a level 4 network load balancer instead of a level 7 load balancer
+    es, you would need to use a separate load balancer per service when utilizing NLB instead of ALB. Unfortunately this makes NLB a bit more expensive than a shared ALB for all services. 
+    However, in certain scenarios, if there is a flash traffic spike expected or a load test cannot be configured to gradually increase traffic, recommended to contact AWS support to have the load balancer “pre-warmed”
+    Only one subnet per AZ can be attached to the ELB. Attaching a subnet with an AZ already attached replaces the existing subnet
+
+
+    Each Subnet must have a CIDR block with at least a /27 bitmask and has at least 8 free IP addresses, which ELB uses to establish connections with the back-end instances.
+
+
+
+### 
