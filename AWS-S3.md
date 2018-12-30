@@ -237,5 +237,116 @@ Amazon Redshift Spectrum is a feature of Amazon Redshift that enables you to run
 
 Amazon S3 Object Lock is a new Amazon S3 feature that blocks object version deletion during a customer-defined retention period so that you can enforce retention policies as an added layer of data protection or for regulatory compliance. 
 
+***
+
+# AWS Storage whitepaper
+
+Managing access in S3
+
+
+When granting permission, you decide who is getting the permission,  on which AWS S# resources and what actions  is he/she allowed on those resources
+
+
+S3 Bucket sub resources:
+
+
+Lifecycle
+
+Website - Website configuration information in case of static website
+
+Versioning
+
+Policy and acl
+
+CORS - Cross origin resource sharing - Supports configuring your bucket to allow cross-origin requests 
+
+Logging-
+
+
+S3 object subresources
+
+Acl
+
+Restore
+
+
+
+By default all S3 resources are private
+
+Only resource owner can access the resources
+
+Resource owner ==AWS account that creates the resource
+
+
+AWS account you use to create buckets and objects own the resources
+
+If you create a user in your account, you become parent owner and if the user you create upload  an object parent owner  own the object
+
+
+A bucket owner can  grant  cross account  permission to another AWS account (or other users in that account) to upload the object s
+
+The AWS account that uploads the object owns the object 
+
+The bucket owner does not have permission on the objects that other account  owns, with following exceptions:
+
+
+The bucket owner pays the bill, he can deny access to object or delete an object irrespective of who owns it
+
+The bucket owner can archive any objects or restore archived objects regardless of who owns them. Archival refers to the storage class used to store the objects.
+
+
+ACL - XML
+
+Bucket policy - JSON
+
+
+
+Amazon S3 evaluates all the relevant access policies, user policies, and resource-based policies (bucket policy, bucket ACL, object ACL)
+
+
+To perform a specific operation on a resource, an IAM user needs permission from both the parent AWS account to which it belongs and the AWS account that owns the resource.If the requester is an IAM user, Amazon S3 must determine if the parent AWS account to which the user belongs has granted the user necessary permission to perform the operation. In addition, if the request is for a bucket operation, such as a request to list the bucket content, Amazon S3 must verify that the bucket owner has granted permission for the requester to perform the operation.
+
+
+
+    If the request is for an operation on an object that the bucket owner does not own, in addition to making sure the requester has permissions from the object owner, Amazon S3 must also check the bucket policy to ensure the bucket owner has not set explicit deny on the object.
+    Note
+    A bucket owner (who pays the bill) can explicitly deny access to objects in the bucket regardless of who owns it. The bucket owner can also delete any object in the bucket
+
+A user must have permission from the parent account to perform the operation.
+
+This step applies only if the request is made by a user in an AWS account. If the request is made using root credentials of an AWS account, Amazon S3 skips this step.
+
+
+
+
+    Bucket context – In the bucket context, Amazon S3 evaluates policies owned by the AWS account that owns the bucket.
+    If the request is for a bucket operation, the requester must have permission from the bucket owner. If the request is for an object, Amazon S3 evaluates all the policies owned by the bucket owner to check if the bucket owner has not explicitly denied access to the object. If there is an explicit deny set, Amazon S3 does not authorize the request.
+    Object context – If the request is for an object, Amazon S3 evaluates the subset of policies owned by the object owner.
+    https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-auth-workflow-bucket-operation.html
+    https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-auth-workflow-object-operation.html
+
+    User context – If the requester is an IAM user, the user must have permission from the parent AWS account to which it belongs. In this step, Amazon S3 evaluates a subset of policies owned by the parent account (also referred as the context authority). This subset of policies includes the user policy that the parent attaches to the user. If the parent also owns the resource in the request (bucket, object), Amazon S3 evaluates the corresponding resource policies (bucket policy, bucket ACL, and object ACL) at the same time.
+    Note
+    If the parent AWS account owns the resource (bucket or object), it can grant resource permissions to its IAM user by using either the user policy or the resource policy.
+
+    Bucket context – In this context, Amazon S3 evaluates policies owned by the AWS account that owns the bucket.
+    If the AWS account that owns the object in the request is not same as the bucket owner, in the bucket context Amazon S3 checks the policies if the bucket owner has explicitly denied access to the object. If there is an explicit deny set on the object, Amazon S3 does not authorize the request.
+    Object context – The requester must have permissions from the object owner to perform a specific object operation. In this step, Amazon S3 evaluates the object ACL.
+    Note
+    If bucket and object owners are the same, access to the object can be granted in the bucket policy, which is evaluated at the bucket context. If the owners are different, the object owners must use an object ACL to grant permissions. If the AWS account that owns the object is also the parent account to which the IAM user belongs, it can configure object permissions in a user policy, which is evaluated at the user context. 
+
+Account A can also directly grant a user in Account B permissions using a bucket policy. But the user will still need permission from the parent account, Account B, to which the user belongs, even if Account B does not have permissions from Account A. As long as the user has permission from both the resource owner and the parent account, the user will be able to access the resource.
+
+    Amazon EFS supports highly parallelized workloads and is designed to meet the performance needs of big data and analytics, media processing, content management, web serving, and home directories. 
+    EFS - There are two different performance modes available for Amazon EFS: General Purpose and Max I/O. 
+    General Purpose performance mode is the default mode and is appropriate for most file systems.
+    overall Amazon EFS workload will exceed 7,000 file operations per second per file system, we recommend the files system use Max I/O performance mode. 
+    Amazon EFS is optimized to burst at high-throughput levels for short periods of time
+    There are three levels of access control to consider when planning your EFS file system security: IAM permissions for API calls; security groups for EC2 instances and mount targets; and Network File System-level users, groups, and permissions.
+    only pay for the amount of storage you put into your file system.There are no charges for bandwidth or requests, 
+
+
+
+
 
 
