@@ -17,3 +17,55 @@ Use cases require a highly available and scalable database because downtime or p
 * Provisioned throughput Capacity.
 * Write throughout capacity - every 10 units.  
 * Read throughput capacity - every 50 units. 
+
+
+
+***
+
+### DynamoDB
+
+Fast and flexible non relational database for any scale
+
+
+DynamoDB:
+
+Automatically  scales throughout capacity to meet workload demands
+
+Partitions and repartitions your data  as your table size grows
+
+Synchrounously replicates data to three distinct locations/facilities in a region.
+
+
+
+When reading data from DynamoDB, users can specify whether they want the read to be eventually consistent (Default)or strongly consistent:
+
+
+
+    Eventually consistent reads (the default) – The eventual consistency option maximizes your read throughput. However, an eventually consistent read might not reflect the results of a recently completed write. All copies of data usually reach consistency within a second. Repeating a read after a short time should return the updated data.
+    Strongly consistent reads — In addition to eventual consistency, DynamoDB also gives you the flexibility and control to request a strongly consistent read if your application, or an element of your application, requires it. A strongly consistent read returns a result that reflects all writes that received a successful response before the read.
+
+
+
+
+
+DynamoDB supports GET/PUT operations by using a user-defined primary key. 
+
+DynamoDB also provides flexible querying by letting you query on nonprimary key attributes using global secondary indexes and local secondary indexes.
+
+
+A primary key can be either a single-attribute partition key or a composite partition-sort key. A single-attribute partition key could be, for example, UserID. Such a single attribute partition key would allow you to quickly read and write data for an item associated with a given user ID.
+
+DynamoDB indexes a composite partition-sort key as a partition key element and a sort key element. This multipart key maintains a hierarchy between the first and second element values.
+
+
+
+### Charges
+
+Each DynamoDB table has provisioned read-throughput and write-throughput associated with it. Y
+
+lso, DynamoDB charges for data storage as well as the standard internet data transfer fees.
+
+‘However, if you want to exceed throughput rates of 10,000 write capacity units or 10,000 read capacity units for an individual table, you must first contact Amazon. ‘
+
+
+The smallest provisioned throughput you can request is 1 write capacity unit and 1 read capacity unit for both auto scaling and manual throughput provisioning. 
