@@ -7,6 +7,7 @@ Amazon S3/Glacier - Application is actually talking with restful interface, http
 
 
 # AWS block storage offering - 
+![EBS summary](https://github.com/sisingh1212/Docs/blob/master/image.png)
 * Amaz EC2 instance store - local to instance, non-persistent data-- endures reboot, data not replicated by default but can be tweaked, no snapshot support, SSD and HDD offering  
 * EBS SSD Backed volumes
 * EBS HDD backed volumes
