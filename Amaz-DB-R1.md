@@ -78,6 +78,7 @@ Since queries involved in the queries are processed and columnar data is stored 
 * Compute Node hours
 * Baskup
 * Data tranfer within VPC
+No charge for data transferred b/w Amazon redshift and s3 within the same region for backup, restore, load and unload  ops.
 ***
 
 * **Security**
