@@ -13,14 +13,16 @@ Database > Collection(Table) > Document(ROW) > Key Value Pairs(Fields)
 # Data warehousing
 **Redshift** - OLAP  
 Cognos, Jaspersoft, SQL Server, Oracle Hyperion - Used to pull very large and complex data
+***
 
-#Elastic cache
+### Elastic cache
 Webservice which makes it easy to deploy, operate, and scale an in-memory cache in the cloud.
 
 Support 2 open-source in-memory caching engines:
 * Memcached
 * Redis
-
+***
+### RDS 
 # Back Ups - Automated backups and DB snapshots  
 * **Automated Backups** - Allows recover yr db to any point in the time within the **retention period**. Retention period - **1 to 35 days**. They take full daily snapshot and will also store transaction logs throughout the day.  
 * When you do recovery, AWS will first choose the most recent daily backup, and then apply trnx logs relevant to that day.. This allows u to do a point in time recovery down to a second, within the retention period.
@@ -70,10 +72,13 @@ Since queries involved in the queries are processed and columnar data is stored 
 * Does not requires indexes or materialized views and so uses lesss space that trad relationa databases systems.
 * When lloading data into empty table, RS autimatically samples your data and selects the most appropriate compression scheme.  
 * **MPP** - Massively parally processing - automatically distributes data and query load across all nodes.Easy to add nodes to data warehouse and enabes to maintain fast query performance as your data warehouse grows.  
+***
+
 * **Pricing** - 
 * Compute Node hours
 * Baskup
 * Data tranfer within VPC
+***
 
 * **Security**
 1. Encrypted in transit using SSL
