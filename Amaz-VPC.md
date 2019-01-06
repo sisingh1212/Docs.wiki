@@ -18,14 +18,14 @@ Custome defined virtual network within AWS cloud.
 Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
 Enables to launch AWS resources into virtual network that you have defined
 Complete control over your Virtual networking environment including selection of IP address, subnets, routing tables and network gateways.You can also create hardware VPN between your corporate dc and  
-* VPC  ****leverage multiple layers of security, ****including security groups and network access control lists  
+* VPC  ****leverage multiple layers of security**** including security groups and network access control lists  
 
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
 
-Gateway type endpoints are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
+****Gateway type endpoints**** are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
 
-Interface type endpoints - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect  
+****Interface type endpoints **** - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect  
 VPN connection-hours are billed for any time your VPN connections are in the "available" state.   
 
 
@@ -33,9 +33,9 @@ Data transfer charges are not incurred when accessing Amazon Web Services, such 
 you access AWS resources via your VPN connection, you will incur Internet data transfer charges.  
 
 ### When traffic goes over internet  
-Two instances in a region - traffic stays with in amazon
-Two instacnes in a different region - traffic stays whithin azamaon if instances belong to inter region vpc peering peered vpcs
-Two instances in a different regions with now peerring, traffic may go out of amazon network  
+* Two instances in a region - traffic stays with in amazon
+* Two instacnes in a different region - traffic stays whithin azamaon if instances belong to inter region vpc peering peered vpcs
+* Two instances in a different regions with no peerring, traffic may go out of amazon network  
 Amazon VPC supports five (5) IP address ranges, one (1) primary and four (4) secondary for IPv4.   
 Currently you can *create 200 subnets per VPC*. If you would like to create more, please submit a case at the support center.  
 Min size of subnet is /28 - 14 IP addresses(IPv4)
