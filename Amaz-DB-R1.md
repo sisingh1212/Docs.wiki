@@ -111,6 +111,20 @@ Caching improves application performance by storing critical pieces of data in m
 Aurora replicas( currently 15)
 MySQL read replicas( currently 5)
 
+***
+### Redshift pricing
+
+Amazon Redshift supports automated and manual snapshots of the data warehouse. These backups are stored in Amazon S3. Redshift doesn't charge for backup storage up to 100% of the provisioned storage of an active data warehouse cluster. Beyond this limit or if the Redshift cluster is terminated, backups will be billed at the standard Amazon S3 rate.
+
+Your Amazon Redshift data warehouse cluster will remain available in the event of a drive failure however you may see a slight decline in performance for certain queries. In the event of a drive failure, Amazon Redshift will transparently use a replica of the data on that drive which is stored on other drives within that node. In addition, Amazon Redshift will attempt to move your data to a healthy drive or will replace your node if it is unable to do so. Single node clusters do not support data replication. In the event of a drive failure you will need to restore the cluster from snapshot on S3. We recommend using at least two nodes for production.
+
+### Currently, Amazon Redshift only supports Single-AZ deployments. 
+
+mazon Redshift replicates all your data within your data warehouse cluster when it is loaded and also continuously backs up your data to S3. Amazon Redshift always attempts to maintain at least three copies of your data (the original and replica on the compute nodes and a backup in Amazon S3). Redshift can also asynchronously replicate your snapshots to S3 in another region for disaster recovery.
+
+
+***
+
 
 
 
