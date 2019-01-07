@@ -1,5 +1,12 @@
 # EC2
 * Provided developers the tools to build failure resilient applications and isolate themselves from common failure scenarios.
+***
+### EC2
+The minimum charge for per-second billing is now one minute rather than one hour, which will likely result in us paying less for compute instances going forward.
+Per second billing applies to linux RI, Spot and On demand , EMR and  AWS Batch
+Dedicated Per Region Fee is billed on an hourly basis.
+
+***
 
 ### Options
 
