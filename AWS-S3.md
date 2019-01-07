@@ -345,6 +345,29 @@ Account A can also directly grant a user in Account B permissions using a bucket
     There are three levels of access control to consider when planning your EFS file system security: IAM permissions for API calls; security groups for EC2 instances and mount targets; and Network File System-level users, groups, and permissions.
     only pay for the amount of storage you put into your file system.There are no charges for bandwidth or requests, 
 
+***
+### S3
+Amazon S3 provides a number of encryption mechanisms to secure and protect your data when at rest, giving you the flexibility to select the most appropriate way of managing your keys. These include:
+1. Server-Side encryption with S3 managed keys (SSE-S3)
+2. Server-Side encryption with KMS Managed keys (SSE-KMS)
+3. Server-Side encryption with customer managed keys (SSE-C)
+4. Client-Side encryption with customer managed keys (CSE-C)
+5. Client-Side encryption with KMS Managed keys (CSE-KMS)
+
+S3 Bucket Policies allow you to set conditions with the Policy, for example allowing specific IP subnets to access the Bucket and perhaps restricting a specific IP address. 
+An explicit deny within the policy will always take precedence over an ‘allow’. Access of least privilege will always over-rule where conflicts between policies exist. 
+granting access to specific objects through the use of Access Control Lists (ACLs), allowing a more finely grained access approach than a Bucket Policy. 
+
+* This will generate an additional line for a new Grantee. The Grantee options are as follows: o Everyone – This will allow access to this object by anyone, and that doesn’t just mean any AWS users, but anyone with access to the Internet o Authenticated AWS Users – This option will only allow IAM users or other AWS Accounts to access the object via a signed request o Log Delivery – This allows logs to be written to the Bucket when it is being used to store server access logs o Me – This relates to your current IAM AWS User Account
+
+To ensure that no-one can access your Origin Bucket unless they are going via your CDN then you can create an Origin Access Identity (OAI) and associate that with your CloudFront Distribution. 
+
+
+*************************************************************
+
+
+***
+
 
 
 
