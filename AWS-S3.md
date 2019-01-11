@@ -224,7 +224,12 @@ o Me – This relates to your current IAM AWS User Account
 To ensure that no-one can access your Origin Bucket unless they are going via your CDN then you can create an Origin Access Identity (OAI) and associate that with your CloudFront Distribution. 
 
 
+***
+There are three major costs associated with S3:
 
+Storage cost: charged per GB / month. ~ $0.03 / GB / month, charged hourly
+API cost for operation of files: ~$0.005 / 10000 read requests, write requests are 10 times more expensive
+Data transfer outside of AWS region: ~$0.02 / GB to different AWS region, ~$0.06 / GB to the internet.
 
 
 ***
