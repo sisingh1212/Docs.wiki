@@ -368,7 +368,16 @@ To ensure that no-one can access your Origin Bucket unless they are going via yo
 
 ***
 
+Here are some common use cases of S3:
 
+At a very basic level, S3 can be a host for a company’s documents and files and mapped as a file server. These files can be encrypted with Amazon Key Management Service (KMS) keys.
+S3 can be be used to host a static website’s contents. Its contents can be cached using CloudFront content delivery network.
+S3 is a popular choice for storing log files. This includes:
+Log files from native AWS services like CloudTrail, Lambda or CloudWatch
+Log files from application and third-party tools
+It’s used as a backup service by some AWS services to store snapshots, or database backups.
+It can be used a source or destination for data movement. For example, Amazon Redshift can import from and export data to S3. Amazon Elastic MapReduce can use S3 as EMR File System (EMRFS). Other use cases can include S3 as part of an enterprise data lake.
+Particular types of data stored in S3 can be directly queried from analytics applications like Amazon Athena with Structured Query Language (SQL).
 
 
 
