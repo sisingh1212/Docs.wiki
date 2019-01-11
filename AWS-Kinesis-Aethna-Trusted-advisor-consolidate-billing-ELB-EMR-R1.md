@@ -234,7 +234,7 @@ Metrics provided at load balancer and target group levels
     Supports HTTP/HTTPS and 1- 65535 
     ALB SUPPORTS  SSL termination  doe HTTP listeners
     Each listener has a default rule - consists of priority,  Action (the and target group)and optional host condition and path condition
-
+https://www.sumologic.com/blog/amazon-web-services/aws-elb-alb/
 ALB can have 10 rules per ALB
 
 Use API
