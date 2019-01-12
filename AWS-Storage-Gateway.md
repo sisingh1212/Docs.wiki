@@ -3,6 +3,8 @@ It is a service that connects an on-premise hybrid appliance with AWS based clou
 
 Exposes compatible iSCSI interface on the front end to easily integrate with existing backup applications and represents an other disk drive  
 
+AWS Storage Gateway, by default, uploads data using SSL and provides data encryption at rest when stored in S3 or Glacier using AES-256 
+
 This service enables you to securely storage data to AWS cloud for scalable and cost efffective storage.
 
 
