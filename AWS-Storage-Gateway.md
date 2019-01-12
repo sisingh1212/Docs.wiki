@@ -1,6 +1,8 @@
 # AWS storage gateway 
 It is a service that connects an on-premise hybrid appliance with AWS based cloud storage infrastructure to provide seamless and secure integration between organisation IT env and AWS cloud based storage.
 
+Exposes compatible iSCSI interface on the front end to easily integrate with existing backup applications and represents an other disk drive  
+
 This service enables you to securely storage data to AWS cloud for scalable and cost efffective storage.
 
 
