@@ -269,6 +269,17 @@ Yes, when creating your file share you can enable access to Requester Pays S3 b
 
 You can run only file, cached volume, and tape gateways on an Amazon EC2 instance.
 
+***
+
+*****************
+Storage Gateway
+*****************
+IFile Gateway file shares may be added against any global partition Amazon S3 bucket.
+
+Currently, the hardware appliance supports running only one gateway at a time.
+
+
+
 
 
 
