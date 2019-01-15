@@ -275,22 +275,23 @@ API Gateway
 **************
 * Chat applications 
 * Real-time dashboards such as stock tickers 
-* Real-time alerts and notifications 
+* Real-time alerts and notifications   
+
 latency on S3 operations depends on key names since prefix similarities become a bottleneck at more than about 100 requests per second. 
 
+***
+### ELB
 ********
-ELB
-********
- USING ELBS with AUTO SCALING GROUP TO HANDLE INCREASED LOAD
-After you attach a load balancer to an existing auto scaling group it automatically registers the instances in the group and  and distributed traffic  incoming traffic to the instances:.
-Attach load balancer:
-Adding > added and >> in - service state
-After load balancer inters In-Service state only ELB can terminate  replace instances
-If connection draining is enabled ELB wait for in - flight requests  complete or for maximum timeout to expire
+**USING ELBS with AUTO SCALING GROUP TO HANDLE INCREASED LOAD**
+After you attach a load balancer to an existing auto scaling group it automatically registers the instances in the group and  and distributed traffic  incoming traffic to the instances:.  
+Attach load balancer:  
+Adding > added and >> in - service state  
+After load balancer inters In-Service state only ELB can terminate  replace instances  
+If connection draining is enabled ELB wait for in - flight requests  complete or for maximum timeout to expire  
 Connection draining  not enabled on classic load balancer by default and needs to be enabled
-ELB sends data about ELB and instances to cloud watch 
-Cloudwatch collects performance data of the instances and present it as metrics
-After you attach a load balancer to your Auto Scaling group, you can create scaling policies that use Elastic Load Balancing metrics to scale your application automatically.
+**ELB sends data about ELB and instances to cloud watch**
+**Cloudwatch collects performance data of the instances and present it as metrics**
+** After you attach a load balancer to your Auto Scaling group, you can create scaling policies that use Elastic Load Balancing metrics to scale your application automatically.**
 
 create a load balancer in the same region as the Auto Scaling group
 When you enable Auto Scaling group metrics, Auto Scaling sends sampled data to CloudWatch every minute.
@@ -301,18 +302,18 @@ use the put-metric-alarm command to update each alarm. 
 When you create the launch configuration using the AWS Management Console, on the Configure Details page, select Enable CloudWatch detailed monitoring. Other wise basic monitoring is enabled
 
 
-If you attached one or more load balancers or target groups to your Auto Scaling group, the group does not, by default, consider an instance unhealthy and replace it if it fails the load balancer health checks.
-However, you can optionally configure the Auto Scaling group to use Elastic Load Balancing health checks
+If you attached one or more load balancers or target groups to your Auto Scaling group, **the group does not, by default, consider an instance unhealthy and replace **it if it fails the load balancer health checks.
+However, **you can optionally configure the Auto Scaling group to use Elastic Load Balancing health checks**
 
 
-he EC2 status checks are the default health checks for Amazon EC2 Auto Scaling and do not require any special configuration. 
+**he EC2 status checks are the default health checks for Amazon EC2 Auto Scaling and do not require any special configuration**. 
 
 When the alarm changes to the ALARM state and remains in that state for a number of periods, it invokes one or more actions. The actions can be a message sent to an Auto Scaling group to change the desired capacity of the group.
 
 
-Amazon SNS can deliver notifications as HTTP or HTTPS POST, email (SMTP, either plaintext or in JSON format), or as a message posted to an Amazon SQS queue
+Amazon SNS can deliver notifications as **HTTP or HTTPS POST**, **email** (SMTP, either plaintext or in JSON format), or as a **message posted to an Amazon SQS queue**
 
-*******
+***
 AWS Config
 *********
 
@@ -323,7 +324,7 @@ AWS Config is a service which provides the user with an inventory of AWS Resourc
 https://aws.amazon.com/security/security-resources/
 
 
-******
+***
 EC2
 *******
 For Windows instances, the instance console output displays the last three system event log errors.
@@ -331,13 +332,20 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html#U
 
 After you attach an Amazon EBS volume to your instance, it is exposed as a block device. You can format the volume with any file system and then mount it. After you make the EBS volume available for use, you can access it in the same ways that you access any other volume. Any data written to this file system is written to the EBS volume and is transparent to applications using the device.
 
+### Instance store   
 You can specify the instance store volumes for your instance only when you launch an instance. You can't attach instance store volumes to an instance after you've launched it.
 
 
-You can specify the instance store volumes for your instance only when you launch an instance. You can't attach instance store volumes to an instance after you've launched it.After you launch an instance, the instance store volumes are available to the instance, but you can't access them until they are mounted. For Linux instances, the instance type determines which instance store volumes are mounted for you and which are available for you to mount yourself. For Windows instances, the EC2Config service mounts the instance store volumes for an instance. The block device driver for the instance assigns the actual volume name when mounting the volume, and the name assigned can be different than the name that Amazon EC2 recommends.
-Many instance store volumes are pre-formatted with the ext3 file system. SSD-based instance store volumes that support TRIM instruction are not pre-formatted with any file system. However, you can format volumes with the file system of your choice after you launch your instance. For more information, see Instance Store Volume TRIM Support. For Windows instances, the EC2Config service reformats the instance store volumes with the NTFS file system.
+You can specify the instance store volumes for your instance only when you launch an instance.  
+You can't attach instance store volumes to an instance after you've launched it.
+After you launch an instance, the **instance store volumes are available to the instance**, but you can't access them until they are mounted. 
+For Linux instances, the instance type determines which instance store volumes are mounted for you and which are available for you to mount yourself.   
+For Windows instances, the EC2Config service mounts the instance store volumes for an instance. The block device driver for the instance assigns the actual volume name when mounting the volume, and the name assigned can be different than the name that Amazon EC2 recommends.
+Many **instance store volumes are pre-formatted with the ext3 file system**. SSD-based instance store volumes that support TRIM instruction are not pre-formatted with any file system. However, you can format volumes with the file system of your choice after you launch your instance. For more information, see Instance Store Volume TRIM Support.   
+For Windows instances, the EC2Config service reformats the instance store volumes with the NTFS file system.
 
- If the instance type you choose for your instance supports instance store volumes, you must add them to the block device mapping for the instance when you launch it. After you launch the instance, you must ensure that the instance store volumes for your instance are formatted and mounted before you can use them. The root volume of an instance store-backed instance is mounted automatically.
+ If the instance type you choose for your instance supports instance store volumes, you must add them to the block device mapping for the instance when you launch it. After you launch the instance, you must ensure that the instance** store volumes for your instance are formatted and mounted before you can use them**. 
+**The root volume of an instance store-backed instance is mounted automatically.**
 
 
 
