@@ -72,6 +72,252 @@ S3DistCp supports the ability to request S3 to use SSE  when it writes data to S
 https://d1.awsstatic.com/whitepapers/AWS_Securing_Data_at_Rest_with_Encryption.pdf
 https://aws.amazon.com/security/security-resources/
 
+***
+User guide
+
+VPC Cloudwatch - Done
+ELB - Priority
+EC2
+S3
+Elastic beanstalk - priority
+Cloudtrail
+Simple AD
+SQS
+SNS
+Opswork
+Storage gateway and S3 read - Priority
+
+**************
+
+### AWS
+Service intended to monitor AWS resources and the applications  you run on AWS
+Use cloud watch to :
+Collect and track metrics
+Collect and monitor log files
+Set alarms and automatically react to changes in AWS resources
+
+Instance metadata - http://169.254.169.254/latest/meta-data/
+
+**********************
+TIPS
+**********************
+
+Default NACLs - all inbound and outbound allowed
+Défault SG - allow inbound traffic from default SG, outbound all allowed
+
+New NACL - everything denied
+New SG - Allows no inbound and allows all outbound traffic
+
+Security groups are associated with Network interfaces
+Incoming traffic is allowed based on the private IP of the instance
+(No public IP or elastic IP)
+
+* Allows all inbound traffic from other instances associated with the default security group (the security group specifies itself as a source security group in its inbound rules) 
+* Allows all outbound traffic from the instance. 
+Subnet must be associated with NACl and route tables
+
+**** S3 **** ACLS are resource based access policies manage access permissions to buckets and objects
+
+A bucket policy is a resource-based AWS Identity and Access Management (IAM) policy
+
+CORS allows client web applications that are loaded in one domain to interact with resources in another domain.
+
+S3 ACLs is a legacy access control mechanism that predates IAM.
+Whenever an AWS principal issues a request to S3, the authorization decision depends on the union of all the IAM policies, S3 bucket policies, and S3 ACLs that apply
+latency on S3 operations depends on key names since prefix similarities become a bottleneck at more than about 100 requests per second. 
+******
+ELB
+*****
+https://aws.amazon.com/elasticloadbalancing/features/#compare
+https://www.sumologic.com/blog/amazon-web-services/monitoring-aws-elb-cloudwatch/
+Best and concise
+TCP or UDP - Network load balancer
+HTTP/HTTPs - HTTP and HTTPs
+ALBs are priced per http request, Classic ELBs are priced by bandwidth consumption.
+A Classic Load Balancer is used for simple load balancing of traffic across multiple EC2 instances.
+
+
+An Application Load Balancer is more suited for Microservices based architecture or container-based architecture.
+*******
+RedshiftEMR
+Redshift and Elastic Map Reduce (EMR). These services are ideal for AWS customers to store large volumes of structured, semi-structured or unstructured data and query them quickly.
+Redshift - large volume of structural and relational dataset
+This can be an ideal solution for processing and summarizing high-volume sales, clickstream or other large datasets.
+https://www.sumologic.com/blog/amazon-web-services/migrating-aws-data-warehouses/
+Amazon Elastic MapReduce (EMR) is AWS’ managed Hadoop environment in the cloud.
+********
+EBS
+Root device volume
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html
+When creating an instance from AMI which has encrypted root volume  the resulting instance has encrypted root volume.
+We can create  AMI from running instance(backed by EBS storage) 
+We can create AMI with encrypted root volume from the following:
+1. Copying an EMI with unencrypted root volume to AMI with encrypted root volume.
+2. Copying an EMI with encrypted root  volume to AMI with encrypted root volume.
+3. Creating an  EMI with encrypted snapshots.
+https://aws.amazon.com/blogs/aws/new-encrypted-ebs-boot-volumes/
+
+instance store-backed instances do not support the Stop action
+If an EBS volume is the root device of an instance, you must stop the instance before you can detach the volume.
+Other EBS volume , unmount and detach 
+Using the console, you can change the DeleteOnTermination attribute when you launch an instance. To change this attribute for a running instance, you must use the command line.
+
+
+f you are unable to ping your instance, ensure that your inbound security group rules allow ICMP traffic for the Echo Request message from all sources
+f you are unable to issue a ping command from your instance, ensure that your outbound security group rules allow ICMP traffic for the Echo Request message to all destinations, or to the host that you are attempting to ping.
+
+Snapshots can be used to instantiate multiple new volumes, expand the size of a volume, or move volumes across Availability Zones. 
+Snapshots can be copies across regions
+the size must be equal to or greater than the snapshot size.
+
+By default, the root device volume for an AMI backed by Amazon EBS is deleted when the instance terminates. To change the default behavior, set the DeleteOnTermination attribute to false using a block device mapping.
+
+Data on any instance store volumes persists only during the life of the instance.
+
+****** CLOUDFRONT ****************
+OAI - Origin access Identity - restrict access to S3 bucket when content is served via cloudfront
+Create an Origin access identity user which will have access to S3 bucket and will  give requested file on request
+* CloudFront can access files in the bucket on behalf of users who are requesting your files through CloudFront. 
+* Users can't use Amazon S3 URLs to access your files. 
+
+Custom origins include Amazon EC2, Amazon S3 buckets configured as website endpoints, Elastic Load Balancing, and your own HTTP web servers.
+By using CloudFront, we can set up additional access restrictions like geo-restrictions, signed URLs, and signed cookies, to further constrain access to the content following different criteria.
+use CloudFront to deliver on-demand video or live streaming video using any HTTP origin.
+Elemental MediaPackage.
+
+custom origin, you can use custom headers to prevent users from bypassing CloudFront and requesting content directly from your origin.
+ Viewer Protocol Policy and Origin Protocol Policy ensure that your custom headers are encrypted between the viewer and your origin.
+Field-level encryption allows you to securely upload user-submitted sensitive information to your web servers. The sensitive information provided by your clients is encrypted at the edge closer to the user and remains encrypted throughout your entire application stack, ensuring that only applications that need the data—and have the credentials to decrypt it—are able to do so.
+
+To use field-level encryption, you configure your CloudFront distribution to specify the set of fields in POST requests that you want to be encrypted, and the public key to use to encrypt them. You can encrypt up to 10 data fields in a request. (You can't encrypt all of the data in a request with field-level encryption; you must specify individual fields to encrypt.)
+
+Bucket policies are limited to 20 KB in size.
+
+VIS - Version, id, Statement SEPARC -  SID, Effect, Priniciapal, Action, zresource, condition - Bucket policy
+With customer origin you cant transfer RTMP and private content
+
+price for CloudFront data transfer is lower than the price for Amazon S3 data transfer. 
+
+ you can specify an :
+Amazon S3 bucket or 
+a MediaStore container,
+a MediaPackage channel, 
+
+or a custom origin:
+ such as an Amazon EC2 instance or your own HTTP web server.
+
+*********
+S3 Bucket
+*********
+By default, you can create up to 100 buckets in each of your AWS accounts.
+
+https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html
+
+After you have created a bucket, you can't change its Region.
+
+requests from viewers and forwards them to your Amazon S3 origin:
+* DELETE 
+* GET 
+* HEAD 
+* OPTIONS 
+* PATCH 
+* POST 
+* PUT 
+CloudFront always caches responses to GET and HEAD requests. You can also configure CloudFront to cache responses to OPTIONS requests. CloudFront does not cache responses to requests that use the other methods.
+
+********
+Cloud watch
+********
+ Amazon CloudWatch does not aggregate data across regions. 
+Amazon CloudWatch uses Amazon SNS to send email
+
+********
+IAM
+*******
+Delegate Access Across AWS Accounts Using IAM Roles
+You share resources from one account to users in different account using cross account access
+You have two accouters production and developers
+You have to delegate access to developers account to access production bucket
+Copy the account Arn 
+Create a role in production and associate a policy which grants access to dev gap from devs account
+Go to developers account and all an inline policy(for other account) to developers group allowing  access to prod bucket
+Once done, login to dev account and switch roles
+
+
+
+**************
+API Gateway
+**************
+* Chat applications 
+* Real-time dashboards such as stock tickers 
+* Real-time alerts and notifications 
+latency on S3 operations depends on key names since prefix similarities become a bottleneck at more than about 100 requests per second. 
+
+********
+ELB
+********
+ USING ELBS with AUTO SCALING GROUP TO HANDLE INCREASED LOAD
+After you attach a load balancer to an existing auto scaling group it automatically registers the instances in the group and  and distributed traffic  incoming traffic to the instances:.
+Attach load balancer:
+Adding > added and >> in - service state
+After load balancer inters In-Service state only ELB can terminate  replace instances
+If connection draining is enabled ELB wait for in - flight requests  complete or for maximum timeout to expire
+Connection draining  not enabled on classic load balancer by default and needs to be enabled
+ELB sends data about ELB and instances to cloud watch 
+Cloudwatch collects performance data of the instances and present it as metrics
+After you attach a load balancer to your Auto Scaling group, you can create scaling policies that use Elastic Load Balancing metrics to scale your application automatically.
+
+create a load balancer in the same region as the Auto Scaling group
+When you enable Auto Scaling group metrics, Auto Scaling sends sampled data to CloudWatch every minute.
+
+
+use the put-metric-alarm command to update each alarm. 
+
+When you create the launch configuration using the AWS Management Console, on the Configure Details page, select Enable CloudWatch detailed monitoring. Other wise basic monitoring is enabled
+
+
+If you attached one or more load balancers or target groups to your Auto Scaling group, the group does not, by default, consider an instance unhealthy and replace it if it fails the load balancer health checks.
+However, you can optionally configure the Auto Scaling group to use Elastic Load Balancing health checks
+
+
+he EC2 status checks are the default health checks for Amazon EC2 Auto Scaling and do not require any special configuration. 
+
+When the alarm changes to the ALARM state and remains in that state for a number of periods, it invokes one or more actions. The actions can be a message sent to an Auto Scaling group to change the desired capacity of the group.
+
+
+Amazon SNS can deliver notifications as HTTP or HTTPS POST, email (SMTP, either plaintext or in JSON format), or as a message posted to an Amazon SQS queue
+
+*******
+AWS Config
+*********
+
+AWS Config is a service which provides the user with an inventory of AWS Resources in their account and a history of configuration changes to those resources
+
+
+
+https://aws.amazon.com/security/security-resources/
+
+
+******
+EC2
+*******
+For Windows instances, the instance console output displays the last three system event log errors.
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html#Using_ChangingInstanceInitiatedShutdownBehavior
+
+After you attach an Amazon EBS volume to your instance, it is exposed as a block device. You can format the volume with any file system and then mount it. After you make the EBS volume available for use, you can access it in the same ways that you access any other volume. Any data written to this file system is written to the EBS volume and is transparent to applications using the device.
+
+You can specify the instance store volumes for your instance only when you launch an instance. You can't attach instance store volumes to an instance after you've launched it.
+
+
+You can specify the instance store volumes for your instance only when you launch an instance. You can't attach instance store volumes to an instance after you've launched it.After you launch an instance, the instance store volumes are available to the instance, but you can't access them until they are mounted. For Linux instances, the instance type determines which instance store volumes are mounted for you and which are available for you to mount yourself. For Windows instances, the EC2Config service mounts the instance store volumes for an instance. The block device driver for the instance assigns the actual volume name when mounting the volume, and the name assigned can be different than the name that Amazon EC2 recommends.
+Many instance store volumes are pre-formatted with the ext3 file system. SSD-based instance store volumes that support TRIM instruction are not pre-formatted with any file system. However, you can format volumes with the file system of your choice after you launch your instance. For more information, see Instance Store Volume TRIM Support. For Windows instances, the EC2Config service reformats the instance store volumes with the NTFS file system.
+
+ If the instance type you choose for your instance supports instance store volumes, you must add them to the block device mapping for the instance when you launch it. After you launch the instance, you must ensure that the instance store volumes for your instance are formatted and mounted before you can use them. The root volume of an instance store-backed instance is mounted automatically.
+
+
+
+
 
  
 
