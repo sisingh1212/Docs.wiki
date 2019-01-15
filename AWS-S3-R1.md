@@ -1,15 +1,17 @@
-# S3 Simple storage service
+# S3 Simple storage service   
 
-Secure , durable, highly scalable object storage. Simple web service to retrieve any amountof data from anywhere in the world.
-S3  is aglobal resource, not dependent on regions
-****S3 Storage Classes can be configured at the object level**** and a single bucket can contain objects stored across S3 Standard, S3 Intelligent-Tiering, S3 Standard-IA, and S3 One Zone-IA
-Object storage - you save data files, pdfs , media files, cant install oS, applications, DBs
-Block storage - allows you to format the block and then partition it with the file system of your choice.
+Secure , durable, highly scalable object storage.  
+Simple web service to retrieve any amount of data from anywhere in the world.  
+S3  is a global resource, **not dependent on regions ** 
+
+****S3 Storage Classes can be configured at the object level**** and a single bucket can contain objects stored across S3 Standard, S3 Intelligent-Tiering, S3 Standard-IA, and S3 One Zone-IA  
+* Object storage - you save data files, pdfs , media files, **cant install oS, applications, DBs**  
+* Block storage - allows you to format the block and then partition it with the file system of your choice.
 
 ### Basics:
 * S3 object based -  allows uploading files
 * Files can be from **0 Bytes to 5 TB**
-Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a maximum of 5 terabytes. The largest object that can be uploaded in a single PUT is 5 gigabytes. For objects larger than 100 megabytes, customers should consider using the Multipart Upload capability.
+Individual Amazon S3 objects can range in size from a minimum of 0 bytes to a maximum of 5 terabytes. The largest object that can be uploaded in a single PUT is 5 gigabytes. For objects larger than 100 megabytes, customers should consider using the **Multipart Upload capability**.
 * Low latency and high throughput.
 * Files stored in buckets(folders in side a buckets)
 * Each bucket has a Universal namespace, unique  DNS.
@@ -141,9 +143,9 @@ can have versionaing on or off for LCM
 S3 buckets can be configured to  to create access logs  which logs all requests made to S3 bucket.
 * controlling access to Amazon S3 resources: 
 * Identity and Access Management (IAM) policies,
-* bucket policies- With bucket policies, customers can define rules which apply broadly across all requests to their Amazon S3 resources, such as granting write privileges to a subset of Amazon S3 resources. Customers can also restrict access based on an aspect of the request, such as HTTP referrer and IP address. 
-*Access Control Lists (ACLs)- With ACLs, customers can grant specific permissions (i.e. READ, WRITE, FULL_CONTROL) to specific users for an individual bucket or object.
-* Query String Authentication:With Query String Authentication, customers can create a URL to an Amazon S3 object which is only valid for a limited time 
+* bucket policies- With bucket policies, customers can define rules which apply broadly across all requests to their Amazon S3 resources, such as granting write privileges to a subset of Amazon S3 resources. Customers can also restrict access based on an aspect of the request, such as HTTP referrer and IP address.   
+* Access Control Lists (ACLs)- With ACLs, customers can grant specific permissions (i.e. READ, WRITE, FULL_CONTROL) to specific users for an individual bucket or object.
+* Query String Authentication: With Query String Authentication, customers can create a URL to an Amazon S3 object which is only valid for a limited time 
 *
 
 * **Encryption** - TLS/SSL(HTTPS)
@@ -236,9 +238,9 @@ Data transfer outside of AWS region: ~$0.02 / GB to different AWS region, ~$0.06
 
 Amazon Macie is an AI-powered security service that helps you prevent data loss by automatically discovering, classifying, and protecting sensitive data stored in Amazon S3. Amazon Macie uses machine learning to recognize sensitive data such as personally identifiable information (PII) or intellectual property, assigns a business value, and provides visibility into where this data is stored and how it is being used in your organization. Amazon Macie continuously monitors data access activity for anomalies and delivers alerts when it detects risk of unauthorized access or inadvertent data leaks.  
 
-Amazon Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL queries. Athena is serverless, so there is no infrastructure to setup or manage, and you can start analyzing data immediately. You don’t even need to load your data into Athena, it works directly with data stored in any S3 storage class. To get started, just log into the Athena Management Console, define your schema, and start querying. Amazon Athena uses Presto with full standard SQL support and works with a variety of standard data formats, including CSV, JSON, ORC, Apache Parquet and Avro. 
+Amazon Athena is an **interactive query service** that makes it **easy to analyze data in Amazon S3** using **standard SQL queries**. Athena is serverless, so there is no infrastructure to setup or manage, and you can start analyzing data immediately. You don’t even need to load your data into Athena, it works directly with data stored in any S3 storage class. To get started, just log into the Athena Management Console, define your schema, and start querying. Amazon Athena uses Presto with full standard SQL support and works with a variety of standard data formats, including CSV, JSON, ORC, Apache Parquet and Avro. 
 
-Amazon Redshift Spectrum is a feature of Amazon Redshift that enables you to run queries against exabytes of unstructured data in Amazon S3 with no loading or ETL required. When you issue a query, it goes to the Amazon Redshift SQL endpoint, which generates and optimizes a query plan. Amazon Redshift determines what data is local and what is in Amazon S3, generates a plan to minimize the amount of Amazon S3 data that needs to be read, requests Redshift Spectrum workers out of a shared resource pool to read and process data from Amazon S3.
+Amazon Redshift Spectrum is a feature of Amazon Redshift that enables you to **run queries against exabytes of unstructured data** in Amazon S3 with no loading or ETL required. When you issue a query, it goes to the Amazon Redshift SQL endpoint, which generates and optimizes a query plan. Amazon Redshift determines what data is local and what is in Amazon S3, generates a plan to minimize the amount of Amazon S3 data that needs to be read, requests Redshift Spectrum workers out of a shared resource pool to read and process data from Amazon S3.
 
 Amazon S3 Object Lock is a new Amazon S3 feature that blocks object version deletion during a customer-defined retention period so that you can enforce retention policies as an added layer of data protection or for regulatory compliance. 
 
@@ -249,7 +251,7 @@ Amazon S3 Object Lock is a new Amazon S3 feature that blocks object version dele
 Managing access in S3
 
 
-When granting permission, you decide who is getting the permission,  on which AWS S# resources and what actions  is he/she allowed on those resources
+When granting permission, you decide who is getting the permission,  on which AWS S3 resources and what actions  is he/she allowed on those resources
 
 
 S3 Bucket sub resources:
@@ -302,7 +304,7 @@ The bucket owner can archive any objects or restore archived objects regardless 
 
 ACL - XML
 
-Bucket policy - JSON
+Bucket policy(IAM format is JSON too) - JSON
 
 
 
