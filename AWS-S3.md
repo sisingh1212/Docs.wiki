@@ -384,6 +384,119 @@ It’s used as a backup service by some AWS services to store snapshots, or data
 It can be used a source or destination for data movement. For example, Amazon Redshift can import from and export data to S3. Amazon Elastic MapReduce can use S3 as EMR File System (EMRFS). Other use cases can include S3 as part of an enterprise data lake.
 Particular types of data stored in S3 can be directly queried from analytics applications like Amazon Athena with Structured Query Language (SQL).
 
+***
+
+Bucket and Object S3
+https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-auth-workflow-bucket-operation.html
+
+https://www.trek10.com/blog/aws-s3-permissions/
+
+
+all Amazon S3 resources—buckets, objects, and related subresources (for example, lifecycleconfiguration and website configuration)—are private
+Only resource owner the AWS account that created it  can access the resource
+Resource owner can optionally grant permissions  to  others by writing an access policy
+
+Access policies:(who has access to what)
+Resource based policy  - Access policy you attach with your resources (Bucket and object )
+User policies - Access policy you attach to your user accounts
+
+Bucket sub resources - Lifecycle, website, versioning,  logging , CORS, policy and acls
+Object subresources - acls, restore
+
+Resources owner creates one user and one bucket, now if the newly created user creates one object in the bucket the object belongs to Resources owner
+Bucket owner can grant cross account permission to another user to upload an object. The account that creates the object is the owner of the object and the Resource owner is not the owner of the object; however the resource owner can:
+1. Deny or delete the object 
+2. Archive or restore the object
+
+
+
+ACL - Each bucket and object has a ACL associated with it. An ACL is a list of grants  identifying grantee and  permission granted.
+Use ACls to provide read write  permissions to other AWS account - S3-specific XML schema
+
+
+Both bucket and object ACLs use the same XML schema.
+
+
+
+Bucket policy -  to grant other AWS account for IAM users access to bucket and objects in it . Objects permissions apply to he object that the bucket owner creates
+Bucket policies supplement and in some cases replace ACLs based policies
+
+Bucket policy JSON file
+
+User polices - You can use  AIM  to manage access to  amazon S3 resources. IAM can be used to create user, groups and roles and attaching access policies to them granting them access to AWS resources
+
+You cannot grant anonymous permissions in an IAM user policy, because the policy is attached to a user. 
+To perform a specific operation on a resource, an IAM user needs permission from both the parent AWS account to which it belongs and the AWS account that owns the resource.
+An object ACL is the only way to manage access to objects not owned by the bucket owner
+
+***
+https://cloudacademy.com/blog/amazon-s3-security-master-bucket-polices-acls/
+Bucket policy
+
+VS SEPARC
+
+Policies can implement very complex rules and permissions, ACLs are simplistic (they have ALLOW but no DENY). 
+
+you implement both ACLs and policies. The end permission set will be the least privilege union of both.
+
+
+When a bucket policy is applied the permissions assigned apply to all objects within the Bucket.
+Again similarly to IAM Policies, S3 Bucket Policies allow you to set conditions with the Policy, for example allowing specific IP subnets to access the Bucket and perhaps restricting a specific IP address. The example below shows how to implement such conditions.
+
+{“id””fffff,
+“version”:”67656776”, 
+“statement”:[
+{
+“Sid”:7657657678,
+“Effect”:”Allow”
+“Action”:[
+“S3:DeleteObject”,
+“S3:PutObjdt”
+],
+“Principal” :”*”,
+Resource:”arn:aws:s3:::cloud-academy”
+Condition:{
+{“IPadress”:”18.11.22.11”},
+{“NotIP address:”12.12.11.22””}
+}
+]
+}
+
+
+* This will generate an additional line for a new Grantee. The Grantee options are as follows: o Everyone – This will allow access to this object by anyone, and that doesn’t just mean any AWS users, but anyone with access to the Internet o Authenticated AWS Users – This option will only allow IAM users or other AWS Accounts to access the object via a signed request o Log Delivery – This allows logs to be written to the Bucket when it is being used to store server access logs o Me – This relates to your current IAM AWS User Account
+* Select the appropriate Grantee and apply the permissions required using the tick boxes and then click ‘Save’
+* Your Bucket ACL has now been updated
+
+
+ You will notice that even with the appropriate permissions, an IAM user will not be able to navigate to an S3 object URL because clicking the URL does not apply the IAM user’s permissions. The user could, of course, download an object through the GUI or an access key and the API. For an S3 URL to provide access to a user, a pre-signed URL must be generated with the CLI (or an SDK), or the object must be made public.
+
+Bucket policies allow users to easily grant cross-account access without having to create roles using the “Principal” IAM element. 
+
+User-based policies are frequently used to control access within the AWS ecosystem.
+Staying true to the ideology of least privilege, access is only granted if no explicit deny exists and an explicit allow exists.
+
+g IAM policies is probably the best way to go for managing permissions for authenticated users. If non-authenticated users need access you can then manage this using a bucket policy.
+
+
+Use IAM policies if:
+* You need to control access to AWS services other than S3. IAM policies will be easier to manage since you can centrally manage all of your permissions in IAM, instead of spreading them between IAM and S3.
+*  You have numerous S3 buckets each with different permissions requirements. IAM policies will be easier to manage since you don’t have to define a large number of S3 bucket policies and can instead rely on fewer, more detailed IAM policies.
+* You prefer to keep access control policies in the IAM environment.
+Use S3 bucket policies if:
+* You want a simple way to grant cross-account access to your S3 environment, without using IAM roles.
+* Your IAM policies bump up against the size limit (up to 2 kb for users, 5 kb for groups, and 10 kb for roles). S3 supports bucket policies of up 20 kb.
+* You prefer to keep access control policies in the S3 environment.
+If you’re still unsure of which to use, consider which audit question is most important to you:
+* If you’re more interested in “What can this user do in AWS?” then IAM policies are probably the way to go. You can easily answer this by looking up an IAM user and then examining their IAM policies to see what rights they have.
+* If you’re more interested in “Who can access this S3 bucket?” then S3 bucket policies will likely suit you better. You can easily answer this by looking up a bucket and examining the bucket policy.
+
+
+
+
+
+
+
+‘
 
 
 
