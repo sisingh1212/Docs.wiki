@@ -297,7 +297,37 @@ How they work together
 Taking a different approach to the same incident, Config and CloudTrail work very well together. While Config is a great starting point to find out what happened to your AWS resources, you can get the full picture by digging into your CloudTrail logs, too. You can correlate changes in Config with events that took place at the same time as reported by CloudTrail.
 
 Config merely watches and reports on instances of rules being violated. It doesn’t allow you to make changes to the resources from its console. You can integrate Config with IAM to set permissions for what a user can or cannot do within a resource. CloudTrail gives you more control in this regard. It integrates with CloudWatch Events to allow you to set automated rules-based responses to any event that occurs in your resources.
+***
+### Direct Connect
+************
+Direct connect
+*************
+AWS Direct Connect links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic cable.
+One end of this ethernet fiber optic cable  is connected to customer router and other to direct connect location router
+An AWS Direct Connect location provides access to AWS in the Region with which it is associated.
+Create a virtual interface to enable access to AWS services. A public virtual interface enables access to public services, such as Amazon S3. A private virtual interface enables access to your VPC. 
 
+supports both the IPv4 and IPv6
+AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China (Beijing))
+
+You can therefore use a single AWS Direct Connect connection to build multi-Region services.
+
+All networking traffic remains on the AWS global network backbone, regardless of whether you access public AWS services or a VPC in another Region.
+
+You can create a Direct Connect gateway in any public Region. Use it to connect your AWS Direct Connect connection over a private virtual interface to VPCs in your account that are located in different Regions. 
+
+Alternatively, you can create a public virtual interface for your AWS Direct Connect connection and then establish a VPN connection to your VPC in the remote Region
+
+Particularly for enterprises that cannot use the public Internet to transfer data for fear of compliance concerns, Direct Connect is a helpful workaround.
+
+WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is significantly more expensive as compared to a VPN.
+
+
+The hardware only VPN uses a hardware VPN device to connect the virtual private gateway on the AWS end to a customer VPN gateway on the customers end, via IPsec VPN tuneels.
+
+If your servers are in a major data center but not in EC2, you might consider using DirectConnect ports to get significantly higher bandwidth (you pay per port). 
+S3 Transfer Acceleration to get data into AWS faster simply by changing your API endpoints. 
+ EMR, using Hadoop to parallelize the problem. For multipart uploads on a higher-bandwidth network, a reasonable part size is 25–50MB. 
 
 .Config works well with CloudFormation to enable IT to create approved templates for every type of AWS resource. 
 
