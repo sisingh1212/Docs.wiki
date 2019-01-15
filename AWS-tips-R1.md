@@ -1,20 +1,29 @@
-https://cloudacademy.com/blog/page/4/ and acloudguru blogs are rich in information
-https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-KSDNs4nfg5ikp6yBN9l/exam_feedback
-and jayendra patil blog - http://jayendrapatil.com/aws-storage-gateway/
-I passed the exam a week ago. I just want to mention that there were a lot of questions on these topics: DynamoDB, Lambda, S3 and STS. I was surprised by how many out of the 65 questions were on those mentioned topics. To prepare for the exam, I took the following courses in Udemy: (1) acloud guru csaa course (2) Jon Bonso practice tests - I got his sampler version for free and because the sampler was good, I bought the full version with 6 sets of practice tests. Ryan's videos and Jon Bonso's practice tests were my two main resources and the reasons why I passed the exam on my first try. I also read a lot of whitepapers and watched Youtube videos. The Jon Bonso practice tests helped me a lot in terms of simulating the exam environment. My suggestion is for everyone to do a lot of readings and practice tests. Good luck!http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html
+blogs are rich in information:  
+* https://cloudacademy.com/blog/page/4/  
+* acloudguru blogs   
+* https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-KSDNs4nfg5ikp6yBN9l/exam_feedback  
+* jayendra patil blog - http://jayendrapatil.com/aws-storage-gateway  
 
-/32 subnet is valid - generally yes but in AWS there are 5 IPs reserved in any subnet by default so you can not create a subnet less then /28 https://aws.amazon.com/vpc/faqs/ Q. Is there a limit on how large or small a subnet can be? The minimum size of a subnet is a /28 (or 14 IP addresses.) for IPv4. Subnets cannot be larger than the VPC in which they are created. For IPv6, the subnet size is fixed to be a /64. Only one IPv6 CIDR block can be allocated to a subnet.
+***
+___I passed the exam a week ago. I just want to mention that there were a lot of questions on these topics: DynamoDB, Lambda, S3 and STS. I was surprised by how many out of the 65 questions were on those mentioned topics. To prepare for the exam, I took the following courses in Udemy: (1) acloud guru csaa course (2) Jon Bonso practice tests - I got his sampler version for free and because the sampler was good, I bought the full version with 6 sets of practice tests. Ryan's videos and Jon Bonso's practice tests were my two main resources and the reasons why I passed the exam on my first try. I also read a lot of whitepapers and watched Youtube videos. The Jon Bonso practice tests helped me a lot in terms of simulating the exam environment. My suggestion is for everyone to do a lot of readings and practice tests. Good luck!http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html___
+***
+### Subnet size and AWS subnect max and mini
+/32 subnet is valid - generally yes but **in AWS there are 5 IPs reserved in any subnet by default** so you can not create a subnet less then /28 https://aws.amazon.com/vpc/faqs/   
 
-The allowed block size is between a /28 netmask and /16 netmask.
+Q. Is there a limit on how large or small a subnet can be?   
+* The minimum size of a subnet is a /28 (or 14 IP addresses.) for IPv4. 
+* **Subnets cannot be larger than the VPC** in which they are created. 
+* For IPv6, the subnet size is fixed to be a /64. Only one IPv6 CIDR block can be allocated to a subnet.
+* The allowed block size is between a **/28 netmask** and **/16 netmask**.
 
 https://vceguide.com/which-of-the-following-are-use-cases-for-amazon-dynamodb/
 
-b/c while snapshot of an AWS EBS is taking place, that data is accessible
+**b/c while snapshot of an AWS EBS is taking place, that data is still accessible**
 ***
 
-DATA AT REST ENCRYPTION
+###  DATA AT REST ENCRYPTION
 
-Org policy or industry or govt resolution requires to encrypt data at rest 
+**Org policy** or **industry or govt resolution** requires to **encrypt data at rest** 
 
 completely automated AWS encryption solutions to manual, client-side options.
 S3 uses a concept called envelope encryption to protect data at rest. 
@@ -25,9 +34,9 @@ Components for encryption:
 3. Encryption keys to be used
 
 
-You control  the encryption method and entire KMI
-You control encryption method and AWS controls the KMI
-AWS controls KKMI as well as encryption method
+* You control  the encryption method and entire KMI  
+* You control encryption method and AWS controls the KMI  
+* AWS controls KKMI as well as encryption method  
 
 S3:
 
@@ -36,8 +45,10 @@ S3:
     2. Uses 256-bit Advanced Encryption Standard (AES) keys for both object and master keys
 
 
-By default, the Amazon S3 console, the AWS CLI version 1.11.108 and later, and all AWS SDKs released after May 2016 use Signature Version 4 signed requests sent to Amazon S3 over an SSL connection.
-2. SSE using customer provided keys : Use customer provided encrypted key to encamp the data, after encryption the data key is destroyed
+By default, the Amazon S3 console, the AWS CLI version 1.11.108 and later, and all AWS SDKs released after May 2016 use **Signature Version 4 signed requests** sent to Amazon S3 over an SSL connection.  
+
+
+2. SSE using customer provided keys : Use customer provided encrypted key to encamp the data, after encryption the data key is destroyed  
 3. SSE using KMS - Define AWS KMS Master key to  encrypt unique object key (date key)  that will ultimately encrypt your object 
     1. When object is uploaded a request is sent to KMS to create object key
     2. KMS generates the object key and encrypt it with master key you specified earlier
@@ -47,7 +58,7 @@ By default, the Amazon S3 console, the AWS CLI version 1.11.108 and later, and a
     1. To retrieve the encrypted object:
         1. S3 sends encrypted object key to KMS 
         2. LMS decrypted the encrypted object key using Master key  and retunes plaintext object key
-        3. With plaintext object key , S3 decrypts the encrypted object
+        3. With plaintext object key , S3 decrypts the encrypted object  
 EBS:
 
 Choose to encrypt using KMS Master key  which will encrypt unique volume key  and will ultimately encrypt the EBS volume
@@ -56,8 +67,8 @@ Choose to encrypt using KMS Master key  which will encrypt unique volume key  an
 2. AWS KMS generates a volume key encrypts it with KMS Master key and send the encrypted volume key and plaintext volume key to EC2
 3. Plaintext volume key is stored in  memory to encrypt and decrepit  all data going in and out of attached EBS volume.
 
-AMAzon Gaclier:
-Before written to disk data is always automatically encrypted using AES-256 
+Amazon Glacier:
+Before writing to disk,  data is always automatically encrypted using AES-256 
 
 AWS Storage Gateway:
 Transfers your data using SSL and stores data encrypted at rest
@@ -65,7 +76,7 @@ In S3 or Glacier using their respective server side encryption scheme
 
 Amazon EMR :
 
-S3DistCp  is amazon EMR feature that moves large amount of data from S3 to HDFS and vice-versa as well as between S3 buckets
+**S3DistCp  is amazon EMR feature** that moves large amount of data from S3 to HDFS and vice-versa as well as between S3 buckets
 S3DistCp supports the ability to request S3 to use SSE  when it writes data to S3 bucket
 
 
@@ -89,14 +100,14 @@ Storage gateway and S3 read - Priority
 
 **************
 
-### AWS
-Service intended to monitor AWS resources and the applications  you run on AWS
-Use cloud watch to :
-Collect and track metrics
-Collect and monitor log files
-Set alarms and automatically react to changes in AWS resources
+### Cloudwatch  
+Service intended to monitor AWS resources and the applications  you run on AWS.  
+Use cloud watch to:
+* Collect and track metrics
+* Collect and monitor log files
+* Set alarms and automatically react to changes in AWS resources
 
-Instance metadata - http://169.254.169.254/latest/meta-data/
+**Instance metadata - http://169.254.169.254/latest/meta-data/**
 
 **********************
 TIPS
@@ -108,15 +119,19 @@ Défault SG - allow inbound traffic from default SG, outbound all allowed
 New NACL - everything denied
 New SG - Allows no inbound and allows all outbound traffic
 
-Security groups are associated with Network interfaces
-Incoming traffic is allowed based on the private IP of the instance
-(No public IP or elastic IP)
+Security groups are associated with Network interfaces  
+Incoming traffic is allowed based on the private IP of the instance  
+(No public IP or elastic IP)  
 
+Security groups:
 * Allows all inbound traffic from other instances associated with the default security group (the security group specifies itself as a source security group in its inbound rules) 
 * Allows all outbound traffic from the instance. 
-Subnet must be associated with NACl and route tables
 
-**** S3 **** ACLS are resource based access policies manage access permissions to buckets and objects
+**Subnet must be associated with NACl and route tables**
+
+** S3 **  
+
+** ACLS are resource based access policies manage access permissions to buckets and objects
 
 A bucket policy is a resource-based AWS Identity and Access Management (IAM) policy
 
@@ -124,99 +139,108 @@ CORS allows client web applications that are loaded in one domain to interact wi
 
 S3 ACLs is a legacy access control mechanism that predates IAM.
 Whenever an AWS principal issues a request to S3, the authorization decision depends on the union of all the IAM policies, S3 bucket policies, and S3 ACLs that apply
-latency on S3 operations depends on key names since prefix similarities become a bottleneck at more than about 100 requests per second. 
-******
+latency on S3 operations depends on key names since prefix similarities become a bottleneck at more than about 100 requests per second.   
+
+***
 ELB
 *****
-https://aws.amazon.com/elasticloadbalancing/features/#compare
-https://www.sumologic.com/blog/amazon-web-services/monitoring-aws-elb-cloudwatch/
-Best and concise
-TCP or UDP - Network load balancer
-HTTP/HTTPs - HTTP and HTTPs
-ALBs are priced per http request, Classic ELBs are priced by bandwidth consumption.
-A Classic Load Balancer is used for simple load balancing of traffic across multiple EC2 instances.
+https://aws.amazon.com/elasticloadbalancing/features/#compare  
+https://www.sumologic.com/blog/amazon-web-services/monitoring-aws-elb-cloudwatch/  
 
-
-An Application Load Balancer is more suited for Microservices based architecture or container-based architecture.
+Best and concise:  
+**TCP or UDP** - Network load balancer  
+**HTTP/HTTPs** - HTTP and HTTPs  
+* ALBs are priced per http request, Classic ELBs are priced by bandwidth consumption.  
+* A Classic Load Balancer is used for simple load balancing of traffic across multiple EC2 instances.  
+* An Application Load Balancer is more suited for Microservices based architecture or container-based architecture.  
 *******
-RedshiftEMR
-Redshift and Elastic Map Reduce (EMR). These services are ideal for AWS customers to store large volumes of structured, semi-structured or unstructured data and query them quickly.
-Redshift - large volume of structural and relational dataset
-This can be an ideal solution for processing and summarizing high-volume sales, clickstream or other large datasets.
-https://www.sumologic.com/blog/amazon-web-services/migrating-aws-data-warehouses/
-Amazon Elastic MapReduce (EMR) is AWS’ managed Hadoop environment in the cloud.
-********
-EBS
-Root device volume
+Redshift\EMR  
+Redshift and Elastic Map Reduce (EMR). These services are ideal for AWS customers to store large volumes of structured, semi-structured or unstructured data and query them quickly.  
 
-https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html
+**Redshift** - large volume of structural and relational dataset
+This can be an ideal solution for **processing and summarizing** **high-volume sales, clickstream **or other large datasets.  
+https://www.sumologic.com/blog/amazon-web-services/migrating-aws-data-warehouses/  
+Amazon Elastic MapReduce (EMR) is AWS’ managed Hadoop environment in the cloud.  
+***
+
+### EBS Root device volume
+  
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html  
+
 When creating an instance from AMI which has encrypted root volume  the resulting instance has encrypted root volume.
-We can create  AMI from running instance(backed by EBS storage) 
+We can create  AMI from running instance(backed by EBS storage)   
 We can create AMI with encrypted root volume from the following:
 1. Copying an EMI with unencrypted root volume to AMI with encrypted root volume.
 2. Copying an EMI with encrypted root  volume to AMI with encrypted root volume.
-3. Creating an  EMI with encrypted snapshots.
+3. Creating an  EMI with encrypted snapshots.  
 https://aws.amazon.com/blogs/aws/new-encrypted-ebs-boot-volumes/
 
-instance store-backed instances do not support the Stop action
-If an EBS volume is the root device of an instance, you must stop the instance before you can detach the volume.
-Other EBS volume , unmount and detach 
+**instance store-backed instances do not support the Stop action**  
+
+**If an EBS volume is the root device of an instance, you must stop the instance before you can detach the volume.**  
+Other EBS volume , unmount and detach   
+
 Using the console, you can change the DeleteOnTermination attribute when you launch an instance. To change this attribute for a running instance, you must use the command line.
 
 
-f you are unable to ping your instance, ensure that your inbound security group rules allow ICMP traffic for the Echo Request message from all sources
+if you are unable to ping your instance, ensure that your **inbound security group rules allow ICMP traffic** for the **Echo Request message** from all sources
 f you are unable to issue a ping command from your instance, ensure that your outbound security group rules allow ICMP traffic for the Echo Request message to all destinations, or to the host that you are attempting to ping.
-
-Snapshots can be used to instantiate multiple new volumes, expand the size of a volume, or move volumes across Availability Zones. 
-Snapshots can be copies across regions
-the size must be equal to or greater than the snapshot size.
+  
+### Sanpshots  
+* Snapshots can be used to instantiate multiple new volumes, expand the size of a volume, or move volumes across Availability Zones.   
+* Snapshots can be copied across regions  
+* the size must be equal to or greater than the snapshot size.  
 
 By default, the root device volume for an AMI backed by Amazon EBS is deleted when the instance terminates. To change the default behavior, set the DeleteOnTermination attribute to false using a block device mapping.
 
-Data on any instance store volumes persists only during the life of the instance.
+**Data on any instance store volumes persists only during the life of the instance.**
+***  
 
-****** CLOUDFRONT ****************
-OAI - Origin access Identity - restrict access to S3 bucket when content is served via cloudfront
+** CLOUDFRONT **  
+**OAI** - Origin access Identity - restrict access to S3 bucket when content is served via cloudfront
 Create an Origin access identity user which will have access to S3 bucket and will  give requested file on request
 * CloudFront can access files in the bucket on behalf of users who are requesting your files through CloudFront. 
-* Users can't use Amazon S3 URLs to access your files. 
+* Users can't use Amazon S3 URLs to access your files.   
 
-Custom origins include Amazon EC2, Amazon S3 buckets configured as website endpoints, Elastic Load Balancing, and your own HTTP web servers.
-By using CloudFront, we can set up additional access restrictions like geo-restrictions, signed URLs, and signed cookies, to further constrain access to the content following different criteria.
+Custom origins include Amazon EC2, Amazon S3 buckets configured as website endpoints, Elastic Load Balancing, and your own HTTP web servers.  
+
+By using CloudFront, we can set up additional access restrictions like **geo-restrictions, signed URLs, and signed cookies** to further constrain access to the content following different criteria.  
 use CloudFront to deliver on-demand video or live streaming video using any HTTP origin.
 Elemental MediaPackage.
 
-custom origin, you can use custom headers to prevent users from bypassing CloudFront and requesting content directly from your origin.
- Viewer Protocol Policy and Origin Protocol Policy ensure that your custom headers are encrypted between the viewer and your origin.
-Field-level encryption allows you to securely upload user-submitted sensitive information to your web servers. The sensitive information provided by your clients is encrypted at the edge closer to the user and remains encrypted throughout your entire application stack, ensuring that only applications that need the data—and have the credentials to decrypt it—are able to do so.
+custom origin, you can use **custom headers** to prevent users from bypassing CloudFront and requesting content directly from your origin.  
+Viewer Protocol Policy and Origin Protocol Policy ensure that your custom headers are encrypted between the viewer and your origin.
+**Field-level encryption** allows you to securely upload user-submitted sensitive information to your web servers. The sensitive information provided by your clients is encrypted at the edge closer to the user and remains encrypted throughout your entire application stack, ensuring that only applications that need the data—and have the credentials to decrypt it—are able to do so.
 
 To use field-level encryption, you configure your CloudFront distribution to specify the set of fields in POST requests that you want to be encrypted, and the public key to use to encrypt them. You can encrypt up to 10 data fields in a request. (You can't encrypt all of the data in a request with field-level encryption; you must specify individual fields to encrypt.)
+With custom origin you cant transfer RTMP and private content  
 
-Bucket policies are limited to 20 KB in size.
+price for CloudFront data transfer is lower than the price for Amazon S3 data transfer.   
 
-VIS - Version, id, Statement SEPARC -  SID, Effect, Priniciapal, Action, zresource, condition - Bucket policy
-With customer origin you cant transfer RTMP and private content
-
-price for CloudFront data transfer is lower than the price for Amazon S3 data transfer. 
-
- you can specify an :
+you can specify an :
 Amazon S3 bucket or 
 a MediaStore container,
 a MediaPackage channel, 
 
-or a custom origin:
- such as an Amazon EC2 instance or your own HTTP web server.
+or a custom origin:  
+such as an Amazon EC2 instance or your own HTTP web server.
 
-*********
+***
 S3 Bucket
 *********
-By default, you can create up to 100 buckets in each of your AWS accounts.
+
+Bucket policies are limited to 20 KB in size.
+
+VIS - Version, id, Statement  SEPARC -  SID, Effect, Priniciapal, Action, zresource, condition - Bucket policy  
+
+By default, you can **create up to 100 buckets in each of your AWS accounts**.
 
 https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html
 
-After you have created a bucket, you can't change its Region.
+**After you have created a bucket, you can't change its Region.**
 
 requests from viewers and forwards them to your Amazon S3 origin:
+DGHOPPP
 * DELETE 
 * GET 
 * HEAD 
@@ -226,23 +250,23 @@ requests from viewers and forwards them to your Amazon S3 origin:
 * PUT 
 CloudFront always caches responses to GET and HEAD requests. You can also configure CloudFront to cache responses to OPTIONS requests. CloudFront does not cache responses to requests that use the other methods.
 
-********
+***   
 Cloud watch
 ********
- Amazon CloudWatch does not aggregate data across regions. 
+ Amazon CloudWatch **does not aggregate data** across regions. 
 Amazon CloudWatch uses Amazon SNS to send email
 
-********
+***
 IAM
 *******
-Delegate Access Across AWS Accounts Using IAM Roles
-You share resources from one account to users in different account using cross account access
-You have two accouters production and developers
-You have to delegate access to developers account to access production bucket
-Copy the account Arn 
-Create a role in production and associate a policy which grants access to dev gap from devs account
-Go to developers account and all an inline policy(for other account) to developers group allowing  access to prod bucket
-Once done, login to dev account and switch roles
+* Delegate Access Across AWS Accounts Using IAM Roles.
+* You share resources from one account to users in different account using cross account access
+1. You have two accouters production and developers
+1. You have to delegate access to developers account to access production bucket
+1. Copy the account Arn 
+1. Create a role in production and associate a policy which grants access to dev gap from devs account
+1. Go to developers account and all an inline policy(for other account) to developers group allowing  access to prod bucket
+1. Once done, login to dev account and switch roles
 
 
 
