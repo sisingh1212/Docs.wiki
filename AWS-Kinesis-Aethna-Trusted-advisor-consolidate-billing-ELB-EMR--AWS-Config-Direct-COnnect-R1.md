@@ -140,6 +140,8 @@ TCP/SSL Protocol - You can enable Proxy Protocol, which adds a header with the c
 
 HTTP: Elastic Load Balancing supports X-Forwarded-For headers. Because load balancers intercept traffic between clients and servers, your server access logs contain only the IP address of the load balancer. To see the IP address of the client, use the X-Forwarded-For request header. 
 
+HTTPS: A sticky session binds a user's session to a specific back-end instance. This ensures that all requests coming from the user during the session are sent to the same back-end instance. 
+
 allows the incoming traffic to be distributed automatically across multiple healthy EC2 instances.
 
  single point of contact to the client
