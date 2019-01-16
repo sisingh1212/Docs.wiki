@@ -90,6 +90,60 @@ Manage your keyusing AWS KMS or hardware key management
 **Availability**
 * Only 1 AZ
 * Restore snapshots to new AZ in event of an outage.
+Amazon redshift manages the work of :
+Setting up
+Operating
+Scaling a datawarehouse
+
+These task include - provisioning capacity, monitoring and backing up cluster, applying patched  and upgrades to redshift engine  
+**You can add or remove compute nodes to the cluster without any interruption to the service.**
+
+f you intend to keep your cluster running for a year or longer, you can save money by reserving compute nodes for a one-year or three-year period. 
+
+### Snapshots are point in time backups of cluster, manual well as automated; stored  internally in S3
+
+Amazon Redshift periodically takes incremental snapshots that track changes to the cluster since the previous snapshot.
+
+Automated snapshots - Amazon Redshift periodically takes snapshots of that cluster, usually every eight hours or following every 5 GB per node of data changes, or whichever comes first. 
+
+Automated snapshots are enabled by default when you create a cluster. 
+These snapshots are deleted at the end of a retention period. 
+Default retention period is one day  
+To disable automated snapshots - set retention period to 1 day; once enabled all the current as well future snapshots are deleted.
+
+Automated snapshots cannot be deleted manually . Are automatically deleted once :  
+1. Retention period is  over.
+1. Cluster is deleted.
+1. Disbale aitomated snapshots  
+
+automated snapshot for a longer period, you can create a copy of it as a manual snapshot. 
+
+You can configure Amazon Redshift to automatically copy snapshots (automated or manual) for a cluster to another region.   
+
+The default retention period for copied snapshots is seven days. 
+
+
+You can disable automatic snapshot copy for a cluster at any time. When you disable this feature, snapshots are no longer copied from the source region to the destination region.   
+
+If you want to copy snapshots for AWS KMS-encrypted clusters to another region, you must create a grant for Amazon Redshift to use a AWS KMS customer master key (CMK) in the destination region. Then you must select that grant when you enable copying of snapshots in the source region.   
+
+Snapshot contains:
+Data from the databases running on the cluster
+information about the cluster - node, node tye and master user name  
+
+The cluster is restored in the same region and a random, system-chosen Availability Zone, unless you specify another Availability Zone in your request.  
+
+
+When you restore a snapshot into a new cluster, the default security group and parameter group are used unless you specify different values.   
+
+You can restore a single table from a snapshot instead of restoring an entire cluster.  
+
+You can share an existing manual snapshot with other AWS customer accounts by authorizing access to the snapshot.   A manual snapshot is permanently owned by the AWS customer account under which it was created
+
+Amazon Redshift creates one database when you provision a cluster.  
+
+
+***
 
 **Elasticache**
 Caching improves application performance by storing critical pieces of data in memory for low latency access.
