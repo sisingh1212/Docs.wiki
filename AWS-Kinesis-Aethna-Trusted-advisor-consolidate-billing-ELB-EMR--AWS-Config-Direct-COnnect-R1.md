@@ -136,6 +136,9 @@ For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan
  
 ELB
 
+TCP/SSL Protocol - You can enable Proxy Protocol, which adds a header with the connection information of the client, such as the source IP address, destination IP address, and port numbers.  
+
+HTTP: Elastic Load Balancing supports X-Forwarded-For headers. Because load balancers intercept traffic between clients and servers, your server access logs contain only the IP address of the load balancer. To see the IP address of the client, use the X-Forwarded-For request header. 
 
 allows the incoming traffic to be distributed automatically across multiple healthy EC2 instances.
 
