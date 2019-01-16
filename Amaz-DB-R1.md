@@ -141,6 +141,10 @@ You can restore a single table from a snapshot instead of restoring an entire cl
 You can share an existing manual snapshot with other AWS customer accounts by authorizing access to the snapshot.   A manual snapshot is permanently owned by the AWS customer account under which it was created
 
 Amazon Redshift creates one database when you provision a cluster.  
+The leader node receives queries from client applications, parses the queries, and develops query execution plans. T  
+
+The dense storage (DS) node types are storage optimized. The dense compute (DC) node types are compute optimized.   
+
 
 
 ***
