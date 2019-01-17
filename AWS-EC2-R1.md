@@ -321,6 +321,39 @@ I think that this burst is based on some type of credits, like if you don't use 
 
 How does this work? Well, as stated earlier, the gp2 volumes start with I/O credit that, if fully used, works out to 3000 IOPS for 30 minutes. The burst credit is always being replenished at the rate of 3 IOPS per GiB per second. Consider a daily ETL workload that uses a lot of I/O. For the daily job, gp2 can burst, and during downtime, burst credit can be replenished for the next day’s run. Now let’s consider a workload that never consumes more IOPS than the burst. Such a workload will continue to see very good IOPS as long as credits are replenished faster than they are consumed.
 
+***
+
+### Reserved instance:  
+
+In addition, a Reserved Instance has a number of attributes that determine how it is applied to a running instance in your account: 
+* Instance type: For example, m4.large. This is composed of the instance family (m4) and the instance size (large).  
+* Scope: Whether the Reserved Instance applies to a Region or specific Availability Zone.  
+* Tenancy: Whether your instance runs on shared (default) or single-tenant (dedicated) hardware. For more information, see Dedicated Instances.  
+* Platform: The operating system; for example, Windows or Linux/Unix. For more information, see Choosing a Platform. 
+* 
+* 
+*  
+  
+
+After you purchase a Reserved Instance, you cannot cancel your purchase. However, you may be able to modify, exchange, or sell your Reserved Instance if your needs change.   
+
+Standard reserved instance: Some attributes can be modified -  instance size,  cannot be exchanged. Can be sold to reserved instance marketplace.
+
+Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  family, type, platform, scope, tenancy, can be modified as well
+
+If you change the scope from Availability Zone to Region, you lose the capacity reservation benefit. If you change the scope from Region to Availability Zone, you lose Availability Zone flexibility and instance size flexibility   
+
+Cant change availability zone in the same region
+
+There are no limits to how many times you perform an exchange, as long as the target Convertible Reserved Instance is of an equal or higher value than the Convertible Reserved Instances that you are exchanging.   
+
+**Scheduled Reserved Instances** (Scheduled Instances) enable you to purchase capacity reservations that recur on a daily, weekly, or monthly basis, with a specified start time and duration, for a one-year term. You reserve the capacity in advance, so that you know it is available when you need it. You pay for the time that the instances are scheduled, even if you do not use them. 
+Scheduled Instances are a good choice for workloads that do not run continuously, but do run on a regular schedule. For example, you can use Scheduled Instances for an application that runs during business hours or for batch processing that runs at the end of the week
+
+
+
+
+
 
 
 
