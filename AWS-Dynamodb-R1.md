@@ -96,3 +96,30 @@ DynamoDB uses :
 
 DynamoDB Streams to capture data modification events in DynamoDB tables.  
 
+Two read/write capacity modes for processing reads and writes on your tables:
+On demand mode - charged for read and write your application performson your table sin respect or read  request units and write request units.  
+You can switch between read/write capacity modes once every 24 hours.  
+On-demand is currently not supported by AWS Data Pipeline, the DynamoDB import/export tool, and AWS Glue.   
+
+
+**read request unit** represents **one strongly consistent read request**, or **two eventually consistent read requests**, for an **item up to 4 KB in size**.  
+
+If you choose provisioned mode, you specify the number of reads and writes per second that you require for your application.  
+If your application reads or writes larger items (up to the DynamoDB maximum item size of 400 KB), it will consume more capacity units.  
+
+To calculate eventual consistency :  
+
+Approach 2 (using acloudguru formulae)
+
+(size of read rounded to nearest 4 KB chunk / 4KB) X no. of items
+
+= (8 / 4) X 10 = 20
+
+If eventual consistency, divide by 2 = 20 /2 = 10 RCUs
+
+Note: When the size of read is larger than 4, formulae is easier.
+
+https://buddytutor.com/blog/dynamodb-throughput-provisioning-concepts-and-examples  
+
+
+
