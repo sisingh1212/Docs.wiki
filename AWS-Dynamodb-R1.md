@@ -51,10 +51,10 @@ When reading data from DynamoDB, users can specify whether they want the read to
 
 DynamoDB supports GET/PUT operations by using a user-defined primary key. 
 
-DynamoDB also provides flexible querying by letting you query on nonprimary key attributes using global secondary indexes and local secondary indexes.
+DynamoDB also provides **flexible querying** by letting you query on **nonprimary key attributes** using **global secondary indexes** and **local secondary indexes**.
 
 
-A primary key can be either a single-attribute partition key or a composite partition-sort key. A single-attribute partition key could be, for example, UserID. Such a single attribute partition key would allow you to quickly read and write data for an item associated with a given user ID.
+A primary key can be either a **single-attribute partition key** or a **composite partition-sort key**. A single-attribute partition key could be, for example, UserID. Such a single attribute partition key would allow you to quickly read and write data for an item associated with a given user ID.
 
 DynamoDB indexes a composite partition-sort key as a partition key element and a sort key element. This multipart key maintains a hierarchy between the first and second element values.
 
@@ -77,7 +77,7 @@ The smallest provisioned throughput you can request is 1 write capacity unit and
 
 If you store sensitive or confidential data in Amazon DynamoDB, you might want to encrypt that data as close as possible to its origin so your data is protected throughout its lifecycle.
 
-You can use the DynamoDB Encryption Client to protect your table data before you send it to DynamoDB. Encrypting your sensitive data in transit and at rest helps assure that your plaintext data isn’t available to any third party, including AWS.
+You can use the **DynamoDB Encryption Client** to protect your table data **before you send it to DynamoDB**. Encrypting your sensitive data in transit and at rest helps assure that your plaintext data isn’t available to any third party, including AWS.
 
 You don’t need to be a cryptography expert to use the DynamoDB Encryption Client. The encryption and signing elements are designed to work with your existing DynamoDB applications. After you create and configure the required components, the DynamoDB Encryption Client transparently encrypts and signs your table items when you call PutItem and verifies and decrypts them when you call GetItem.
 
@@ -86,3 +86,13 @@ You can create your own custom components, or use the basic implementations that
 You can use the DynamoDB Encryption Client with AWS Key Management Service (AWS KMS) or AWS CloudHSM, but the library doesn’t require AWS or any AWS service.
 
 The DynamoDB Encryption Client is now available in Python, as well as Java. All supported language implementations are interoperable. For example, you can encrypt table data with the Python library and decrypt it with the Java library.
+
+***
+
+tables, items, and attributes are the core components that you work with.  
+DynamoDB uses :   
+**primary keys** to **uniquely identify each item in a table** and 
+**secondary indexes** to provide more **querying flexibility**.   
+
+DynamoDB Streams to capture data modification events in DynamoDB tables.  
+
