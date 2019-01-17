@@ -33,7 +33,7 @@ Automatically  scales throughout capacity to meet workload demands
 
 Partitions and repartitions your data  as your table size grows
 
-Synchrounously replicates data to three distinct locations/facilities in a region.
+**Synchrounously replicates data to three distinct locations/facilities in a region.**
 
 
 
