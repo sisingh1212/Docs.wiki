@@ -201,4 +201,19 @@ Security
 Fault Tolerance
 Performance Improvement
 
+***
+
+
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_saml.html
+With identity provider you. Can  can manage your user identities outside of AWS, no need of creating IAM users in the AWS account, This is useful if your organization already has its own identity system, such as a corporate user directory. 
+
+Yo use IdP, you create IAM identity provider  entity to establish a trust relationship between  your aWS account and entity  IAM supports IdP compatible with SAML, Open ID.
+
+Instead, build your app so that it requests temporary AWS security credentials dynamically when needed using web identity federation.   
+
+With web identity federation, you don't need to create custom sign-in code or manage your own user identities. Instead, users of your app can sign in using a well-known external identity provider (IdP), such as Login with Amazon, Facebook, Google, or any other OpenID Connect (OIDC)-compatible IdP. They can receive an authentication token, and then exchange that token for temporary security credentials in AWS that map to an IAM role with permissions to use the resources in your AWS account.   
+
+Amazon Cognito because it acts as an identity broker and does much of the federation work for you. For mobile apps.
+
+In the app's code, Adele calls the sign-in interface for the IdP that she configured previously. The IdP handles all the details of letting the user sign in, and the app gets an OAuth access token or OIDC ID token from the provider. Adele's app can trade this authentication information for a set of temporary security credentials that consist of an AWS access key ID, a secret access key, and a session token. The app can then use these credentials to access web services offered by AWS. The app is limited to the permissions that are defined in the role that it assumes. 
 
