@@ -145,6 +145,103 @@ The leader node receives queries from client applications, parses the queries, a
 
 The dense storage (DS) node types are storage optimized. The dense compute (DC) node types are compute optimized.   
 
+Number of nodes are determined by:
+Size of your dataset
+desired query performance
+If your data grows in small increments, choosing the ds2.xlarge node size allows you to scale in increments of 2 TB. If you typically see data growth in larger increments, a ds2.8xlarge node size might be a better choice. 
+**You can resize the cluster as you intend**
+
+AZ for higher availability. Amazon Redshift might not be available in all AZs within an AWS Region. 
+Redshift is performing maintenance, it terminates any queries or other operations that are in progress. 
+
+If you delete your cluster, the alarm associated with the cluster will not be deleted but it will not trigger.   
+
+If you delete the original cluster, you are responsible for deleting any unwanted cluster snapshots.   
+
+Amazon CloudWatch alarms and Amazon Simple Notification Service (Amazon SNS) event notifications are associated with the name of the cluster. If you rename the cluster, you need to update these accordingly.  
+
+### Shutting down cluster:  
+You can shut down your cluster if you want to stop it from running and incurring charges. When you shut it down, you can optionally create a final snapshot.
+
+egardless of whether you shut down your cluster with a final manual snapshot, all automated snapshots associated with the cluster will be deleted after the cluster is shut down. A  
+
+Any manual snapshots that are retained, including the optional final snapshot, are charged at the Amazon Simple Storage Service storage rate if you have no other clusters running when you shut down the cluster, or if you exceed the available free storage that is provided for your running Amazon Redshift clusters.  
+
+Cluster Parameter Group  
+If you want to enable encryption, choose whether you want to use AWS Key Management Service (AWS KMS) or a hardware security module (HSM), and then configure the related settings.  
+
+Publicly Accessible is Yes. you get to choose to create or associate Elastic IPs  
+
+### Amazon redshift enhanced VPC routing.  
+
+Redshift forces all  COPY and UNLOAD traffic between your cluster and  data repositories through VPV.
+If Enhanced VPC Routing is not enabled, Amazon Redshift routes traffic through the internet, including traffic to other services within the AWS network. 
+
+Changes to the following options take effect only after the cluster is restarted:
+* Cluster Identifier Amazon Redshift restarts the cluster automatically when you change Cluster Identifier.  
+* Enhanced VPC Routing Amazon Redshift restarts the cluster automatically when you change Enhanced VPC Routing.  
+* Cluster Parameter Group  
+
+
+While the cluster is in the process of resizing, you cannot run any write or read/write queries on the cluster; you can run only read queries. 
+
+While(only in  VPC) provisioning a cluster in VPC, you have to first create a **Cluster subnet group** which consists of VPC ids and subnets.
+When you launch the cluster you provide   Cluster subnet group.
+
+If you configure your **cluster to be publicly accessible, you can optionally select an elastic IP address (EIP)** to use for the external IP address. 
+
+You can provide your own EIP or Redshift EIP(managed by Redshift). 
+If you have a publicly accessible cluster in a VPC, and you want to connect to it by using the private IP address from within the VPC, you must set the following VPC parameters to true: 
+* DNS resolution  
+* DNS hostnames    
+Cluster security group, default is empty(for Classic) for  VPC there is VPC security group
+
+You cannot use the Amazon Redshift cluster security groups to grant inbound access to the cluster.   
+
+A snapshot of a cluster in VPC can only be restored in a VPC, not outside the VPC.   
+
+Amazon Redshift cluster, it is locked down by default so nobody has access to it.   
+ 
+Keep in mind that while you can create up to 100 VPC security groups for a VPC, and you can associate a VPC security group with many clusters, you can only associate up to 5 VPC security groups with a given cluster.   
+
+cannot delete a cluster subnet group that is used by a cluster.  
+
+In Amazon Redshift, you associate a parameter group with each cluster that you create. The parameter group is a group of parameters that apply to all of the databases that you create in the cluster. These parameters configure database settings such as query timeout and datestyle.   
+
+### database encryption:
+In Amazon Redshift, you can enable database encryption for your clusters to help protect data at rest. When you enable encryption for a cluster, the data blocks and system metadata are encrypted for the cluster and its snapshots.    
+
+Enable encryption when you launch the cluster or you can enable cluster on already launched cluster by using modify(automatically migrates your data to a new encrypted cluster.)    
+
+**AWS KMS keys are specific to an AWS Region**. 
+HSM encryption is not supported for DC2 node types.  
+
+A service-linked role is a unique type of IAM role that is linked directly to Amazon Redshift. Service-linked roles are predefined by Amazon Redshift and include all the permissions that the service requires to call AWS services on behalf of your Amazon Redshift cluster.    
+
+If a cluster security group is associated with one or more clusters, you cannot delete it.   
+
+You can use the COPY command to load (or import) data into Amazon Redshift and the UNLOAD command to unload (or export) data from Amazon Redshift. When you use Amazon Redshift Spectrum, you use the CREATE EXTERNAL SCHEMA command to specify the location of an Amazon S3 bucket that contains your data.   
+
+Amazon CloudWatch Metrics  - CPUUtilization, ReadIOPS, WriteIOPS 
+Query/Load Performance Data — Query and load performance data are not published as Amazon CloudWatch metrics and can only be viewed in the Amazon Redshift console.  
+
+Amazon Redshift uses the Amazon Simple Notification Service (Amazon SNS) to communicate notifications of Amazon Redshift events. 
+
+Amazon Redshift logs information in the following log files:
+* Connection log — logs authentication attempts, and connections and disconnections.  
+* User log — logs information about changes to database user definitions.  
+* User activity log — logs each query before it is run on the database.  
+
+Audit logging is not enabled by default in Amazon Redshift.  
+
+
+
+
+
+
+
+
+
 
 
 ***
