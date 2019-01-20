@@ -203,6 +203,9 @@ Best of infrequently access data
 * you will not be able to re-start a stopped instance or resume a hibernated instance directly. Stop-start and hibernate-resume cycles are controlled by Amazon EC2. If an instance is stopped or hibernated by Spot, it will be restarted or resumed by Amazon EC2 when the capacity becomes available. 
 
 * Spot Instances are a natural fit for compute pools that handle stateless workloads like Big Data / Distributed/HPC/Batch computing as the software framework is inherently fault tolerant.  
+ 
+* You can’t stop and start an Amazon EBS-backed Spot Instance; only the Amazon EC2 Spot service can do this. The Amazon EC2 Spot service can interrupt an individual Spot Instance if capacity is no longer available, the Spot price exceeds your maximum price, or demand for Spot Instances increases. 
+
 
 ### Micro
 
@@ -339,7 +342,7 @@ After you purchase a Reserved Instance, you cannot cancel your purchase. However
 
 Standard reserved instance: Some attributes can be modified -  instance size,  cannot be exchanged. Can be sold to reserved instance marketplace.
 
-Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  family, type, platform, scope, tenancy, can be modified as well
+Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  **family, type, platform, scope, tenancy, can be modified as well**
 
 If you change the scope from Availability Zone to Region, you lose the capacity reservation benefit. If you change the scope from Region to Availability Zone, you lose Availability Zone flexibility and instance size flexibility   
 
@@ -347,11 +350,40 @@ Cant change availability zone in the same region
 
 There are no limits to how many times you perform an exchange, as long as the target Convertible Reserved Instance is of an equal or higher value than the Convertible Reserved Instances that you are exchanging.   
 
+You cannot exchange a Convertible Reserved Instance for a Convertible Reserved Instance in a different Region.  
+
+
 **Scheduled Reserved Instances** (Scheduled Instances) enable you to purchase capacity reservations that recur on a daily, weekly, or monthly basis, with a specified start time and duration, for a one-year term. You reserve the capacity in advance, so that you know it is available when you need it. You pay for the time that the instances are scheduled, even if you do not use them. 
 Scheduled Instances are a good choice for workloads that do not run continuously, but do run on a regular schedule. For example, you can use Scheduled Instances for an application that runs during business hours or for batch processing that runs at the end of the week
 ***
 If **root device == EBS**, change size of  the instance by **changing its instance type.**  
 If **root device != EBS(instance store)**, change size of  the **instance by migrating to new instance **
+
+### Compatibility of resizing instances:  
+Virtualization  
+Architecture  
+Network  
+Enhanced networking    
+NVMs  
+EMI  
+ 
+### Resizing EBS backed instance:  
+You **MUST STOP EBS backed instance** before resizing.  
+When you stop and start an EBS backed instance:  
+* Instacne is moved to new hardware; instance id never changes.  
+* Public IPV4 address is released and moved instance gets new IPV4 public IP address.
+* Instance retails private IPv4, IPv6 and Elastic IP address.  
+* Suspend scaling processes of the group, or else auto scaling group will mark the  instance unhealthy and relaunch a new instance.  
+* Ensure you plan a downtime.  
+
+### Migrating an instance store backed instance:  
+* Create an image of the existing instance, launch an instance using this image with the instance type you choose; to avoid interruption take any elastic IP address you have associated with your old instance and  associate it with new instance.  
+
+The input Reserved Instances must be either Standard Reserved Instances or Convertible Reserved Instances, but not a combination of both.  
+
+***
+**READ more on Spot Fleet and update this **
+
 
 
 
