@@ -383,6 +383,73 @@ The input Reserved Instances must be either Standard Reserved Instances or Conve
 
 ***
 **READ more on Spot Fleet and update this **
+***
+
+An Amazon EC2 Dedicated Host is a physical server with EC2 instance capacity fully dedicated to your use. Dedicated Hosts allow you to use your existing per-socket, per-core, or per-VM software licenses, including Windows Server, Microsoft SQL Server, SUSE, Linux Enterprise Server, and so on.   
+
+Amazon EC2 has features that help you maintain license compliance, such as instance affinity and targeted placement.   
+Host and instance affinity  
+Targeted instance placement
+
+Dedicated hosts limitations andrestrictions:  
+
+RHEL, SUSE n Win AMI(from AWS or AWS marketplace cannot be used as dedicated hosts).  
+Amazon EC2 instace recovery is not supported.  
+Up to two On-Demand Dedicated Hosts per instance family, per region can be allocated.   
+Instances running on dedicated hosts has to be launched in VPC.  
+Auto scaling and RDS instaces arent supported  
+
+Placement groups are not supported for Dedicated Hosts.   
+In other words, you are charged for the entire Dedicated Host, and not the individual instances that you choose to run on it.  
+AWS Config to record configuration changes for Dedicated Hosts  
+
+Dedicated Instances that belong to AWS accounts that are linked to a single payer account are also physically isolated at the hardware level.   
+When you launch an Amazon EBS-backed Dedicated Instance, the EBS volume doesn't run on single-tenant hardware.   
+When the Capacity Reservation is active, you will be charged equivalent On-Demand rate whether you run the instances or not.    
+Regional RIs billing discounts apply to Capacity Reservations.   
+By default, instances in a default subnet receive a public IPv4 address and instances in a nondefault subnet do not.  
+
+
+
+Add Tags page, specify tags by providing key and value combinations. You can tag the instance, the volumes, or both. For Spot Instances, you can tag the Spot Instance request only.   
+  
+ launch template that contains the configuration information to launch an instance.   
+You are limited to creating 5,000 launch templates per Region and 10,000 versions per launch template.   
+
+The following limitations apply to EC2 Fleet:
+
+    EC2 Fleet is available only through the API or AWS CLI.
+
+    You need to create a separate EC2 Fleet for each Region.
+
+  
+An EC2 Fleet is a group of On-Demand Instances and Spot Instances. 
+To use hibernation, the root volume must be encrypted to ensure the protection of sensitive content that is in memory at the time of hibernation.  
+
+Enable hibernation at launch: At launch, enable hibernation using the Amazon EC2 console or the AWS CLI. You cannot enable hibernation on an existing instance (running or stopped).   
+
+Limitations
+
+The following actions are not supported for hibernation:
+
+    Changing the instance type or size of a hibernated instance
+
+    Creating snapshots or AMIs from instances for which hibernation is enabled
+
+    Creating snapshots or AMIs from hibernated instances
+
+By default, when you initiate a shutdown from an Amazon EBS-backed instance (using a command such as shutdown or poweroff), the instance stops (Note that halt does not issue a poweroff command and, if used, the instance will not terminate;  
+
+With the instance still selected, choose Actions, Instance Settings, View/Change User Data. You can't change the user data if the instance is running, but you can view it.   
+
+http://169.254.169.254/latest/dynamic/instance-identity/  
+
+Amazon Elastic Inference (EI) is a resource you can attach to your Amazon EC2 instances to accelerate your deep learning (DL) inference workloads.   
+
+efore you launch an instance with an Amazon EI accelerator, you must create an AWS PrivateLink endpoint service.  
+
+Aggregate statistics are available for the instances that have detailed monitoring enabled. Instances that use basic monitoring are not included in the aggregates. In addition, Amazon CloudWatch does not aggregate data across regions  
+
 
 
 
