@@ -577,3 +577,39 @@ When you create a VPC, you must specify an IPv4 CIDR block (a range of private I
 * When you associated elastic IP address to the instance  
 * If the public IP address of your instance in a VPC has been released, it will not receive a new one if there is **more than one network interface attached to your instance**   
 If your instance's public IP address is released while it has a **secondary private IP address that is associated with an Elastic IP address**, the instance does not receive a new public IP address. 
+
+***
+We do not support Elastic IP addresses for IPv6.  
+
+The public IP addressing feature is only available during launch. However, whether you assign a public IP address to your instance during launch or not, you can associate an Elastic IP address with your instance after it's launched.   
+
+It can be useful to assign multiple IP addresses to an instance in your VPC to do the following:
+
+    Host multiple websites on a single server by using multiple SSL certificates on a single server and associating each certificate with a specific IP address.
+
+    Operate network appliances, such as firewalls or load balancers, that have multiple IP addresses for each network interface.
+
+    Redirect internal traffic to a standby instance in case your instance fails, by reassigning the secondary IP address to the standby instance.
+
+  
+
+Every instance in a VPC has a default network interface, called the primary network interface (eth0). You cannot detach a primary network interface from an instance.   
+
+Attaching multiple network interfaces to an instance is useful when you want to:
+
+    Create a management network.
+
+    Use network and security appliances in your VPC.
+
+    Create dual-homed instances with workloads/roles on distinct subnets.
+
+    Create a low-budget, high-availability solution.
+
+  
+
+The Elastic Network Adapter (ENA) supports network speeds of up to 100 Gbps for supported instance  
+
+The Elastic Fabric Adapter (EFA) provides all of the functionality of an ENA ENI plus hardware support for applications to communicate directly with the EFA ENI without involving the instance kernel (OS-bypass communication) using an extended programming interface.   
+
+The Intel 82599 Virtual Function interface supports network speeds of up to 10 Gbps for supported instance types.   
+
