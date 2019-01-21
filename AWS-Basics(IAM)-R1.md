@@ -46,13 +46,17 @@ Multiple IAM roles to single instance  - **NO**
 Single IAM role to multiple instance -  **YES**  
 
 
-IAM roles are not associated with a specific user or group. Instead, trusted entities assume roles, such as IAM users, applications, or AWS services such as EC2.
+IAM roles are not associated with a specific user or group. Instead, trusted entities assume roles, such as IAM users, applications, or AWS services such as EC2.  
 
-
+Amazon EC2 uses an instance profile as a container for an IAM role.   
 
 IAM roles allow you to delegate access with defined permissions to trusted entities without having to share long-term access keys. 
 
 You create a role in a way similar to how you create a user—name the role and attach a policy to it. 
+
+ou can create an IAM role and attach it to an instance during or after launch.  
+
+detach an IAM role from a running or stopped instance.   
 
 
 
