@@ -450,6 +450,28 @@ efore you launch an instance with an Amazon EI accelerator, you must create an A
 
 Aggregate statistics are available for the instances that have detailed monitoring enabled. Instances that use basic monitoring are not included in the aggregates. In addition, Amazon CloudWatch does not aggregate data across regions  
 
+If you lose the private key for an EBS-backed instance, you can regain access to your instance. You must stop the instance, detach its root volume and attach it to another instance as a data volume, modify the authorized_keys file, move the volume back to the original instance, and restart the instance.  
+
+***
+
+### Security groups
+Security groups are associated with **network interfaces**. Changing an instance's security groups changes the security groups associated with the **primary network interface (eth0). **
+
+* By default, security groups allow all outbound traffic.  
+* Security group rules are always permissive; you can't create rules that deny access.   
+* Security groups are stateful — if you send a request from your instance, the response traffic for that request is allowed to flow in regardless of inbound security group rules. For VPC security groups, this also means that responses to allowed inbound traffic are allowed to flow out, regardless of outbound rules.   
+* When you associate multiple security groups with an instance, the rules from each security group are effectively aggregated to create one set of rules.  
+
+Each rule in a security group had the following:
+* Protocol - UDP, ICMP, TCP  
+* Port range - can specify single nnumber or range of numbers  
+* ICMP type of code:  
+* Source or destination   - IPS address, also security groups from same SG, different SG or difference SG for a peered VPC.  
+
+ **Incoming traffic is allowed based on the private IP addresses of the instances that are associated with the source security group (and not the public IP or Elastic IP addresses).**
+
+
+
 
 
 
