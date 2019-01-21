@@ -40,7 +40,10 @@ Role - Secure way to grant access to entities you trust.
 
 ### IAM
 An IAM role is an IAM entity that defines a set of permissions for making AWS service requests. I
+By default, IAM users don't have permission to create or modify Amazon EC2 resources  
 
+Multiple IAM roles to single instance  - **NO**
+Single IAM role to multiple instance -  **YES**  
 
 
 IAM roles are not associated with a specific user or group. Instead, trusted entities assume roles, such as IAM users, applications, or AWS services such as EC2.
