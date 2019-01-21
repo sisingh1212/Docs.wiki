@@ -113,7 +113,7 @@ Use cloud watch to:
 TIPS
 **********************
 
-Default NACLs - all inbound and outbound allowed
+Default NACLs - all inbound and outbound allowed  
 Défault SG - allow inbound traffic from default SG, outbound all allowed
 
 New NACL - everything denied
