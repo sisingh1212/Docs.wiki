@@ -113,11 +113,14 @@ Use cloud watch to:
 TIPS
 **********************
 
-Default NACLs - all inbound and outbound allowed  
-Défault SG - allow inbound traffic from default SG, outbound all allowed
+**Default NACLs** - all inbound and outbound allowed  
+**Défault SG** - allow inbound traffic from instance associated with  default SG, outbound all allowed
 
-New NACL - everything denied
-New SG - Allows no inbound and allows all outbound traffic
+You can't delete a default security group. If you try to delete a default security group, you'll get the following error: Client.CannotDelete: the specified group: "sg-51530134" name: "default" cannot be deleted by a user.   
+
+
+**New NACL** - everything denied  
+**New SG** - Allows no inbound and allows all outbound traffic
 
 Security groups are associated with Network interfaces  
 Incoming traffic is allowed based on the private IP of the instance  
