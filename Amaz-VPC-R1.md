@@ -568,3 +568,12 @@ Revision- style - https://www.youtube.com/watch?v=LDSMIvUuFOE
 ***
 
 The IT infrastructure that AWS provides to its customers is designed and managed in alignment with security best practices and a variety of IT security standards
+***
+
+When you create a VPC, you must specify an IPv4 CIDR block (a range of private IPv4 addresses). You can optionally assign an IPv6 CIDR block to your VPC and subnets, and assign IPv6 addresses from that block to instances in your subnet.  
+
+* Public IP adress is releases when:
+* Instance is stopped or termiinated  
+* When you associated elastic IP address to the instance  
+* If the public IP address of your instance in a VPC has been released, it will not receive a new one if there is **more than one network interface attached to your instance**   
+If your instance's public IP address is released while it has a **secondary private IP address that is associated with an Elastic IP address**, the instance does not receive a new public IP address. 
