@@ -234,3 +234,19 @@ An existing unencrypted volume and the data it contains may not be encrypted.; f
 ********************************************************************************
 
 ***
+You can also attach additional **EBS volumes to a running instance**; see Attaching an Amazon EBS Volume to an Instance. However, the only way to attach instance store volumes to an **instance is to use block device mapping to attach them as the instance is launched**  
+
+After a block device is attached to an instance, it must be mounted by the operating system before you can access the storage device.
+
+
+
+For the root volume, you can only modify the following: **volume size, volume type, and the Delete on Termination flag.**
+
+When you modify an EBS volume, you can't decrease its size. Therefore, you must specify a snapshot whose size is equal to or greater than the size of the snapshot specified in the block device mapping of the AM
+
+NVMe instance store volumes are not included in the block device mapping.  
+
+The data sets are available in two possible formats: Amazon EBS snapshots or Amazon S3 buckets.   
+
+You can also use Amazon EMR to analyze and work with public data sets.   
+
