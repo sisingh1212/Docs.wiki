@@ -508,7 +508,10 @@ Some resources and features in your AWS account can be shared or accessed betwee
 ***
 
 ### Classiclink  
-ClassicLink allows you to link EC2-Classic instances to a VPC in your account  
+ClassicLink allows you to link EC2-Classic instances to a VPC in your account, within the same region.  
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/vpc-classiclink.html  
+
+
 
 
 
