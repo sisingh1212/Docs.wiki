@@ -249,4 +249,5 @@ NVMe instance store volumes are not included in the block device mapping.
 The data sets are available in two possible formats: Amazon EBS snapshots or Amazon S3 buckets.   
 
 You can also use Amazon EMR to analyze and work with public data sets.   
-
+***
+**Snapshots occur asynchronously;**
