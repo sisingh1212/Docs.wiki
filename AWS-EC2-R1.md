@@ -478,6 +478,39 @@ If you remove the outbound rule from the security group, then all traffic to and
 
 * To ensure that traffic is immediately interrupted when you remove a security group rule, or to ensure that all inbound traffic is subject to firewall rules, you can use a network ACL for your subnet — network ACLs  
 
+***
+**Placement group** : You can launch or start instances in a placement group, which determines how instances are placed on underlying hardware.--- Cluster, Partition, spread.  
+
+A cluster placement group is a logical grouping of instances within a single Availability Zone.   
+Cluster placement groups are recommended for applications that benefit: 
+Low latency
+High network throughput
+if the majority of the network traffic is between the instances  
+A placement group can span peered VPCs in the same Region.  
+
+The chief benefit of a cluster placement group, in addition to a 10 Gbps flow limit, is the non-blocking, non-oversubscribed, fully bi-sectional nature of the connectivity. 
+
+single Availability Zone that are placed into a partition placement group with three partitions, Partition 1, Partition 2, and Partition 3. Each partition comprises multiple instances. The instances in each partition do not share underlying hardware with the instances in the other partitions, limiting the impact of hardware failure to only one partition.   
+
+Partition placement groups can be used to spread deployment of large distributed and replicated workloads, such as HDFS, HBase, and Cassandra, across distinct hardware to reduce the likelihood of correlated failures.   
+
+A partition placement group can have a maximum of seven partitions per Availability Zone.   
+
+Partition placement groups can also span multiple Availability Zones in the same Region.   
+
+only available through the API or AWS CLI.   
+
+***
+### MTU - MAX transmission unit -
+The maximum transmission unit (MTU) of a network connection is the size, in bytes, of the largest permissible packet that can be passed over the connection  
+
+Some resources and features in your AWS account can be shared or accessed between EC2-Classic and a VPC, for example, through ClassicLink. For more information, see ClassicLink.   
+***
+
+### Classiclink  
+ClassicLink allows you to link EC2-Classic instances to a VPC in your account  
+
+
 
 
 
