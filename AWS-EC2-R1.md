@@ -511,7 +511,9 @@ Some resources and features in your AWS account can be shared or accessed betwee
 ClassicLink allows you to link EC2-Classic instances to a VPC in your account, within the same region.  
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/vpc-classiclink.html  
 
+***
 
+AWS provides a **free reporting tool called Cost Explorer** that enables you to analyze the cost and usage of your EC2 instances and the usage of your Reserved Instances. 
 
 
 
