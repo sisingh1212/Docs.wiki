@@ -514,6 +514,10 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/vpc-classiclink.html
 ***
 
 AWS provides a **free reporting tool called Cost Explorer** that enables you to analyze the cost and usage of your EC2 instances and the usage of your Reserved Instances. 
+***
+
+EC2Rescue for Linux is an easy-to-use, open-source tool that can be run on an Amazon EC2 Linux instance to **diagnose and troubleshoot common issues using its library of over 100 modules.** A few generalized use cases for EC2Rescue for Linux include gathering syslog and package manager logs, collecting resource utilization data, and diagnosing/remediating known problematic kernel parameters and common OpenSSH issues.   
+
 
 
 
