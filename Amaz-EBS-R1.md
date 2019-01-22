@@ -251,3 +251,6 @@ The data sets are available in two possible formats: Amazon EBS snapshots or Ama
 You can also use Amazon EMR to analyze and work with public data sets.   
 ***
 **Snapshots occur asynchronously;**
+***
+
+New EBS volumes receive their maximum performance the moment that they are available and do not require initialization (formerly known as pre-warming). However, storage blocks on volumes that were restored from snapshots must be initialized (pulled down from Amazon S3 and written to the volume) before you can access the block. This preliminary action takes time and can cause a significant increase in the latency of an I/O operation the first time each block is accessed. Performance is restored after the data is accessed once. 
