@@ -518,6 +518,23 @@ AWS provides a **free reporting tool called Cost Explorer** that enables you to 
 
 EC2Rescue for Linux is an easy-to-use, open-source tool that can be run on an Amazon EC2 Linux instance to **diagnose and troubleshoot common issues using its library of over 100 modules.** A few generalized use cases for EC2Rescue for Linux include gathering syslog and package manager logs, collecting resource utilization data, and diagnosing/remediating known problematic kernel parameters and common OpenSSH issues.   
 
+*** 
+**Troubleshooting:**
+
+* Check your security group rules. You need a security group rule that allows inbound traffic from your public IPv4 address on the proper port.  
+* Check the route table for the subnet. You need a route that sends all traffic destined outside the VPC to the internet gateway for the VPC.  
+
+* Check the network access control list (ACL) for the subnet. The network ACLs must allow inbound and outbound traffic from your local IP address on the proper port. The default network ACL allows all inbound and outbound traffic.   
+
+* Check that your instance has a public IPv4 address. If not, you can associate an Elastic IP address with your instance.    
+* The ping command is a type of ICMP traffic — if you are unable to ping your instance, ensure that your inbound security group rules allow ICMP traffic for the Echo Request message from all sources, or from the computer or instance from which you are issuing the command.   
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstances.html  
+***
+
+Capture screenshot of unreachanble instabce
+Take console output of machine having issue starting  
+
 
 
 
