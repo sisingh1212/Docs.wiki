@@ -362,3 +362,5 @@ AWS Direct connect :
 * 2 port connections to multipe VPCs
 * 1 AWS router - redundant coinnectivity to 1 AWS region
 * bit costly
+
+https://www.c o r e s i te.com/resources/blog/january-2018/vpn-or-direct-connect-aws-compared
