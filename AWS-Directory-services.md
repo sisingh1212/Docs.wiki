@@ -64,5 +64,8 @@ Use Amazon Cognito if you develop **high-scale SaaS applications** and need a **
 Amazon Cognito is a user directory that adds sign-up and sign-in to your mobile app or web application using Amazon Cognito User Pools. 
 
 You can also use Amazon Cognito when you need to create custom registration fields and store that metadata in your user directory. This fully managed service scales to support hundreds of millions of users. 
+
+https://hackernoon.com/aws-cognito-user-pools-or-identity-pools-what-do-i-use-to-secure-my-api-1d69cfbe99e1
+
 ***
 
