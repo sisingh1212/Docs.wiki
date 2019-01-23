@@ -336,3 +336,29 @@ S3 Transfer Acceleration to get data into AWS faster simply by changing your AP
 
 .Config works well with CloudFormation to enable IT to create approved templates for every type of AWS resource. 
 
+***
+
+### Direct connect vs AWS VPN: 
+AWS provides multipe options for you to connect to your (customer) dedicated infrastructure to AWS.
+
+AWS managed VPN - 
+* Hardware IPsec VPN that enables you to create encrypted conenction over the public internet netween AMazon VPC and private IT infrastructure  
+* Extend your existing security and management policies to your VPCs as if they  were running in your own infrastructure  
+* Best of businesses that are just getting tsared wth AWS
+* Quick and easy setuo.
+* HOWEVER, the VPN connectivity utilizes the public internet which can have unpredictable performance and despite being encrypted , can present security concerns.  
+* < 4 GB per VPC
+* 1 VPN connection - 2 tunnes
+* bit cheaper  
+
+AWS Direct connect :  
+* Bypasses public internet and establishes a secure , dedicated connection from you rinfrastructure into AWS.  
+* This connection occurs obver 1 GB to 10 GB ethernet fiber optic cable and one endof the cable to your router and other end to AWS direct connect router.  
+* AWS has established direct connect router in large colocation facilities across the globe.  
+* With established connectivity via AWS Direct Connect, you can access your Amazon VPC and all AWS services.  
+* Great for business seeking secure , ultra low latency connectivity into AWS.
+* Provisioning Direct connect take considerable time
+* <1 GB, 1 GB and 10 GB ports and upto 40 GB with Link aggregation group
+* 2 port connections to multipe VPCs
+* 1 AWS router - redundant coinnectivity to 1 AWS region
+* bit costly
