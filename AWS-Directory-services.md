@@ -31,24 +31,33 @@ AD Connector also allows your users to access the AWS Management Console and man
 
 This helps you consistently enforce your security policies, such as password expiration, password history, and account lockouts, whether users are accessing resources on premises or in the AWS Cloud. 
 
+As such, in order to use AD Connector you would need to have a VPN connection or Direct Connect to provide connectivity back to your data center.   
+https://theithollow.com/2018/04/23/aws-directory-service-ad-connector/  
 
 **AD Connector is your best choice when you want to use your existing on-premises directory with compatible AWS services.**
 ***
 
 Use Simple AD if you need a **low-scale, low-cost directory with basic Active Directory** compatibility that supports Samba 4–compatible applications, or you need LDAP compatibility for LDAP-aware applications.   
+Simple AD only supports internal, unencrypted traffic over port 389.  
+
+
 
 Simple AD is a Microsoft Active Directory–compatible directory from AWS Directory Service that is powered by Samba 4 
 Simple AD supports basic Active Directory features such as user accounts, group memberships, joining a Linux domain or Windows based EC2 instances, Kerberos-based SSO, and group policies. AWS provides monitoring, daily snap-shots, and recovery as part of the service.   
+
+This service still allows you to use Kerberos authentication and manage users and computers as well as provide DNS services. 
 
 Simple AD is a standalone directory in the cloud, where you create and manage user identities and manage access to applications. 
 
 You can also sign in to the AWS Management Console with Simple AD user accounts and to manage AWS resources. 
 
-Simple AD does not support multi-factor authentication (MFA), trust relationships, DNS dynamic update, schema extensions, communication over LDAPS, PowerShell AD cmdlets, or FSMO role transfer. Simple AD is not compatible with RDS SQL Server.
+Simple AD does not support **multi-factor authentication (MFA), trust relationships, DNS dynamic update, schema extensions, communication over LDAPS, PowerShell AD cmdlets, or FSMO role transfer.** Simple AD is not compatible with RDS SQL Server.
+
+Small can handle about 500 users or 2000 objects and Large supports up to 5000 users or 20,000 objects.  
 
 You can use Simple AD as a standalone directory in the cloud to support Windows workloads that need basic AD features, compatible AWS applications, or to support Linux workloads that need LDAP service.   
 
-
+https://theithollow.com/2018/04/16/aws-directory-service-simple-ad/
 
 ***
 Use Amazon Cloud Directory if you need a **cloud-scale directory** to share and control access to **hierarchical data between your applications.   **
