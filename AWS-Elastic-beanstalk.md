@@ -1,0 +1,1 @@
+Elastic Beanstalk uses AWS CloudFormation to launch the resources in your environment and propagate configuration changes. 
