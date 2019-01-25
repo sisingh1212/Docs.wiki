@@ -352,7 +352,8 @@ For Windows instances, the EC2Config service reformats the instance store volume
 
 ***
 And there are plenty of cases where containers(ECS  fargate) make senses, most notably legacy apps, languages unsupported by Lambda, and long-running processes and in these cases we cannot use Lambda
-***
+
+
 
  
 
