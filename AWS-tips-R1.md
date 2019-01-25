@@ -350,7 +350,8 @@ For Windows instances, the EC2Config service reformats the instance store volume
  If the instance type you choose for your instance supports instance store volumes, you must add them to the block device mapping for the instance when you launch it. After you launch the instance, you must ensure that the instance** store volumes for your instance are formatted and mounted before you can use them**. 
 **The root volume of an instance store-backed instance is mounted automatically.**
 
-
+***
+And there are plenty of cases where containers(ECS  fargate) make senses, most notably legacy apps, languages unsupported by Lambda, and long-running processes and in these cases we cannot use Lambda
 
 
 
