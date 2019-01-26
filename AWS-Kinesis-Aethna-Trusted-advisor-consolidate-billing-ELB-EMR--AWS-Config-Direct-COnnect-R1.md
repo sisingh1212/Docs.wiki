@@ -148,6 +148,8 @@ allows the incoming traffic to be distributed automatically across multiple heal
 
  increases the application availability by allowing addition or removal of multiple EC2 instances across one or more availability zones, 
 
+With Application Load Balancers, cross-zone load balancing is always enabled.  
+With Network Load Balancers, cross-zone load balancing is disabled by default.
 
 ELB benefits:
 
