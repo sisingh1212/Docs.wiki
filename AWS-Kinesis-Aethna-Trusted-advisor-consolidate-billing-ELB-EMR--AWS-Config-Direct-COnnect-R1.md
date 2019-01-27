@@ -126,7 +126,16 @@ For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan
 * Each log contains -  time the request was received;  Client IP address; latencies;  request paths and server responses.
 * ELB captures the log and stores it in S3 buckets
 * Access logging is  disabled by default and can be enabled without extra charges.
+***
+### Classic load balancers  
+Using classic load balancers instead of application load balancers:
+* Supports EC2 classic instances
+* Support for TCP and SSL listeners  
+* Support for sticky sessions using application-generated cookies  
 
+If a load balancer is in a VPC with ClassicLink enabled, its instances can be linked EC2-Classic instances. If a load balancer is in EC2-Classic, its instances must be in EC2-Classic.
+
+***
 ### Cloudtrail
 * captures  all calls  to ELB API  made by or on behalf of  your AWS account
 * Stores information in log files stored in S3
