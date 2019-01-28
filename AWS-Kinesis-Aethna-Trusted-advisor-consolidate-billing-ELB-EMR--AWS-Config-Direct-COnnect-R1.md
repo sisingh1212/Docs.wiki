@@ -169,6 +169,57 @@ ELB benefits:
 
 engineered to not be a single point of failure
 
+EC2-VPC - Load balancers in VPC support IPV4 addresses only.
+EC2-Classic - Load balancers in EC2 -Classic supports IPv4 as well as IPv6 addresses.  
+
+Load balancers in EC2-Classic are always Internet-facing load balancers.   
+
+[Nondefault VPC] If you use the AWS CLI or API create a load balancer in a nondefault VPC, but you don't specify a security group, your load balancer is automatically associated with the default security group for the VPC.
+
+[Default VPC] If you use the AWS CLI or API to create a load balancer in your default VPC, you can't choose an existing security group for your load balancer. Instead, Elastic Load Balancing provides a security group with rules to allow all traffic on the ports specified for the load balancer. Elastic Load Balancing creates only one such security group per AWS account, with a name of the form default_elb  
+
+When you add an Availability Zone to your load balancer, Elastic Load Balancing creates a load balancer node in the Availability Zone. Load balancer nodes accept traffic from clients and forward requests to the healthy registered instances in one or more Availability Zones.   
+
+TCP/SSL(layer 4) - With this configuration; you do not receive cookies for session stickiness and x forwared headers..   
+
+
+HTTP - HTTP load balancer parses headers in the request, and terminates the connection before sending the request to back end instances  
+
+For every registered and healthy instance behind an HTTP/HTTPS load balancer, Elastic Load Balancing opens and maintains one or more TCP connections  
+
+Because load balancers intercept traffic between clients and servers, your server access logs contain only the IP address of the load balancer. To see the IP address of the client, use the X-Forwarded-For request header.  
+
+HTTPS: 
+
+Note that a certificate provided by AWS Certificate Manager (ACM) contains an RSA public key. Therefore, you must include a cipher suite that uses RSA in your security policy if you use a certificate provided by ACM; otherwise, the TLS connection fails.   
+
+By default, Elastic Load Balancing provides a security group for load balancers in EC2-Classic.
+
+  
+
+The AWS Management Console does not support enabling Proxy Protocol.  
+
+Metrics for cloudwatch(namespaces):
+BackendConnectionErrors  
+Healthyhostcount  
+HttpCode_Backend+2xx,3xx,4xx,5xx  
+HTTPCode_ELB_4XX, 5XX
+Latency   
+RequestCount
+SpillOverCount  
+SurgeQueueLenght  
+Unhealthyhostcount  
+
+
+Dimenstions of mertric
+AZ
+LB name  
+***
+
+Elastic Load Balancing provides access logs that capture detailed information about requests sent to your load balancer.   
+
+Access logging is an optional feature of Elastic Load Balancing that is disabled by default.   
+access logs that capture detailed information about requests sent to your load balancer. Each log contains information such as the **time the request was received, the client's IP address, latencies, request paths, and server responses**. You can use these access logs to analyze traffic patterns and to troubleshoot issues.    
 
 ### Application Load Balancer
 
