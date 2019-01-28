@@ -267,6 +267,7 @@ Supports load balancing  of applications using HTTP, HTTPs, and HTTp/2(improved 
 
     supports WebSockets and Secure WebSockets natively -  supporting full duplex communication channel over single TCP connections
 
+  HTTP CONNECT method, which is not supported by Elastic Load Balancing. 
 Supports  request tracing
 
     supports Sticky Sessions (Session Affinity) using load balancer generated cookies, to route requests from the same client to the same target
@@ -287,13 +288,26 @@ Cloud watch support 1 min granularity
 
 Metrics provided at load balancer and target group levels
 
-
+Elastic Load Balancing does not support registering instances launched using paid AMIs from Amazon DevPay.  
     integrates with CloudWatch to provide metrics such as request counts, error counts, error types, and request latency
 
 
     integrates with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing rules configuration based on IP addresses, HTTP headers, and custom URI strings
     integrates with CloudTrail to receive a history of ALB API calls made on the AWS account
 
+Your AWS account has the following limits related to Classic Load Balancers.
+
+    Load balancers per region: 20 *
+
+    Listeners per load balancer: 100
+
+    Security groups per load balancer: 5
+
+    Registered instances per load balancer: 1,000
+
+    Subnets per Availability Zone per load balancer: 1
+
+  
 
 ### Application  load balancers listeners
 
