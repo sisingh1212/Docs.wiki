@@ -48,3 +48,5 @@ Each AWS CloudFormation account is limited to a maximum of 200 stacks.
 ***
 
 https://iaasacademy.com/aws-certified-developer-associate-exam/amazon-cloudformation-exam-tips/
+***
+http://jayendrapatil.com/aws-cloudformation/
