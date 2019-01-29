@@ -45,3 +45,6 @@ Yes. CloudFormation supports creating VPCs, Subnets, Gateways, Route Tables and 
 Each AWS CloudFormation account is limited to a maximum of 200 stacks. 
 
 *******
+***
+
+https://iaasacademy.com/aws-certified-developer-associate-exam/amazon-cloudformation-exam-tips/
