@@ -43,9 +43,9 @@ Simple AD only supports internal, unencrypted traffic over port 389.
 
 
 Simple AD is a Microsoft Active Directory–compatible directory from AWS Directory Service that is powered by Samba 4 
-Simple AD supports basic Active Directory features such as user accounts, group memberships, joining a Linux domain or Windows based EC2 instances, Kerberos-based SSO, and group policies. AWS provides monitoring, daily snap-shots, and recovery as part of the service.   
+Simple AD supports basic Active Directory features such as **user accounts**, **group memberships**, **joining a Linux domain or Windows based EC2 instances**, **Kerberos-based SSO** , and **group policies**. AWS provides monitoring, daily snap-shots, and recovery as part of the service.   
 
-This service still allows you to use Kerberos authentication and manage users and computers as well as provide DNS services. 
+This service still allows you to **use Kerberos authentication** and manage users and computers as well as provide DNS services. 
 
 Simple AD is a standalone directory in the cloud, where you create and manage user identities and manage access to applications. 
 
@@ -60,15 +60,15 @@ You can use Simple AD as a standalone directory in the cloud to support Windows 
 https://theithollow.com/2018/04/16/aws-directory-service-simple-ad/
 
 ***
-Use Amazon Cloud Directory if you need a **cloud-scale directory** to share and control access to **hierarchical data between your applications.   **
+Use Amazon Cloud Directory if you need a **cloud-scale directory** to share and control access to **hierarchical data between your applications**
 
 Amazon Cloud Directory is a cloud-native directory that can store hundreds of millions of application-specific objects with multiple relationships and schemas. Use Amazon Cloud Directory if you need a highly scalable directory store for your application’s hierarchical data.
 
-Amazon Cloud Directory is a great choice when you need to build application directories such as device registries, catalogs, social networks, organization structures, and network topologies.  
+Amazon Cloud Directory is a great choice when you need to build application directories such as **device registries, catalogs, social networks, organization structures, and network topologies**
 
 
 ***
-Use Amazon Cognito if you develop **high-scale SaaS applications** and need a **scalable directory **to manage and authenticate your subscribers and **that works with social media identities.**   
+Use Amazon Cognito if you develop **high-scale SaaS applications** and need a **scalable directory** to manage and authenticate your subscribers and **that works with social media identities.**   
 
 Amazon Cognito is a user directory that adds sign-up and sign-in to your mobile app or web application using Amazon Cognito User Pools. 
 
