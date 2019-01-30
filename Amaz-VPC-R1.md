@@ -75,7 +75,7 @@ You can use AMIs in Amazon VPC that are registered within the same region as you
 
 However, your instance reservation will be specific to Amazon VPC.
 
- ****Default VPCs are attached to the Internet**** and all ****instances launched in default subnets in the default VPC automatically receive public IP addresses. ****
+ ****Default VPCs are attached to the Internet**** and all ****instances launched in default subnets in the default VPC automatically receive public IP addresses****
 
 ### We can always attach detach Network interfaces while an instacne is in runing state
 
@@ -585,25 +585,22 @@ The public IP addressing feature is only available during launch. However, wheth
 
 It can be useful to assign multiple IP addresses to an instance in your VPC to do the following:
 
-    Host multiple websites on a single server by using multiple SSL certificates on a single server and associating each certificate with a specific IP address.
+* Host multiple websites on a single server by using multiple SSL certificates on a single server and associating each certificate with a specific IP address.
 
-    Operate network appliances, such as firewalls or load balancers, that have multiple IP addresses for each network interface.
+* Operate network appliances, such as firewalls or load balancers, that have multiple IP addresses for each network interface.
 
-    Redirect internal traffic to a standby instance in case your instance fails, by reassigning the secondary IP address to the standby instance.
+* Redirect internal traffic to a standby instance in case your instance fails, by reassigning the secondary IP address to the standby instance.
 
   
 
-Every instance in a VPC has a default network interface, called the primary network interface (eth0). You cannot detach a primary network interface from an instance.   
+Every instance in a VPC has a default network interface, called the primary network interface (eth0). **You cannot detach a primary network interface from an instance**.   
 
 Attaching multiple network interfaces to an instance is useful when you want to:
 
-    Create a management network.
-
-    Use network and security appliances in your VPC.
-
-    Create dual-homed instances with workloads/roles on distinct subnets.
-
-    Create a low-budget, high-availability solution.
+* Create a management network.
+* Use network and security appliances in your VPC.
+* Create dual-homed instances with workloads/roles on distinct subnets.
+* Create a low-budget, high-availability solution.
 
   
 
