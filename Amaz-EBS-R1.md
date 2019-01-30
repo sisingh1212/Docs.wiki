@@ -112,19 +112,17 @@ Amazon EBS is meant for data that changes relatively frequently and needs to per
 
 
 
-. Amazon EBS is well-suited for use as the primary storage for a database or file system, or for any application or instance (operating system) that requires direct access to raw block-level storage. 
+. Amazon EBS is well-suited for use as the primary storage for a **database or file system** or for any application or instance (operating system) that requires direct access to raw block-level storage. 
 
 
 
 These options are divided into two major categories: 
 
 
-solid-state drive (SSD)-backed storage for transac
-
-tional workloads such as databases and boot volumes (performance depends primarily on IOPS) and
+**solid-state drive (SSD)-backed** storage for **transactional workloads** such as **databases and boot volumes** (performance depends primarily on IOPS) and
 
 
-hard disk drive (HDD)-backed storage for throughput-intensive workloads such as big data, data warehouse, and log processing (performance depends primarily on MB/s).
+**hard disk drive (HDD)**-backed storage for **throughput-intensive workloads** such as **big data, data warehouse, and log processing (performance depends primarily on MB/s)**.
 
 
 If your data doesn’t change that often, Amazon S3 might represent a more cost-effective and scalable solution for storing this fixed information. Also, web content served out of Amazon EBS requires a web server running on Amazon EC2; in contrast, you can deliver web content directly out of Amazon S3 or from multiple EC2 instances using Amazon EFS.
@@ -153,7 +151,7 @@ All EBS volume types offer durable snapshot capabilities and are designed for 99
 Because an EBS volume is created in a particular Availability Zone, the volume will be unavailable if the Availability Zone itself is unavailable. A snapshot of a volume, however, is available across all of the Availability Zones within a Region, and you can use a snapshot to create one or more new EBS volumes in any Availability Zone in the region. EBS snapshots can also be copied from one Region to another, and can easily be shared with other user accounts. Thus, EBS snapshots provide an easy-to-use disk clone or disk image mechanism for backup, sharing, and disaster recovery.
 
 
-There is a maximum of 500EBS snapshots per AWS account.
+There is a maximum of **500EBS snapshots** per AWS account.
 
 
 
@@ -162,7 +160,7 @@ One of the known fallacies of EBS is that all the data of a single volume lives 
 
 
 
-AWS says that there is a limit of 40 volumes for linux and 26 or 16 for Windows with this caveat for each.
+AWS says that there is a limit of **40 volumes for linux** and **26 or 16 for Windows** with this caveat for each.
 
 
 After you create a volume, you can attach it to any EC2 instance in the same Availability Zone. 
@@ -170,26 +168,26 @@ After you create a volume, you can attach it to any EC2 instance in the same Ava
 
 Flexibility
 
-EBS volumes support live configuration changes while in production. You can modify volume type, volume size, and IOPS capacity without service interruptions.
+EBS volumes **support live configuration changes** while in production. You can modify **volume type, volume size, and IOPS capacity** without service interruptions.
 
 
 Logically it's only presented as one volume within the AZ. There is redundancy, and replication, but it's within the AZ. Just think of it as a clustered SAN.
 
 
-Amazon EBS pricing has three components: provisioned storage, I/O requests, and snapshot storage. 
+Amazon EBS pricing has three components: **provisioned storage, I/O requests, and snapshot storage**. 
 
 
 
-Amazon EBS General Purpose (SSD), Throughput Optimized (HDD), and Cold (HDD) volumes are charged per GBmonth of provisioned storage. 
+Amazon EBS General Purpose (SSD)gp2, Throughput Optimized (HDD)st1, and Cold (HDD)sc1 volumes are charged per GBmonth of provisioned storage. 
 
 
-Amazon EBS Provisioned IOPS (SSD) volumes are charged per GB-month of provisioned storage and per provisioned IOPS-month. 
+Amazon EBS Provisioned IOPS (SSD)io1 volumes are charged per GB-month of provisioned storage and **per provisioned IOPS-month**
 
 
 For all volume types, Amazon EBS snapshots are charged per GB-month of data stored.
 
 
-An Amazon EBS snapshot copy is charged for the data transferred between Regions and for the standard Amazon EBS snapshot charges in the destination Region.
+An **Amazon EBS snapshot copy** is charged for the data transferred between Regions and for the standard Amazon EBS snapshot charges in the destination Region.
 
 
 
