@@ -1,12 +1,12 @@
-Amazon DynamoDB is ideal for existing or new applications that need a flexible NoSQL database with low read and write latencies, and the ability to scale storage and throughput up or down as needed without code changes or downtime.
-Use cases require a highly available and scalable database because downtime or performance degradation has an immediate negative impact on an organization’s business, for e g. mobile apps, gaming, digital ad serving, live voting and audience interaction for live events, sensor networks, log ingestion, access control for web-based content, metadata storage for Amazon S3 objects, e-commerce shopping carts, and web session management
+Amazon DynamoDB is ideal for existing or new applications that need a **flexible NoSQL database with low read and write latencies** , and the ability to scale storage and throughput up or down as needed without code changes or downtime.
+Use cases require a highly available and scalable database because downtime or performance degradation has an immediate negative impact on an organization’s business, for e g. **mobile apps, gaming, digital ad serving, live voting and audience interaction for live events, sensor networks, log ingestion, access control for web-based content, metadata storage for Amazon S3 objects, e-commerce shopping carts, and web session management**
 
 # DynamoDB - fast and flexible NoSQL DB service for all applications that need consistent, single digit millisecond latency at any scale.  
 * Fully managed, supports both document and key-value data models.
 * Due to flexible Data model and reliable performance its great fit for mobile, web, gaming and many other applications  
 * DynamoDB offers encryption at rest.  
 * You can create on-demand backups as well as enable point-in-time recovery for your Amazon DynamoDB tables.  
-* DynamoDB uses eventually consistent reads, unless you specify otherwise.  
+* DynamoDB uses **eventually consistent reads**, unless you specify otherwise.  
 1. Stored on SSD storage
 2. Spread across 3 geo distinct data centers.
 
@@ -64,7 +64,7 @@ DynamoDB indexes a composite partition-sort key as a partition key element and a
 
 Each DynamoDB table has provisioned read-throughput and write-throughput associated with it. Y
 
-lso, DynamoDB charges for data storage as well as the standard internet data transfer fees.
+Also, DynamoDB charges for data storage as well as the standard internet data transfer fees.
 
 ‘However, if you want to exceed throughput rates of 10,000 write capacity units or 10,000 read capacity units for an individual table, you must first contact Amazon. ‘
 
@@ -94,10 +94,10 @@ DynamoDB uses :
 **primary keys** to **uniquely identify each item in a table** and 
 **secondary indexes** to provide more **querying flexibility**.   
 
-DynamoDB Streams to capture data modification events in DynamoDB tables.  
+**DynamoDB Streams** to capture data modification events in DynamoDB tables.  
 
-Two read/write capacity modes for processing reads and writes on your tables:
-On demand mode - charged for read and write your application performson your table sin respect or read  request units and write request units.  
+**Two read/write capacity modes for processing** reads and writes on your tables:
+**On demand mode** - charged for read and write your application performs on your tables in respect or read  request units and write request units.  
 You can switch between read/write capacity modes once every 24 hours.  
 On-demand is currently not supported by AWS Data Pipeline, the DynamoDB import/export tool, and AWS Glue.   
 
@@ -121,97 +121,102 @@ Note: When the size of read is larger than 4, formulae is easier.
 
 https://buddytutor.com/blog/dynamodb-throughput-provisioning-concepts-and-examples  
 
-DynamoDB auto scaling actively manages throughput capacity for tables and global secondary indexes. 
-Reserved capacity is not available in on-demand mode.  
+***
+
+**DynamoDB auto scaling actively** manages **throughput capacity for tables** and **global secondary indexes**. 
+
+Reserved capacity is not available in on-demand mode. 
+ 
 DynamoDB stores data in partitions. A partition is an allocation of storage for a table, backed by solid-state drives (SSDs) and automatically replicated across multiple Availability Zones within an AWS Region.  
 
-haracteristic 	Relational Database Management System (RDBMS) 	Amazon DynamoDB
+Characteristic 	Relational Database Management System (RDBMS) 	Amazon DynamoDB
 Optimal Workloads 	Ad hoc queries; data warehousing; OLAP (online analytical processing). 	Web-scale applications, including social networks, gaming, media sharing, and IoT (Internet of Things). 
 
 This enables a table or a global secondary index to increase its provisioned read and write capacity to handle sudden increases in traffic, without throttling.  
 
-DynamoDB auto scaling uses the AWS Application Auto Scaling service to dynamically adjust provisioned throughput capacity on your behalf, in response to actual traffic patterns.  
+**DynamoDB auto scaling** uses the **AWS Application Auto Scaling service** to dynamically adjust provisioned throughput capacity on your behalf, in response to actual traffic patterns.  
 
-If you use the AWS Management Console to create a table or a global secondary index, DynamoDB auto scaling is enabled by default. You can modify your auto scaling settings at any time.   
+If you use the **AWS Management Console **to create a table or a global secondary index, **DynamoDB auto scaling is enabled by default**. You can modify your auto scaling settings at any time.   
 
-Create scaling policy ofr table, or  global secondary index, and it specifies:
-1. wherether you want to scale read or write r both the capacities
+Create scaling policy for table, or  global secondary index, and it specifies:
+1. whether you want to scale read or write or both the capacities
 1. min and max provisioning capacity of unit 
 1. Target utilization.  
 
 The following steps summarize the auto scaling process as shown in the previous diagram:
 
-    You create an Application Auto Scaling policy for your DynamoDB table.
+You create an Application Auto Scaling policy for your DynamoDB table.
 
-    DynamoDB publishes consumed capacity metrics to Amazon CloudWatch.
+DynamoDB publishes **consumed capacity metrics** to Amazon CloudWatch.
 
-    If the table's consumed capacity exceeds your target utilization (or falls below the target) for a specific length of time, Amazon CloudWatch triggers an alarm. You can view the alarm on the AWS Management Console and receive notifications using Amazon Simple Notification Service (Amazon SNS).
+* If the table's consumed capacity **exceeds your target utilization** (or falls below the target) for a specific length of time, Amazon CloudWatch triggers an alarm. You can view the alarm on the AWS Management Console and receive notifications using Amazon Simple Notification Service (Amazon SNS).
 
-    The CloudWatch alarm invokes Application Auto Scaling to evaluate your scaling policy.
+* The CloudWatch alarm invokes Application Auto Scaling to evaluate your scaling policy.
 
-    Application Auto Scaling issues an UpdateTable request to adjust your table's provisioned throughput.
+* Application Auto Scaling issues an UpdateTable request to adjust your table's provisioned throughput.
 
-    DynamoDB processes the UpdateTable request, dynamically increasing (or decreasing) the table's provisioned throughput capacity so that it approaches your target utilization.
+* DynamoDB processes the UpdateTable request, dynamically increasing (or decreasing) the table's provisioned throughput capacity so that it approaches your target utilization.
 
 
 
-DynamoDB auto scaling requires the presence of a service linked role (AWSServiceRoleForApplicationAutoScaling_DynamoDBTable) that performs auto scaling actions on your behalf. This role is created automatically for you.  
+DynamoDB auto scaling requires the presence of a service linked role (AWSServiceRoleForApplicationAutoScaling_DynamoDBTable) that performs auto scaling actions on your behalf. This role is created automatically for you. 
+ 
 
  Along with data, the following are also included (and can't be excluded) on the backups:
 
-    Global secondary indexes (GSIs)
+* Global secondary indexes (GSIs)
 
-    Local secondary indexes (LSIs)
+* Local secondary indexes (LSIs)
 
-    Streams
+* Streams
 
-    Provisioned read and write capacity
+* Provisioned read and write capacity
 
   
 
-oint-in-time recovery helps protect your Amazon DynamoDB tables from accidental write or delete operations. With point in time recovery, you don't have to worry about creating, maintaining, or scheduling on-demand backups. For example, suppose that a test script writes accidentally to a production DynamoDB table. With point-in-time recovery, you can restore that table to any point in time during the last 35 days. DynamoDB maintains incremental backups of your table.   
+**Point-in-time recovery helps protect your Amazon DynamoDB tables from accidental write or delete operations.** With point in time recovery, you don't have to worry about creating, maintaining, or scheduling on-demand backups. For example, suppose that a test script writes accidentally to a production DynamoDB table. With point-in-time recovery, you can restore that table to any point in time during the last 35 days. DynamoDB maintains incremental backups of your table.   
 
-If you delete a table with point-in-time recovery enabled, a system backup is automatically created and is retained for 35 days (at no additional cost).   
+**If you delete a table with point-in-time recovery enabled, a system backup is automatically created and is retained for 35 days (at no additional cost)**  
 
-Amazon DynamoDB global tables provide a fully managed solution for deploying a multi-region, multi-master database, without having to build and maintain your own replication solution. When you create a global table, you specify the AWS regions where you want the table to be available.  
+**Amazon DynamoDB global tables** provide a fully managed solution for deploying a multi-region, multi-master database, without having to build and maintain your own replication solution. **When you create a global table, you specify the AWS regions where you want the table to be available**.  
 
-When you create a global table for the first time, DynamoDB automatically creates an IAM service-linked role for you. This role is named AWSServiceRoleForDynamoDBReplication, and it allows DynamoDB to manage cross-region replication for global tables on your behalf.  
+When you create a global table for the first time, DynamoDB automatically creates an IAM service-linked role for you. This role is named AWSServiceRoleForDynamoDBReplication, and it allows DynamoDB **to manage cross-region replication for global tables on your behalf**.  
 
 **Amazon DynamoDB offers fully managed encryption at rest.**
 
 ### DynamoDB Accelerator  
 
-Amazon DynamoDB is designed for scale and performance. In most cases, the DynamoDB response times can be measured in single-digit milliseconds. However, there are certain use cases that require response times in microseconds. For these use cases, DynamoDB Accelerator (DAX) delivers fast response times for accessing eventually consistent data.   
+Amazon DynamoDB is designed for scale and performance. In most cases, the DynamoDB response times can be measured in single-digit milliseconds. However, there are certain use cases that require **response times in microseconds**. For these use cases, **DynamoDB Accelerator (DAX) delivers fast response times for accessing eventually consistent data**
 
 As an in-memory cache, DAX reduces the response times of eventually-consistent read workloads by an order of magnitude, from single-digit milliseconds to microseconds.   
 
-DAX reduces operational and application complexity by providing a managed service that is API-compatible with Amazon DynamoDB, and thus requires only minimal functional changes to use with an existing application.   
+DAX reduces operational and application complexity by providing a **managed service that is API-compatible with Amazon DynamoDB**, and thus requires only minimal functional changes to use with an existing application.   
 
 For read-heavy or bursty workloads, DAX provides increased throughput and potential operational cost savings by reducing the need to over-provision read capacity units.  repeated reads for individual keys
 
 DAX supports server-side encryption. With encryption at rest, the data persisted by DAX on disk will be encrypted.   
 
-Some examples include real-time bidding, social gaming, and trading applications.   
+Some examples include **real-time bidding, social gaming, and trading applications** 
 
  For example, consider an e-commerce system that has a one-day sale on a popular product. During the sale, demand for that product (and its data in DynamoDB) would sharply increase, compared to all of the other products. To mitigate the impacts of a "hot" key and a non-uniform data distribution, you could offload the read activity to a DAX cache until the one-day sale is over.   
 
-Applications that are read-intensive, but are also cost-sensitive.  
+**Applications that are read-intensive, but are also cost-sensitive**.  
 
 Applications that require repeated reads against a large set of data.  
 
- **DAX is not ideal for**:
+**DAX is not ideal for**:
 
-    Applications that require strongly consistent reads (or cannot tolerate eventually consistent reads).
+* Applications that require strongly consistent reads (or cannot tolerate eventually consistent reads).
 
-    Applications that do not require microsecond response times for reads, or that do not need to offload repeated read activity from underlying tables.
+* Applications that do not require microsecond response times for reads, or that do not need to offload repeated read activity from underlying tables.
 
-    Applications that are write-intensive, or that do not perform much read activity.
+* Applications that are write-intensive, or that do not perform much read activity.
 
-    Applications that are already using a different caching solution with DynamoDB, and are using their own client-side logic for working with that caching solution.
+* Applications that are already using a different caching solution with DynamoDB, and are using their own client-side logic for working with that caching solution.
 
-A DAX cluster can support up to ten nodes per cluster (the primary node, plus a maximum of nine read replicas)  
+A DAX cluster can **support up to ten nodes per cluster** (the primary node, plus a maximum of nine read replicas)  
 
-A DAX cluster in an AWS region can only interact with DynamoDB tables that are in the same region.   
+**A DAX cluster in an AWS region can only interact with DynamoDB tables that are in the same region**.   
 
  The Amazon DynamoDB, CloudWatch, Trusted Advisor, and other AWS console dashboards provide an at-a-glance view of the state of your AWS environment.  
 
