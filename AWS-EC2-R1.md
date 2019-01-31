@@ -2,8 +2,8 @@
 * Provided developers the tools to build failure resilient applications and isolate themselves from common failure scenarios.
 ***
 ### EC2
-The minimum charge for per-second billing is now one minute rather than one hour, which will likely result in us paying less for compute instances going forward.
-Per second billing applies to linux RI, Spot and On demand , EMR and  AWS Batch
+The minimum charge for per-second billing is now one minute rather than one hour, which will likely result in us paying less for compute instances going forward.  
+Per second billing applies to **linux RI, Spot and On demand , EMR and  AWS Batch**
 Dedicated Per Region Fee is billed on an hourly basis.
 
 ***
@@ -12,22 +12,23 @@ Dedicated Per Region Fee is billed on an hourly basis.
 
 * **On Demand** - Allows you to pay a fixed rate by the hour(or second) with no commitment.
 For users who want low cost and flexibility of EC2 without up-front payment or long term commitment.  
-Applications with short term, spiky, unpresictable workloads that connot be interrrupted.  
-Appplications being developed or tested on EC2 for first time.  
+Applications with short term, spiky, unpredictable workloads that cannot be interrupted.  
+Applications being developed or tested on EC2 for first time.  
 
 * **Reserved** - Provides you with a capacity reservation, and offer a significant discount on the hourly charge for an instance. 1 A year or 3-year terms.  
-Application siwth steady state or predicatable usage.  
-Applications that require reserved capacity
-Users can make up -front payments to resuce their total computing costs even further . 
-Standard RI - (upto 75 % off on demands) . 
-Convertible RIs(upto 54 % off  on-demand) feauture the capability to change the attributed of RIs as long as exchange results in creation of RIs of equal or greater value.
-Sceduled Ris- available to launch within the time window you reserve.This option allows you to match your capacity reservation to a predictable recurring 
-* **Spot** - Enables you to bid whatever price you want for an instance capacity, providing for even greater savings if your applications have flexible start and end times.  
-Applications that have flexible start and end times
-Applications that are only feasible at very low  compute prices.
-Users with urgent need of large ammount of additional compute capacity
+Applications with steady state or predictable usage.  
+Applications that require reserved capacity.
+Users can make up -front payments to re-use their total computing costs even further . 
 
-* **Dedicated hosts** - Physical EC2 servers dedicated for your use. Enabled you to reduce costs by alowing you to use your existing server-bound software licenses.
+**Standard RI** - (upto 75 % off on demands) .   
+**Convertible RIs**(upto 54 % off  on-demand) feature the capability to change the attributed of RIs as long as exchange results in creation of RIs of equal or greater value.  
+**Scheduled RIs**- available to launch within the time window you reserve.This option allows you to match your capacity reservation to a **predictable recurring**   
+* **Spot** - Enables you to bid whatever price you want for an instance capacity, providing for even greater savings if your applications have flexible start and end times.  
+Applications that have flexible start and end times  
+Applications that are only feasible at very low  compute prices.  
+**Users with urgent need of large amount of additional compute capacity**
+
+* **Dedicated hosts** - Physical EC2 servers dedicated for your use. Enabled you to reduce costs by allowing you to use your **existing server-bound software licenses**.  
 Useful for regulatory requirements that may support multi-tenant virtualization
 Great for licensing which does not support multi-tenancy or cloud deployment
 Can be purchased on demand
@@ -48,7 +49,7 @@ Can be purchased as a reservation for up to 70% off the on-demand price
 | X  | Extreme memory  |
 
 ### EBS - Elastic block storage - allows you to create storage volums and attach them to a EC2 instances, once attached you can create a file system on top of these volumes , run databases or use them as block device.
-EBS - automatically replicated to protect you from the faillure of a single compnents.
+EBS - automatically replicated to protect you from the failure of a single components.
 
 
 
@@ -108,9 +109,9 @@ EBS - automatically replicated to protect you from the faillure of a single comp
 * all accounts are limited to 5 Elastic IP addresses per region. I
 * Customers are charged when my Elastic IP address is not associated with a running instance.
 * By default, every instance comes with a private IP address and an internet routable public IP address. 
-* The private IP address remains associated with the network interface when the instance is stopped and restarted, and is released when the instance is terminated. 
-* The public address is associated exclusively with the instance until it is stopped, terminated or replaced with an Elastic IP address.
-* Compute clusters, web crawling, and backend services are all examples of applications that typically do not require Elastic IP addresses.
+* The **private IP address **remains associated with the network interface when the **instance is stopped and restarted, and is released when the instance is terminated**. 
+* **The public address is associated exclusively** with the instance until it is **stopped, terminated or replaced with an Elastic IP address**
+* **Compute clusters, web crawling, and backend services** are all examples of applications that typically **do not require Elastic IP addresses**.
 * Thus, an Elastic IP is a combination of a public IP address and a static IP address. It allows you to continue to advertise AWS instances within your AWS network infrastructure.  
 
 
@@ -138,7 +139,7 @@ Yes. For example, instances running under the Nitro Hypervisor boot from EBS vol
 ***
 
 ### EBS 
-EBS provides four current generation volume types and are divided into two major categories: **SSD-backed storage** for transactional workloads and HDD-backed storage for throughput intensive workloads. 
+EBS provides four current generation volume types and are divided into two major categories: **SSD-backed storage** for transactional workloads(parallel) and HDD-backed storage for throughput intensive workloads(Sequential). 
 
 SSD - transactional
 
