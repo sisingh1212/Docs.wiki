@@ -73,3 +73,23 @@ Amazon Redshift and Amazon S3 are not designed for high volumes of small reads a
 
 
 When the clients are **configured to use AutoDiscovery**, they can discover new cache nodes as they are added or removed. 
+After you create a cache cluster or replication group, you can upgrade to a newer engine version, but you cannot downgrade to an older engine version. If you want to use an older engine version, you must delete the existing cache cluster or replication group and create it again with the earlier engine version.  
+
+***
+
+### Memcached 
+Simple model  
+Need large nodes with multiple cores or thread  
+ability to scale out and in
+Need to cache objects such as database  
+
+### Redis
+support multiple databases.  
+Backup and restore  
+automatic failover   
+
+persistence of your key store 
+You need complex data types, such as strings, hashes, lists, sets, sorted sets, and bitmaps
+sort or rank in-memory datasets.
+ use Redis streams, a log data structure that allows producers to append new items in real time and also allows consumers to consume messages either in a blocking or non-blocking fashion.  
+
