@@ -274,10 +274,10 @@ It also supports static and elastic IP addresses and load balancing to multiple 
 
 Classic Load Balancer, Application Load Balancer, and Network Load Balancer. 
 
-If you need to support a static or elastic IP address: Use Network Load Balancer
-if you need control over your SSL cipher: Use Classic Load Balancer
-If using container services and/or ECS: Use Application Load Balancer or Network Load Balancer
-If you need to support SSL offloading: Use Application Load Balancer or Classic Load Balancer
+If you need to support a static or elastic IP address: Use Network Load Balancer  
+if you need control over your SSL cipher: Use Classic Load Balancer  
+If using container services and/or ECS: Use Application Load Balancer or Network Load Balancer  
+If you need to support SSL offloading: Use Application Load Balancer or Classic Load Balancer  
 
 
 
