@@ -240,7 +240,9 @@ Amazon EC2 provides three types of Accelerated Computing instances –
 
 * You can hibernate an instance to get your instance and applications up and running quickly, if they take long time to bootstrap (e.g. load memory caches). You can start instances, bring them to the desired state and hibernate them. These “pre-warmed” instances can then be resumed to reduce the time it takes for an instance to return to service. Hibernation retains memory state across Stop/Start cycles.
 
-
+* Hibernation is currently not supported on Windows instances.  
+* The instance root volume must be an Amazon EBS volume, not an instance store volume. (only hvm amis)
+* When you hibernate a ClassicLink instance, it's unlinked from the VPC to which it was linked. You must link the instance to the VPC again after restarting it. 
 
 * In the case of hibernate, your instance gets hibernated and the RAM data persisted. In the case of Stop, your instance gets shutdown and RAM is cleared.
 
