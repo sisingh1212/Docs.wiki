@@ -35,36 +35,36 @@ S3 IA One zone - 11-99.5
 
 
 ### Amazon S3 Intelligent-Tiering (S3 Intelligent-Tiering) — NEW
-*  data with unknown access patterns or changing access patterns that are difficult to learn.
-* The S3 Intelligent-Tiering storage class is designed to optimize costs by automatically moving data to the most cost-effective access tier, without performance impact or operational overhead. 
-* It works by storing objects in two access tiers: one tier that is optimized for frequent access and another lower-cost tier that is optimized for infrequent access. 
-*  For a small monthly monitoring and automation fee per object, Amazon S3 monitors access patterns of the objects in S3 Intelligent-Tiering, and moves the ones that have not been accessed for 30 consecutive days to the infrequent access tier. If an object in the infrequent access tier is accessed, it is automatically moved back to the frequent access tier. 
-* S3 Intelligent-Tiering has no minimum billable object size, but objects smaller than 128KB are not eligible for auto-tiering and will always be stored at the frequent access tier rate.
+*  data with **unknown access patterns** or **changing access patterns** that are difficult to learn.
+* The S3 Intelligent-Tiering storage class is designed to optimize costs by automatically moving data to the most cost-effective access tier, **without performance impact or operational overhead**. 
+* It works by storing objects in two access tiers: **one tier that is optimized for frequent access** and another **lower-cost tier that is optimized for infrequent access**. 
+*  For a small **monthly monitoring and automation fee per object**, Amazon S3 monitors access patterns of the objects in S3 Intelligent-Tiering, and moves the ones that have not been accessed for 30 consecutive days to the infrequent access tier. If an object in the infrequent access tier is accessed, it is automatically moved back to the frequent access tier. 
+* S3 Intelligent-Tiering has no minimum billable object size, **but objects smaller than 128KB are not eligible for auto-tiering** and will always be stored at the frequent access tier rate.
 
 ### S3 IA
-* Data which is accessed infrequnetly but required rapid access when needed.
+* Data which is **accessed infrequnetly** but required **rapid access** when needed.
 * Low per GB storage price and retrieval fee
-* S3 Standard-IA ideal for long-term storage, backups, and as a data store for disaster recovery files. 
-*S3 Standard-IA is designed for larger objects and has a minimum object storage charge of 128KB. Objects smaller than 128KB in size will incur storage charges as if the object were 128KB.
+* S3 Standard-IA ideal for **long-term storage, backups, and as a data store for disaster recovery files**. 
+* S3 Standard-IA is designed for larger objects and has a **minimum object storage charge of 128KB**. Objects smaller than 128KB in size will incur storage charges as if the object were 128KB.
 
 ### S3 IA One zone
-*  Data which is accessed infrequnetly but required rapid access when needed.
+*  Data which is accessed infrequently but required rapid access when needed.
 * S3 One Zone-IA stores data in a single AZ and costs 20% less than S3 Standard-IA. 
 * S3 One Zone-IA is ideal for customers who want a lower-cost option for infrequently accessed data but ****do not require the availability and resilience of S3 Standard or S3 Standard-IA****. 
-*  good choice for storing secondary backup copies of on-premises data or easily re-creatable data. 
-*  also use it as cost-effective storage for data that is replicated from another AWS Region using S3 Cross-Region Replication.
+*  good choice for storing **secondary backup copies of on-premises data** or easily **re-creatable data.** 
+*  also use it as cost-effective storage for data that is **replicated from another AWS Region using S3 Cross-Region Replication.**
 
-* As with S3 Standard-Infrequent Access, if you delete a S3 One Zone-IA object within 30 days of creating it, you will incur an early delete charge. For example, if you PUT an object and then delete it 10 days later, you are still charged for 30 days of storage.
+* As with S3 Standard-Infrequent Access, **if you delete a S3 One Zone-IA object within 30 days of creating it, you will incur an early delete charge**. For example, if you PUT an object and then delete it 10 days later, you are still charged for 30 days of storage.
 
-S3 Restore Speed Upgrade is an override of an in-progress restore to a faster restore tier if access to the data becomes urgent.&nbsp; You can use S3 Restore Speed Upgrade by issuing another restore request to the same object with a new “tier” job parameter. When issuing an S3 Restore Speed Upgrade, you must choose a faster restore speed than the in-progress restore. 
+**S3 Restore Speed Upgrade** is an override of an in-progress restore to a faster restore tier if access to the data becomes urgent.&nbsp; You can use S3 Restore Speed Upgrade by issuing another restore request to the same object with a new “tier” job parameter. When issuing an S3 Restore Speed Upgrade, you must choose a faster restore speed than the in-progress restore. 
 
 
 ### Data consistency model for S3
-* Read after write consistency for PUTS of new objects
-* Eventual consistency for overwrite PUTs and Deletes( can take some time to propagate)
+* Read after write consistency for PUTS of new objects(**RAW PUT NEW**)
+* Eventual consistency for overwrite PUTs and Deletes( can take some time to propagate)(**ECOPD**)
 
-### S3 is simeple key-value store
-* S3 is object based.Objects consists of the folowing:
+### S3 is simple key-value store
+* S3 is object based.Objects consists of the following:
 * Key - name of object
 * Value - Data( bytes)
 * Version Id(important for versioning)
