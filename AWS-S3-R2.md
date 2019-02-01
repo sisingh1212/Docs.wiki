@@ -106,10 +106,10 @@ Data Transfer Out pricing rate tiers take into account your aggregate Data Trans
 * Data retrieval only for S3 IA, S3 IA one soze and glacier only
 
 ****
-Data Returned by S3 Select	$0.0007 per GB
-Data Scanned by S3 Select	$0.002 per GB
-PUT, COPY, POST, or LIST Requests	$0.005 per 1,000 requests
-GET, SELECT and all other Requests	$0.0004 per 1,000 requests
+Data Returned by S3 Select	$0.0007 per GB  
+Data Scanned by S3 Select	$0.002 per GB  
+PUT, COPY, POST, or LIST Requests	$0.005 per 1,000 requests  
+GET, SELECT and all other Requests	$0.0004 per 1,000 requests  
 Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed edge lcations
 ****
 ### Cross region replication 
@@ -138,14 +138,15 @@ can have versionaing on or off for LCM
 ### Security  and encryption
 * Newly created buckets aor **Private**
 * Access control using 
-1. Bucket policy
-2. ACL - individual object
+1. Bucket policy  
+2. ACL - individual object  
 S3 buckets can be configured to  to create access logs  which logs all requests made to S3 bucket.
-* controlling access to Amazon S3 resources: 
-* Identity and Access Management (IAM) policies,
-* bucket policies- With bucket policies, customers can define rules which apply broadly across all requests to their Amazon S3 resources, such as granting write privileges to a subset of Amazon S3 resources. Customers can also restrict access based on an aspect of the request, such as HTTP referrer and IP address.   
-* Access Control Lists (ACLs)- With ACLs, customers can grant specific permissions (i.e. READ, WRITE, FULL_CONTROL) to specific users for an individual bucket or object.
-* Query String Authentication: With Query String Authentication, customers can create a URL to an Amazon S3 object which is only valid for a limited time 
+
+Controlling access to Amazon S3 resources: 
+* **Identity and Access Management** (IAM) policies,
+* **bucket policies**- With bucket policies, customers can define rules which apply broadly across all requests to their Amazon S3 resources, such as granting write privileges to a subset of Amazon S3 resources. Customers can also restrict access based on an aspect of the request, such as HTTP referrer and IP address.   
+* **Access Control Lists (ACLs)**- With ACLs, customers can grant specific permissions (i.e. READ, WRITE, FULL_CONTROL) to specific users for an individual bucket or object.
+* **Query String Authentication**: With Query String Authentication, customers can create a URL to an Amazon S3 object which is only valid for a limited time 
 *
 
 * **Encryption** - TLS/SSL(HTTPS)
