@@ -1,0 +1,163 @@
+# CDN - Content delivery network is a system of **distributed servers (network)** that delivers webpages and other content to an user based on  the **geographic locations** of the users,  **the origin of the webpage and  a content delivery server.** . 
+
+* Edge location - This is the location where content will be cached
+* Origin - Origin of all files which CDN is going to distribute - S3 buck, EC@ iinstance, Elastic laod balancer or Route53  
+* Distribution - Name of the CDN collection of edge locations. 
+Used for :
+1. Web distribution -  Typically used for websites
+1. RTMP - Used for  streaming  videos
+
+### Facts:
+* Edge locations are not only read only, you can write into them too
+* Objects are cached for the life of the TTL
+* You can clear cached objects but you will be charged
+
+
+### Cloudfront:
+
+Yes. You do not need to make any changes to your CloudFront distributions; this feature is enabled by default for all new and existing CloudFront distributions. 
+
+Yes, the Geo Restriction feature lets you specify a list of countries in which your users can access your content. 
+
+Alternatively, you can specify the countries in which your users cannot access your content. I
+
+By default, if no **cache control header** is set, each edge location checks for an updated version of your file whenever it receives a request more than 24 hours after the previous time it checked the origin for changes to that file. This is called the “expiration period.” You can set this expiration period as short as 0 seconds, or as long as you’d like, by setting the **cache control headers on your files in your origin**.
+
+
+
+multiple options for removing a file from the edge locations:
+
+* You can simply delete the file from your origin and as content in the edge locations reaches the expiration period defined in each object’s HTTP header,
+* you can use the **Invalidation API** to remove the object from all Amazon CloudFront edge locations(which will be charged)
+
+
+Amazon CloudFront currently supports **GET, HEAD, POST, PUT, PATCH, DELETE and OPTIONS** requests.
+
+
+
+
+
+Amazon CloudFront does not cache the responses to POST, PUT, DELETE, and PATCH requests – these requests are proxied back to the origin server. You may enable caching for the responses to OPTIONS requests.
+
+
+
+**HTTP/2 is automatically enabled for all new CloudFront distributions**.
+
+
+
+**WebSocket is a real-time communication protocol** that provides **bidirectional communication between a client and a server over a long-held TCP connection**. By using a persistent open connection, the client and the server can send real-time data to each other without the client having to frequently reinitiate connections checking for new data to exchange. WebSocket connections are often used in **chat applications, collaboration platforms, multiplayer games, and financial trading **platforms. 
+
+
+Many web applications collect sensitive data such as credit card numbers from users that is then processed by application services running on the origin infrastructure. All these web applications use **SSL/TLS encryption between the end user and CloudFront**, and **between CloudFront and your origin**. Now, your origin could have multiple micro-services that perform critical operations based on user input. 
+
+
+
+With **field-level encryption**, CloudFront’s edge locations can encrypt the credit card data. F
+
+
+
+**Server Name Indication (SNI) is an extension of the Transport Layer Security (TLS) protocol**. 
+
+
+
+**Yes, Amazon CloudFront has an optional private content feature**. 
+
+
+
+As an AWS customer, you get **AWS Shield Standard** at no additional cost. 
+
+
+
+
+
+can integrate your CloudFront distribution with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing you to configure rules based on IP addresses, HTTP headers, and custom URI strings. 
+
+
+
+AWS WAF can block, allow, or monitor (count) web requests for your web application. 
+
+
+
+Yes, Amazon CloudFront provides you with multiple options to deliver on-demand video content. 
+
+
+
+For the current limit on the number of distributions that you can create for each AWS account
+
+
+
+The maximum size of a **single file** that can be delivered through **Amazon CloudFront is 20 GB**. 
+
+
+
+When you **create or modify** a CloudFront distribution, you can **enable access logging**. When enabled, this feature will automatically write detailed log information in a W3C e
+
+
+
+Yes. Amazon CloudFront supports **cost allocation tagging**. 
+
+
+
+**Lambda@Edge** allows you to run **code at global AWS edge locations without provisioning or managing servers**, responding to end users at the lowest network latency. You just upload your Node.js code to AWS Lambda and configure your function to be triggered in response to Amazon CloudFront requests (i.e., when a viewer request lands, when a request is forwarded to or received back from the origin, and right before responding back to the end user). The code is then ready to execute at every AWS edge location when a request for content is received, and scales with the volume of requests across CloudFront edge locations.
+
+
+
+
+
+Amazon CloudFront charges are based on actual usage of the service in four areas: 
+
+**Data Transfer Out** - 
+
+data transferred out from Amazon CloudFront edge locations,(GB)
+****If you use an AWS origin (such as Amazon S3, Amazon EC2, and so on), effective December 1, 2014, we do not charge for AWS data transfer out to Amazon CloudFront. This applies to data transfer from all AWS Regions to all global CloudFront edge locations.****
+
+the volume of data transferred out, measured in GB, from the Amazon CloudFront edge locations to your origin (both AWS origins and other origin servers). 
+**HTTP/HTTPS Requests**, 
+
+**Invalidation Requests**, and - You can request up to 1,000 paths each month from Amazon CloudFront at no additional charge. Beyond the first 1,000 paths, you will be charged per path listed in your invalidation requests.
+
+
+
+ 
+
+Dedicated IP Custom SSL certificates associated with a CloudFront distribution.
+
+
+***
+
+
+
+### Cloudfront
+
+a CDN can:
+
+**Offload traffic** served directly from the content provider’s origin infrastructure.  
+Help manage denial-of-service attacks by absorbing some of the traffic.  
+Offer higher availability, lower network latency, and lower packet loss.  
+Sometimes reduce your hosting costs.  
+Handle increased numbers of concurrent users.  
+
+
+Amazon CloudFront, you can also:
+
+Enable AWS WAF (Web Application Firewall) which can help secure your content.  
+Engage in many e-commerce activities, since CloudFront is PCI DSS Compliant.  
+Configure the default TTL & Max TTL values (to control how long CloudFront will hold items in cache).  
+Invalidate Multiple Objects.  
+Add signed cookies for private content.  
+Add support for advanced SSL features: Perfect Forward Secrecy, OCSP Stapling, and Session Tickets.  
+Use CloudFront as part of the AWS Free Usage Tier.  
+
+
+***
+
+### Cloudfront
+
+You can configure Amazon CloudFront to create log files that contain detailed information about every user request that Amazon CloudFront receives. **These access logs** are available for both web and RTMP distributions.62 Additionally, Amazon CloudFront integrates with Amazon CloudWatch metrics so that you can monitor your website or application.63
+
+
+
+Amazon CloudFront has two pricing components: regional data transfer out (per GB) and requests (per 10,000). As part of the Free Usage Tier, new AWS customers don’t get charged for 50 GB data transfer out and 2,000,000 HTTP and HTTPS requests each month for one year
+
+
+Note that if you use an AWS service as the origin (for example, Amazon S3, Amazon EC2, Elastic Load Balancing, or others), data transferred from the origin to edge locations (i.e., Amazon CloudFront “origin fetches”) will be free of charge. For web distributions, data transfer out of Amazon CloudFront to your origin server will be billed at the “Regional Data Transfer Out of Origin” rates.
