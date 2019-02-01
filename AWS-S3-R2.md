@@ -345,13 +345,23 @@ This step applies only if the request is made by a user in an AWS account. If th
 
 Account A can also directly grant a user in Account B permissions using a bucket policy. But the user will still need permission from the parent account, Account B, to which the user belongs, even if Account B does not have permissions from Account A. As long as the user has permission from both the resource owner and the parent account, the user will be able to access the resource.
 
-    Amazon EFS supports highly parallelized workloads and is designed to meet the performance needs of big data and analytics, media processing, content management, web serving, and home directories. 
-    EFS - There are two different performance modes available for Amazon EFS: General Purpose and Max I/O. 
-    General Purpose performance mode is the default mode and is appropriate for most file systems.
-    overall Amazon EFS workload will exceed 7,000 file operations per second per file system, we recommend the files system use Max I/O performance mode. 
-    Amazon EFS is optimized to burst at high-throughput levels for short periods of time
-    There are three levels of access control to consider when planning your EFS file system security: IAM permissions for API calls; security groups for EC2 instances and mount targets; and Network File System-level users, groups, and permissions.
-    only pay for the amount of storage you put into your file system.There are no charges for bandwidth or requests, 
+***
+
+Amazon EFS supports **highly parallelized workloads** and is designed to meet the performance needs of **big data and analytics, media processing, content management, web serving, and home directories**.   
+
+EFS - There are two different performance modes available for Amazon EFS: **General Purpose and Max I/O**.  
+
+**General Purpose performance mode** is the default mode and is appropriate for most file systems.
+
+If overall Amazon EFS workload will exceed 7,000 file operations per second per file system, we recommend the files system use Max I/O performance mode. 
+    
+
+Amazon EFS is optimized to **burst at high-throughput levels for short periods of time**
+There are three levels of access control to consider when planning your EFS file system security: 
+IAM permissions for API calls;  
+security groups for EC2 instances and mount targets;   
+and Network File System-level users, groups, and permissions.
+only pay for the amount of storage you put into your file system.There are no charges for bandwidth or requests, 
 
 ***
 ### S3
