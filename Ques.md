@@ -14,4 +14,13 @@ Q8 - Kerberos based is simple AD
 21- dynamodb is ready heavy or write heavy, dynamodb autoscaling 
 27 subnet grp  
 30 dynamodb steams  
-  
+30 dont lnow  
+
+33 - dynamodb global tables  
+35 - x forwarded for proxy 
+  36 aws api gatewat video   
+38 bind multiple certificates how elbs   
+39 - regional edge caches  
+44 EC2 SLA, what is the average IOPS the user will achieve for most of the year?   
+
+50 not sure
