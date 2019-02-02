@@ -1,4 +1,5 @@
-can ELB consists of instances from 2 regions or instance from  outside  
+can ELB consists of instances from 2 regions or instance from  outside  yes - The CLB does not support IP addresses as targets and You cannot use instance ID based targets for on-premises servers and you cannot mix instance ID and IP address target types in a single target group  
+
 Q4 not sure AWS  
 Q5 not sure - read more about AWS Glue  
 Q6 not sure- what is AWS datapipeline  
@@ -24,3 +25,11 @@ Q8 - Kerberos based is simple AD
 44 EC2 SLA, what is the average IOPS the user will achieve for most of the year?   
 
 50 not sure
+53 EMR cluster az deployment   
+55 event source maping and  stream based services   
+56 kinesis or S
+57 CORS API gateway  
+59 cognito device farm upstram   
+
+61 does VPC peering uses aws network   
+what is AWS budgets  
