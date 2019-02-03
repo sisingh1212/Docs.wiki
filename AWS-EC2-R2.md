@@ -347,6 +347,11 @@ Standard reserved instance: Some attributes can be modified -  instance size,  c
 
 Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  **family, type, platform, scope, tenancy, can be modified as well**
 
+* **You can’t move regions to save money ** or **exchange a convertible RI for one of lesser value** (AWS will automatically assign a number of instances to ensure the total value is the same or higher than that of the exchanged Convertible Reserved Instance).
+* You **can’t** exchange convertible RIs on an **All Upfront or Partial Upfront payment structures **for convertible RIs on a monthly payment structure; although you can exchange **All Upfront convertible RIs for Partial Upfront convertible RIs** and vice versa.
+* You can´t change the instance size within a convertible RI on Windows OS (not supported) or on RedHat or SUSE Linux OS because of licensing differences, and some convertible reserved instance exchanges are not possible due to some instance types not being supported
+
+
 If you change the scope from Availability Zone to Region, you lose the capacity reservation benefit. If you change the scope from Region to Availability Zone, you lose Availability Zone flexibility and instance size flexibility   
 
 Cant change availability zone in the same region
