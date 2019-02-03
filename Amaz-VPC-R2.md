@@ -610,3 +610,24 @@ The Elastic Fabric Adapter (EFA) provides all of the functionality of an ENA ENI
 
 The Intel 82599 Virtual Function interface supports network speeds of up to 10 Gbps for supported instance types.   
 
+***
+
+### VPC peering
+https://medium.com/devopslinks/deep-dive-into-aws-vpc-and-vpc-peering-3ea919bd367a 
+
+VPC peering between:  
+* 2 or more  VPCs in same account  
+* 2 or more  VPCs between 3 accounts
+* 2 or more VPCs in different regions  
+AWS create peering connection by using existing infrastructure of the VPC   
+
+**Hub and Spoke model **- If the hub goes down, all the communication will be terminated.  
+
+**VPCs are configured as “full mesh**  - If you have more number of VPCs, then it’s difficult to manage them and their routing tables   
+
+Communication over ClassicLink only works if both VPCs in the VPC peering connection are in the same region.   
+
+
+
+ 
+
