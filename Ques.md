@@ -10,7 +10,7 @@ Q8 - Kerberos based is simple AD
 12- Basic and detilaed monitoring of ASG  
 15 is retrieved data incripted  , does glcier should complete the job before files are accesses  
 
-17 can we change region using convertible  RIs  
+17 can we change region using convertible  RIs  - **NO** 
 20 redhift backups  
 21- dynamodb is ready heavy or write heavy, dynamodb autoscaling 
 27 subnet grp  
@@ -31,5 +31,5 @@ Q8 - Kerberos based is simple AD
 57 CORS API gateway  
 59 cognito device farm upstram   
 
-61 does VPC peering uses aws network   
+61 does VPC peering uses aws network  - **YES** 
 what is AWS budgets  
