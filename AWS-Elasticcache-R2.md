@@ -82,7 +82,7 @@ Simple model
 Need large nodes with multiple cores or thread  
 ability to scale out and in
 Need to cache objects such as database  
-
+session store and caching   
 ### Redis
 support multiple databases.  
 Backup and restore  
