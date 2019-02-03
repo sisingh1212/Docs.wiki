@@ -87,7 +87,11 @@ Need to cache objects such as database
 support multiple databases.  
 Backup and restore  
 automatic failover   
-Redis to support high performance chat rooms, real-time comment streams, and server intercommunication.  
+Redis to support high performance chat rooms, real-time comment streams, and server intercommunication.   
+
+Real-time transactional and analytical processing use cases such as caching, chat/messaging, gaming leader-boards, geo-spatial,   machine learning, media streaming, queues, real-time analytics, and session store.  
+(Refer usage - https://aws.amazon.com/elasticache/redis/)
+ 
 persistence of your key store 
 You need complex data types, such as strings, hashes, lists, sets, sorted sets, and bitmaps
 sort or rank in-memory datasets.
