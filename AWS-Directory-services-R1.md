@@ -83,4 +83,6 @@ These include the ability to grant your users access to external cloud applicati
 
 When you share your AWS Managed Microsoft AD directory with another AWS account, you can use the Amazon EC2 console or AWS System Manager (SSM) to seamlessly join your instances from any Amazon VPC within the account and AWS Region.  
 
+You can seamlessly join an EC2 instance to your directory domain when the instance is launched using the Amazon EC2 Systems Manager.   This option is only available for Windows instances. Linux instances must be manually joined to the directory as explained in Manually Join a Linux Instance.   
+https://docs.aws.amazon.com/directoryservice/latest/admin-guide/directory_simple_ad.html  
 
