@@ -4,11 +4,11 @@ Q4 not sure AWS
 Q5 not sure - read more about AWS Glue  
 Q6 not sure- what is AWS datapipeline  
 Q7 read replica in redis or memcached, also which supports multi AZ Read replica is in redis; however both have multi AZ     
-Q8 - Kerberos based is simple AD  
+Q8 - Kerberos based is simple AD  **BOTH AWS manager MS AD and Simple ad support Kerberos based**
 9 - dont know  
-11- what server acccess loggingn captures  
-12- Basic and detilaed monitoring of ASG  
-15 is retrieved data incripted  , does glcier should complete the job before files are accesses  
+11- what server access logging captures  - **Request time, client IP address, request path, latency, server response**  
+12- Basic and detailed monitoring of ASG  
+15 is retrieved data incrypted  , does glacier should complete the job before files are accesses  
 
 17 can we change region using convertible  RIs  - **NO**   
 20 redhift backups  
