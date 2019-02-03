@@ -10,7 +10,7 @@ Q8 - Kerberos based is simple AD
 12- Basic and detilaed monitoring of ASG  
 15 is retrieved data incripted  , does glcier should complete the job before files are accesses  
 
-17 can we change region using convertible  RIs  - **NO** 
+17 can we change region using convertible  RIs  - **NO**   
 20 redhift backups  
 21- dynamodb is ready heavy or write heavy, dynamodb autoscaling 
 27 subnet grp  
