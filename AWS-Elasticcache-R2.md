@@ -87,7 +87,7 @@ Need to cache objects such as database
 support multiple databases.  
 Backup and restore  
 automatic failover   
-
+Redis to support high performance chat rooms, real-time comment streams, and server intercommunication.  
 persistence of your key store 
 You need complex data types, such as strings, hashes, lists, sets, sorted sets, and bitmaps
 sort or rank in-memory datasets.
