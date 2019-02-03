@@ -77,4 +77,10 @@ You can also use Amazon Cognito when you need to create custom registration fiel
 https://hackernoon.com/aws-cognito-user-pools-or-identity-pools-what-do-i-use-to-secure-my-api-1d69cfbe99e1
 
 ***
+ configure a trust relationship between AWS Managed Microsoft AD in the AWS Cloud and your existing on-premises Microsoft Active Directory, providing users and groups with access to resources in either domain, using single sign-on (SSO).   
+
+These include the ability to grant your users access to external cloud applications and allow your on-premises AD users to manage and have access to resources in the AWS Cloud.   
+
+When you share your AWS Managed Microsoft AD directory with another AWS account, you can use the Amazon EC2 console or AWS System Manager (SSM) to seamlessly join your instances from any Amazon VPC within the account and AWS Region.  
+
 
