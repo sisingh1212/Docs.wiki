@@ -113,6 +113,21 @@ Sources:
 
 ### Identity broker - service that allows you to take an identity from point A and join it( federate it) to point B
 
+
+Signing Requests
+
+To sign a request, you first calculate a hash (digest) of the request. Then you use the hash value, some other information from the request, and your secret access key to calculate another hash known as the signature. Then you add the signature to the request in one of the following ways:
+
+    Using the HTTP Authorization header.
+
+    Adding a query string value to the request. Because the signature is part of the URL in this case, this type of URL is called a presigned URL.
+
+Signature Versions
+
+AWS supports two signature versions: Signature Version 4 and Signature Version 2. You should use Signature Version 4. 
+
+
+
 ### Identity store - service like AD, 
 
 ### Identities
