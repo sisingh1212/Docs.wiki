@@ -127,7 +127,29 @@ Signature Versions
 AWS supports two signature versions: Signature Version 4 and Signature Version 2. You should use Signature Version 4. 
 
 
+QUERY API  
+### Endpoints:
+IAM and AWS STS each have a single global endpoint:
+
+    (IAM) https://iam.amazonaws.com
+
+    (AWS STS) https://sts.amazonaws.com
+
+AWS STS also supports sending requests to regional endpoints in addition to the global endpoint.  
+
+AWS STS also supports sending requests to regional endpoints in addition to the global endpoint. Before you can use AWS STS in a region, you must first activate STS in that region for your AWS account  
+
+
 
 ### Identity store - service like AD, 
 
 ### Identities
+
+***
+
+By default, the AWS Security Token Service (AWS STS) is available as a global service, and all AWS STS requests go to a single endpoint at https://sts.amazonaws.com.  
+
+When you activate a region for an account, you enable the STS endpoints in that region to issue temporary credentials for users and roles in that account when a request is made to an endpoint in the region. The credentials are still recognized and usable globally. It is not the account of the caller, but the account from which temporary credentials are requested that must activate the region.  
+
+
+
