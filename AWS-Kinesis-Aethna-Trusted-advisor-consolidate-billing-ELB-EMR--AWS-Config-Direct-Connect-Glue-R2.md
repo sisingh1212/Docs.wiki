@@ -383,30 +383,30 @@ Config merely watches and reports on instances of rules being violated. It doesn
 ************
 Direct connect
 *************
-AWS Direct Connect links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic cable.
-One end of this ethernet fiber optic cable  is connected to customer router and other to direct connect location router
-An AWS Direct Connect location provides access to AWS in the Region with which it is associated.
-Create a virtual interface to enable access to AWS services. A public virtual interface enables access to public services, such as Amazon S3. A private virtual interface enables access to your VPC. 
+AWS Direct Connect links your **internal network** to an **AWS Direct Connect location** over a **standard Ethernet fiber-optic cable**.
+**One end of this ethernet fiber optic** cable  is connected to **customer router** and other to **direct connect location router**
+An AWS Direct Connect location provides **access to AWS in the Region with which it is associated**.
+Create a **virtual interface to enable access to AWS services**. A public virtual interface enables access to public services, such as Amazon S3. A private virtual interface enables access to your VPC. 
 
-supports both the IPv4 and IPv6
+supports **both the IPv4 and IPv6**
 AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China (Beijing))
 
-You can therefore use a single AWS Direct Connect connection to build multi-Region services.
+You can therefore use a **single AWS Direct Connect connection to build multi-Region services**.
 
-All networking traffic remains on the AWS global network backbone, regardless of whether you access public AWS services or a VPC in another Region.
+All networking **traffic remains on the AWS global network backbone**, regardless of whether you access public AWS services or a VPC in another Region.
 
-You can create a Direct Connect gateway in any public Region. Use it to connect your AWS Direct Connect connection over a private virtual interface to VPCs in your account that are located in different Regions. 
+You can create a **Direct Connect gateway in any public Region**. Use it to connect your **AWS Direct Connect connection over a private virtual interface** to VPCs in your account that are located in different Regions. 
 
-Alternatively, you can create a public virtual interface for your AWS Direct Connect connection and then establish a VPN connection to your VPC in the remote Region
+Alternatively, you can create a **public virtual interface** for your AWS Direct Connect connection and then establish a **VPN connection** to your VPC in the remote Region
 
-Particularly for enterprises that cannot use the public Internet to transfer data for fear of compliance concerns, Direct Connect is a helpful workaround.
+Particularly for **enterprises that cannot use the public Internet to transfer data** for fear of compliance concerns, Direct Connect is a helpful workaround.
 
-WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is significantly more expensive as compared to a VPN.
+WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is **significantly more expensive** as compared to a VPN.
 
-
+SITE TO SITE VPN  
 The hardware only VPN uses a hardware VPN device to connect the virtual private gateway on the AWS end to a customer VPN gateway on the customers end, via IPsec VPN tuneels.
 
-If your servers are in a major data center but not in EC2, you might consider using DirectConnect ports to get significantly higher bandwidth (you pay per port). 
+If your servers are in a major data center but not in EC2, you might consider using **DirectConnect ports to get significantly higher bandwidth** (you pay per port). 
 S3 Transfer Acceleration to get data into AWS faster simply by changing your API endpoints. 
  EMR, using Hadoop to parallelize the problem. For multipart uploads on a higher-bandwidth network, a reasonable part size is 25–50MB. 
 
@@ -417,8 +417,8 @@ S3 Transfer Acceleration to get data into AWS faster simply by changing your AP
 ### Direct connect vs AWS VPN: 
 AWS provides multipe options for you to connect to your (customer) dedicated infrastructure to AWS.
 
-AWS managed VPN - 
-* Hardware IPsec VPN that enables you to create encrypted conenction over the public internet netween AMazon VPC and private IT infrastructure  
+**AWS managed VPN** - 
+* **Hardware IPsec VPN** that enables you to create encrypted conenction over the public internet netween AMazon VPC and private IT infrastructure  
 * Extend your existing security and management policies to your VPCs as if they  were running in your own infrastructure  
 * Best of businesses that are just getting tsared wth AWS
 * Quick and easy setuo.
@@ -429,12 +429,12 @@ AWS managed VPN -
 
 AWS Direct connect :  
 * Bypasses public internet and establishes a secure , dedicated connection from you rinfrastructure into AWS.  
-* This connection occurs obver 1 GB to 10 GB ethernet fiber optic cable and one endof the cable to your router and other end to AWS direct connect router.  
+* This connection occurs obver **1 GB to 10 GB ethernet fiber optic cable** and one endof the cable to your router and other end to AWS direct connect router.  
 * AWS has established direct connect router in large colocation facilities across the globe.  
 * With established connectivity via AWS Direct Connect, you can access your Amazon VPC and all AWS services.  
 * Great for business seeking secure , ultra low latency connectivity into AWS.
-* Provisioning Direct connect take considerable time
-* <1 GB, 1 GB and 10 GB ports and upto 40 GB with Link aggregation group
+* Provisioning **Direct connect take considerable time**
+* **<1 GB, 1 GB and 10 GB** ports and **UPto 40 GB with Link aggregation group**
 * 2 port connections to multipe VPCs
 * 1 AWS router - redundant coinnectivity to 1 AWS region
 * bit costly
