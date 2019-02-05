@@ -8,6 +8,8 @@
 
 ### Kinesis firehose- 
 Analytics is optional.no data retentions - either analysed or sent to S3 then to redshift.
+easiest way to load streaming data into AWS. It can capture and automatically load streaming data into Amazon S3 and Amazon Redshift, enabling near real-time analytics with existing business intelligence tools and dashboards you’re already using today. It enables you to quickly implement an ELT approach, and gain benefits from streaming data quickly  
+
 
 ### Kinesis analytics - SQL to stream and firehouse and store in S3, Redshift etc
 ***
