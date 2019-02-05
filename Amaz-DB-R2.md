@@ -288,7 +288,7 @@ AMazon Neptune - fully anaged graph database
 
 
 
-
+https://www.youtube.com/watch?v=KWOSGVtHWqA - good one which DB to choose
 
 
 
