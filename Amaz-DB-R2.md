@@ -290,6 +290,14 @@ AMazon Neptune - fully anaged graph database
 
 https://www.youtube.com/watch?v=KWOSGVtHWqA - good one which DB to choose
 
+***
+
+Source of spectrum is well modelled datawarehousing data
+Source of athena is something you dont knw
+Redshift Spectrum is not an option without Redshift.  
+Using Athena opens up an opportunity to create a full serverless data analytics stack.  
+
+ If your data is optimized on S3 in the Apache Parquet format, then you are well positioned for Athena AND Spectrum.   
 
 
 
