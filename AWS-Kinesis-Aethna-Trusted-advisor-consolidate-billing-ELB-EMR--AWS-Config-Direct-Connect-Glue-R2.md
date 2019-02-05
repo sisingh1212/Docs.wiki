@@ -443,6 +443,9 @@ https://www.c o r e s i te.com/resources/blog/january-2018/vpn-or-direct-connect
 
 AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China(Beijing and Ningxia))  
 
+In addition, AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC **in your account(NO CROSS ACCOUNT)** in any other public Region (excluding China(Beijing and Ningxia).
+You can therefore use a single AWS Direct Connect connection to build multi-Region services. 
+
 ***
 
 AWS Glue is a fully-managed, pay-as-you-go, **extract, transform, and load (ETL) service** that automates the **time-consuming steps of data preparation for analytics**. AWS Glue automatically **discovers and profiles** your data via the Glue Data Catalog, **recommends and generates ETL code to transform** your source data into target schemas, and runs the **ETL jobs on a fully managed**, **scale-out Apache Spark environment** to load your data into its destination. It also allows you to setup, orchestrate, and monitor complex data flows.  
