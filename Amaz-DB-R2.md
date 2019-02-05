@@ -63,6 +63,9 @@ Multi node -
 * Leader node - managed client connections and receives queries
 * Compute node( store data and perform queries and computations. upto 128 compute nodes.  
 
+You understand you data and want to make /run queries  , you know what data is, and you know the value to add  
+Athena nad Redhsift for old , retrospective data
+Kinesis is for now, real time 
  **Columnar Data Storage**
 * Instead of storing data as a series of row, RS organizes the data by column.
 Row based systems are ideal for transaction processing, columns based systems are ideal for data warehousing and analytics, where queries often involve aggregates performed over large data sets.  
