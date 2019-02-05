@@ -17,6 +17,9 @@ can be removed and add dynamically
 
 
 ![ddtable](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-02-05%20at%2012.44.13%20PM.png)
+
+### Table creation options  
+![table creation options](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-02-05%20at%201.16.52%20PM.png)
 # DynamoDB - fast and flexible NoSQL DB service for all applications that need consistent, single digit millisecond latency at any scale.  
 * Fully managed, supports both document and key-value data models.
 * Due to flexible Data model and reliable performance its great fit for mobile, web, gaming and many other applications  
@@ -34,6 +37,11 @@ can be removed and add dynamically
 * Write throughout capacity - every 10 units.  
 * Read throughput capacity - every 50 units. 
 
+Provisioned capacity:  
+Capacity if per second rounded up to next whole number  
+Read capacity units- 
+1 RCU returns 4 KB of data for strongly consistent read and double for eventual consistency read at same cost  
+Write capacity units- Write 1 KB of data  
 
 
 ***
