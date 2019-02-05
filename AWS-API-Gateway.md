@@ -63,3 +63,6 @@ Build CD pipeline
 Model and visualize your  software release process. 
 
 Build test and deploys your code every time  there is code change 
+
+https://serverless.com/blog/cors-api-gateway-survival-guide/  
+
