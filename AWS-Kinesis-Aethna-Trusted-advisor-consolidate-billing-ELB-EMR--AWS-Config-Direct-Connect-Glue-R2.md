@@ -5,8 +5,13 @@
 - default 24 hours can be stored 7 days - stored in shards, sent to EC2 instances(data consumers)- sharrds into agragatin/algorithm sent to store.
 Amazon Kinesis Streams enables you to **build custom, real time applications using popular stream processing frameworks** and **load streaming data into any data store**. You can **configure hundreds of thousands of data producers to continuously put data into a Kinesis stream**, for example, data from **website clickstreams**, **application logs**, **IoT sensors**, and **social media feeds**. Within less than a second, the data will be available for your application to read and process from the stream.
 
-While you can use 
-Kinesis Streams to solve a variety of streaming data problems, a common use is the **real time aggregation or analysis of data followed by loading the aggregate data into a data warehouse or map reduce cluster**.  
+While you can use Kinesis Streams to solve a variety of streaming data problems, a common use is the **real time aggregation or analysis of data followed by loading the aggregate data into a data warehouse or map reduce cluster**.  
+
+It is possible to load data into Streams using a number of methods, including HTTPS, the Kinesis Producer Library, the Kinesis Client Library, and the Kinesis Agent.  
+
+By default, data is available in a stream for 24 hours, but can be made available for up to 168 hours (7 days) for an additional charge.  
+
+Firehose will automatically scale to meet demand, which is in contrast to Kinesis Streams, for which you must manually provision enough capacity to meet anticipated needs.
 
 KPL - Kinesis Producer library  
 
