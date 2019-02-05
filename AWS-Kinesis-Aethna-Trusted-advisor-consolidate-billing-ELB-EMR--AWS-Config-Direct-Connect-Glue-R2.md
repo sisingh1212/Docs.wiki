@@ -446,6 +446,19 @@ AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access p
 In addition, AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC **in your account(NO CROSS ACCOUNT)** in any other public Region (excluding China(Beijing and Ningxia).
 You can therefore use a single AWS Direct Connect connection to build multi-Region services. 
 
+
+You can use an AWS Direct Connect gateway to connect your AWS Direct Connect connection over a private virtual interface to one or more VPCs in your account that are located in the same or different Regions. You associate a Direct Connect gateway with the virtual private gateway for the VPC. Then, create a private virtual interface for your AWS Direct Connect connection to the Direct Connect gateway. You can attach multiple private virtual interfaces to your Direct Connect gateway.   
+
+You cannot create a public virtual interface to a Direct Connect gateway.  
+
+***
+### Amazon Cognito:  
+
+Amazon Cognito provides **authentication, authorization, and user management** for your **web and mobile apps**. Your users can sign in **directly with a user name and password**, or through a **third party such as Facebook, Amazon, or Google**  
+
+
+
+***
 ***
 
 AWS Glue is a fully-managed, pay-as-you-go, **extract, transform, and load (ETL) service** that automates the **time-consuming steps of data preparation for analytics**. AWS Glue automatically **discovers and profiles** your data via the Glue Data Catalog, **recommends and generates ETL code to transform** your source data into target schemas, and runs the **ETL jobs on a fully managed**, **scale-out Apache Spark environment** to load your data into its destination. It also allows you to setup, orchestrate, and monitor complex data flows.  
