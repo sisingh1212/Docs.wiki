@@ -26,6 +26,11 @@ Detailed monitoring (or one-minute metrics) is currently unavailable for Amazon 
 CloudWatch metrics are supported for both standard and FIFO queues.  
 
 ***
+Amazon Kinesis is differentiated from Amazon’s Simple Queue Service (SQS) in that Kinesis is used to enable real-time processing of streaming big data. SQS, on the other hand, is used as a message queue to store messages transmitted between distributed application components.  
+
+***
+applications using Kinesis can work with messages in larger batches than when using SQS.  
+
 
 ### SNS 
 
