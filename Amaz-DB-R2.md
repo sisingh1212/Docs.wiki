@@ -280,7 +280,7 @@ mazon Redshift replicates all your data within your data warehouse cluster when 
 
 ***
 
-
+AMazon Neptune - fully anaged graph database
 
 
 
