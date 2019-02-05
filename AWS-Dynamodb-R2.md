@@ -20,6 +20,12 @@ can be removed and add dynamically
 
 ### Table creation options  
 ![table creation options](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-02-05%20at%201.16.52%20PM.png)
+
+Each storage brings compute, storage and higher network bandwidth  
+**Split for partition size**: Desired size of the partition is 10 GB, when the partition surpasses that limit,  we can split   
+**Split for provisioned capacity**: 
+
+Data is replicated in 3 AZs
 # DynamoDB - fast and flexible NoSQL DB service for all applications that need consistent, single digit millisecond latency at any scale.  
 * Fully managed, supports both document and key-value data models.
 * Due to flexible Data model and reliable performance its great fit for mobile, web, gaming and many other applications  
