@@ -3,7 +3,14 @@
 
 ### Kinesis Stream 
 - default 24 hours can be stored 7 days - stored in shards, sent to EC2 instances(data consumers)- sharrds into agragatin/algorithm sent to store.
+Amazon Kinesis Streams enables you to **build custom, real time applications using popular stream processing frameworks** and **load streaming data into any data store**. You can **configure hundreds of thousands of data producers to continuously put data into a Kinesis stream**, for example, data from **website clickstreams**, **application logs**, **IoT sensors**, and **social media feeds**. Within less than a second, the data will be available for your application to read and process from the stream.
 
+While you can use 
+Kinesis Streams to solve a variety of streaming data problems, a common use is the **real time aggregation or analysis of data followed by loading the aggregate data into a data warehouse or map reduce cluster**.  
+
+KPL - Kinesis Producer library  
+
+**maximum execution time for a single Lambda function 15 mminutes**
 
 
 ### Kinesis firehose- 
@@ -13,9 +20,22 @@ easiest way to load streaming data into AWS. It can capture and automatically lo
 Capture, trasform and load data in Kinesis  data analytics, S3, Redshift and elasticsearch   
 It can also batch, compress and encrypt data before storing saving storage space and increasing security  
 
+U can send data using, SDks, API- put record and putRecordBatch  
+Amazon kinesis agent 
+
+To enable streaming data transformations, Kinesis Firehose uses an AWS Lambda function that you create to transform your data    
+
 
 
 ### Kinesis analytics - SQL to stream and firehouse and store in S3, Redshift etc
+With Kinesis Analytics, you can process and analyze streaming data using SQL.  
+The service enables you to quickly author and run powerful SQL code against streaming sources to perform time series analytics, feed real time dashboards and create real time metrics. 
+
+An application is the primary resource in Kinesis Analytics that you can create in your account. Kinesis Analytics applications continuously read and process streaming data in real time.  
+
+Analytics can reference a file from S3 for comparison etc 
+
+As mentioned earlier, Kinesis Analytics outputs its results to either Kinesis Streams or Kinesis Firehose(S3, Reshift, Elasticsearch).
 ***
 
 ***
