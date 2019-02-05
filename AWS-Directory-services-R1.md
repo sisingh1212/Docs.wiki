@@ -86,3 +86,29 @@ When you share your AWS Managed Microsoft AD directory with another AWS account,
 You can seamlessly join an EC2 instance to your directory domain when the instance is launched using the Amazon EC2 Systems Manager.   This option is only available for Windows instances. Linux instances must be manually joined to the directory as explained in Manually Join a Linux Instance.   
 https://docs.aws.amazon.com/directoryservice/latest/admin-guide/directory_simple_ad.html  
 
+***
+https://www.youtube.com/watch?v=AoHo47Hl2t0 
+AD connector is a proxy, seamless domain join
+Managed AD - use with RDS SQL server
+Trust model
+
+You got on premises directory and users
+Create managed directory in cloud
+
+Create trust :
+* Trusting AWS cloud AD
+* Trusted - on premise
+
+Allows on premise users to access could not vice versa 
+
+Manage AD user is  used for  authorization
+On premise AD for use administration and group management 
+
+Forest trust (not included tree). 
+Domain trust can go to the tree domain, or go directly to the child trust 
+Mixed trust - go to root of forest and from there  create  domino trust to the tree 
+
+**if you have AD in on premise physically, u might add an instance in vpc and have it replicate to  on premise directory  so if anything happens to direct connect or vpn connection fails, u can still use AD**
+
+
+Log forwarding to cloud watch ****
