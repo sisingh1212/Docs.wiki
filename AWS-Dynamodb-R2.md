@@ -1,9 +1,22 @@
 Amazon DynamoDB is ideal for existing or new applications that need a **flexible NoSQL database with low read and write latencies** , and the ability to scale storage and throughput up or down as needed without code changes or downtime.
 Use cases require a highly available and scalable database because downtime or performance degradation has an immediate negative impact on an organization’s business, for e g. **mobile apps, gaming, digital ad serving, live voting and audience interaction for live events, sensor networks, log ingestion, access control for web-based content, metadata storage for Amazon S3 objects, e-commerce shopping carts, and web session management**
 
+### SUMMARY  - https://www.youtube.com/watch?v=KL-9auR9fes
 Table > Items(like rows, max size 400 KBs) > Attribute(can have 1 attribute 2 attribute or 100 of attributes )
-Main attribute is partition keys which identifies the pace where data is stored.  
-Also another attribute is short key (time time stamp)
+Main attribute(Mandatory) is partition keys which identifies the place where data is stored.(**determines data distribution**)  
+Also another attribute is short key , sorts data on the disk(time time stamp)**Enables rich query capabilities**
+
+Indexes: **original Local secondary index** - just sorting the data in different way
+limit 10 GB of data; LSI can only be created when table is made
+limites number of sort keys created.  
+Global secondary index - 
+Alternate partition+ sort keys
+Here attributes are completely re arranged - 
+Separate dynamodb table  in AWS(not seen by you), it has separate provisioned capacity (WCU and RCU) 
+can be removed and add dynamically 
+
+
+![ddtable](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-02-05%20at%2012.44.13%20PM.png)
 # DynamoDB - fast and flexible NoSQL DB service for all applications that need consistent, single digit millisecond latency at any scale.  
 * Fully managed, supports both document and key-value data models.
 * Due to flexible Data model and reliable performance its great fit for mobile, web, gaming and many other applications  
