@@ -476,6 +476,16 @@ https://www.c o r e s i te.com/resources/blog/january-2018/vpn-or-direct-connect
 
 AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China(Beijing and Ningxia))  
 
+On prem VPC  to AWS - Direct connect 
+VPC1 AWS to VPC2 AWS - no direct connect 
+
+AWS to AWS - VPC peering or Transit gateway. 
+Overlapping IP adress cannt connect to trasit gateway
+Overlapping IP afress VPCs can be connected over trasit gateway. 
+
+VPC connect4ed to direct connect gateay cannot be connecte dan other direct connect gateway   
+
+
 In addition, AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC **in your account(NO CROSS ACCOUNT)** in any other public Region (excluding China(Beijing and Ningxia).
 You can therefore use a single AWS Direct Connect connection to build multi-Region services. 
 
