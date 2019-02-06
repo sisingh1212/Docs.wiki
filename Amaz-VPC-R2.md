@@ -1,5 +1,5 @@
 Details
-
+### VPC awesoem video - https://www.youtube.com/watch?v=fnxXNZdf6ew
 VPC
 https://www.quora.com/Can-anyone-explain-AWS-Certifications-details-like-syllabus-training-material-etc 
 AWS certified solutions architect-Associate   
