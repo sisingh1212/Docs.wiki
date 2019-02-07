@@ -345,7 +345,7 @@ After you purchase a Reserved Instance, you cannot cancel your purchase. However
 
 Standard reserved instance: Some attributes can be modified -  instance size,  cannot be exchanged. Can be sold to reserved instance marketplace.
 
-Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  **family, type, platform, scope, tenancy, can be modified as well**
+Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  **family, OS(platform), or tenancy , can be modified as well**
 
 * **You can’t move regions to save money ** or **exchange a convertible RI for one of lesser value** (AWS will automatically assign a number of instances to ensure the total value is the same or higher than that of the exchanged Convertible Reserved Instance).
 * You **can’t** exchange convertible RIs on an **All Upfront or Partial Upfront payment structures **for convertible RIs on a monthly payment structure; although you can exchange **All Upfront convertible RIs for Partial Upfront convertible RIs** and vice versa.
