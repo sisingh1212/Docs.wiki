@@ -29,7 +29,8 @@ Support 2 open-source in-memory caching engines:
 * cli api - default retention period 1 day, console 7 days  
 * When you do recovery, AWS will first choose the most recent daily backup, and then apply trnx logs relevant to that day.. This allows u to do a point in time recovery down to a second, within the retention period.
 * Enabled by default, backup data is stored in S3, and you get free storage space equal to the size of your DB.
-* Backups are taken within a defined window. During the backup window, storage I/O may be suspended while your data is being backup up and chances of elevated latency.  
+* Backups are taken within a defined window. During the backup window, storage I/O may be suspended(not for SQL, maria, oracle, PG) while your data is being backup up and chances of elevated latency.  
+* Disabling automatic backups for a DB instance deletes all existing automated backups for the instance.   
 **Snapshots**
 * Done manually 
 * They are stored even after you delete the original RDS instance unlike automated backups.
