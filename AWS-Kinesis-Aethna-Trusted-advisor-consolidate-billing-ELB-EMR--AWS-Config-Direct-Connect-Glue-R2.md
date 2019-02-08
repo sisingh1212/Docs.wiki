@@ -504,6 +504,50 @@ The two main components of Amazon Cognito are **user pools** and **identity pool
 
 ***
 ***
+https://www.youtube.com/watch?v=JsNR8uBVSiA  
+
+AWS Glue - Serverless data catalog and ETL service  
+
+* Automatically discovers data and stores schema  
+* Data searchable and available for ETL  
+* Generates customizabe code  
+* Schdeules and run your ETL jobs  
+* Serverless, flexible and build on open standards  
+
+Data lake:  
+
+* central repo that  allows you to store semi, un and structured data coming from relational sources at massive scale
+
+*  Support variety of analytics tool tthat help you derive insigts from this data at low cost  
+
+Steps to create data lake:
+
+* Storage - amazon S3
+* Moving data -  storage gateway, Direct conect , Snowmobile  / stream data Kinesis stream, firehose  
+* Pre cleanse and catalog your data - 
+Glue can help you take data from S3, process it a, also provides crawlers, 
+View into your data lake, search and you can enrich the metadata nad add your cutime metadata in glue  data catalog  
+
+Job bookmark - keep track of data that has already been processes by a previous run of ETL job  
+
+Reuse glue ETL job
+
+
+Triggers:
+
+Schedule  
+Job event - watch for certain evenst from jobs and then trigger downstream jobs
+on -demand - AWS lambda  based on S3 notifications  
+
+Jobmetrics are sent to clodwatch  
+
+* Secure your data  
+
+AWS glue allows cross account access  
+
+* Share data for analytics  
+
+
 
 AWS Glue is a fully-managed, pay-as-you-go, **extract, transform, and load (ETL) service** that automates the **time-consuming steps of data preparation for analytics**. AWS Glue automatically **discovers and profiles** your data via the Glue Data Catalog, **recommends and generates ETL code to transform** your source data into target schemas, and runs the **ETL jobs on a fully managed**, **scale-out Apache Spark environment** to load your data into its destination. It also allows you to setup, orchestrate, and monitor complex data flows.  
 
