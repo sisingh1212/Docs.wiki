@@ -547,7 +547,7 @@ AWS glue allows cross account access
 
 * Share data for analytics  
 
-
+![Glue](https://github.com/sisingh1212/Docs/blob/master/Glue.png)
 
 AWS Glue is a fully-managed, pay-as-you-go, **extract, transform, and load (ETL) service** that automates the **time-consuming steps of data preparation for analytics**. AWS Glue automatically **discovers and profiles** your data via the Glue Data Catalog, **recommends and generates ETL code to transform** your source data into target schemas, and runs the **ETL jobs on a fully managed**, **scale-out Apache Spark environment** to load your data into its destination. It also allows you to setup, orchestrate, and monitor complex data flows.  
 
