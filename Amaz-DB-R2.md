@@ -24,7 +24,9 @@ Support 2 open-source in-memory caching engines:
 ***
 ### RDS 
 # Back Ups - Automated backups and DB snapshots  
-* **Automated Backups** - Allows recover yr db to any point in the time within the **retention period**. Retention period - **1 to 35 days**. They take full daily snapshot and will also store transaction logs throughout the day.  
+* **Automated Backups** - Allows recover yr db to any point in the time within the **retention period**. Retention period - **0 to 35 days**. They take full daily snapshot and will also store transaction logs throughout the day.
+* retention period of 0 will disable auto m=bckups.  
+* cli api - default retention period 1 day, console 7 days  
 * When you do recovery, AWS will first choose the most recent daily backup, and then apply trnx logs relevant to that day.. This allows u to do a point in time recovery down to a second, within the retention period.
 * Enabled by default, backup data is stored in S3, and you get free storage space equal to the size of your DB.
 * Backups are taken within a defined window. During the backup window, storage I/O may be suspended while your data is being backup up and chances of elevated latency.  
