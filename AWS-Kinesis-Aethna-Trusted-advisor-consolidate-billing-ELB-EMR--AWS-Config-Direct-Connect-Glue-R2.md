@@ -365,8 +365,17 @@ Use API
 ### 
 
 ***
+### EMR  
 
-### You should use Amazon EMR if you use custom code to process and analyze extremely large datasets with big data processing frameworks such as Apache Spark, Hadoop, Presto, or Hbase. Amazon EMR gives you full control over the configuration of your clusters and the software you install on them.
+* Easily run and scale hadoop clusters. 
+
+Hadoop uses a scalable distributed processing fo massive amount of data. 
+HDFS. 
+Processes structured, unstructured, or semi structured data. 
+
+
+
+You should use Amazon EMR if you use custom code to process and analyze extremely large datasets with big data processing frameworks such as Apache Spark, Hadoop, Presto, or Hbase. Amazon EMR gives you full control over the configuration of your clusters and the software you install on them.
 
 
 
