@@ -54,8 +54,8 @@ RR allows you to have read only copy of your prod DB. Achived by asynchrounous r
 * You can have read replicas that have multi -AZ 
 * You can create read replicas of multi-AZ source dbs 
 * RR can be promoted to be their own DBs- this breaks replication.
-* RR ccan be set in another region.  
- 
+* RR ccan be set in another region.  (replication is synchronous)
+* RR  not supported for Oracele and MS SQL
 MPMA - RR  
 
 
