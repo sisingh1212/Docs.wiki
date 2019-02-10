@@ -61,29 +61,31 @@ MPMA - RR
 
 # Redshift- Fast and powerful, fully managed, petabyte-scale data warehouse service in the cloud.
 Data warehousing databases use different type of architecture both from a db perspective and infrastructure layer.  
-Single node - 160 GB
-Multi node -
-* Leader node - managed client connections and receives queries
+**Single node** - 160 GB  
+**Multi node** -
+* Leader node - manages client connections and receives queries
 * Compute node( store data and perform queries and computations. upto 128 compute nodes.  
 
-You understand you data and want to make /run queries  , you know what data is, and you know the value to add  
-Athena nad Redhsift for old , retrospective data
-Kinesis is for now, real time 
- **Columnar Data Storage**
+**You understand you data and want to make /run queries  , you know what data is, and you know the value to add  **
+**Athena and Redhshift for old , retrospective data**
+**Kinesis is for now, real time **
+ 
+
+**Columnar Data Storage**
 * Instead of storing data as a series of row, RS organizes the data by column.
 Row based systems are ideal for transaction processing, columns based systems are ideal for data warehousing and analytics, where queries often involve aggregates performed over large data sets.  
 Since queries involved in the queries are processed and columnar data is stored sequentially on the storage media, column-based systems require far fewer I/Os, greatly improving query performance.  
 **Advances compression**  - Columnar data stores can be compressed much more than row based data stores because similar data is stored sequentially on disk.  
 * Employs multiple compression teqniques, often archives significant compression relative to traditional relational data stores.
-* Does not requires indexes or materialized views and so uses lesss space that trad relationa databases systems.
-* When lloading data into empty table, RS autimatically samples your data and selects the most appropriate compression scheme.  
-* **MPP** - Massively parally processing - automatically distributes data and query load across all nodes.Easy to add nodes to data warehouse and enabes to maintain fast query performance as your data warehouse grows.  
+* **Does not requires indexes or materialized views** and so uses less space that traditional relational databases systems.
+* When loading data into empty table, **RS automatically samples your data and selects the most appropriate compression scheme**.  
+* **MPP** - **Massively parallel processing** - automatically distributes data and query load across all nodes.Easy to add nodes to data warehouse and enables to maintain fast query performance as your data warehouse grows.  
 ***
 
 * **Pricing** - 
 * Compute Node hours
-* Baskup
-* Data tranfer within VPC
+* Backup
+* Data transfer within VPC.
 No charge for data transferred b/w Amazon redshift and s3 within the same region for backup, restore, load and unload  ops.
 ***
 
