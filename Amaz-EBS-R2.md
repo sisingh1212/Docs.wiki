@@ -104,7 +104,7 @@ Amazon EBS volumes are network-attached storage that persists independently from
 EBS also provides the ability to create point-in-time snapshots of volumes, which are stored in Amazon S3. T
 
 Sizes for EBS volumes range from ****1 GiB to 16 TiB****, depending on the volume type, and are allocated in 1 GiB increments
-
+![SSD_HDD](https://github.com/sisingh1212/Docs/blob/master/SSD_HDD.png)
 
 Amazon EBS is meant for data that changes relatively frequently and needs to persist beyond the life of EC2 instance.
 
