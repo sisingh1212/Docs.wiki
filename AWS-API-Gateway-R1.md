@@ -64,5 +64,61 @@ Model and visualize your  software release process.
 
 Build test and deploys your code every time  there is code change 
 
+Training - https://www.aws.training/LearningLibrary?searchPhrase=Domain-Analytics 
+
+
+Source >> build>>  test >> production
+Serveres technologies
+Lambda - Serverless functions
+Fargate Serverless containers. 
+
+AWS codepipeline
+Continuous delivery service for fast  and reliable application update
+
+Model and visualize your software release process. 
+Builds, tests and deploys your code every time there is a code change
+Integrates with third party tools and AWS
+
+
+AWS pipeline now used ECR as pipeline source.  
+
+AWS cloudwtach can trigger a pipeline. 
+Codepipeline supports webhooks.  
 https://serverless.com/blog/cors-api-gateway-survival-guide/  
+***
+AWS code build -
+Fully managed build service that compiles source code run tests, and produces software packages
+Scales continuously and process multiple builds concurrently
+Bo build servers to manage
+Pay by minute, only for compute services u use
+Monitor builds though cloud watch never.
+Each build runs a new docker container
+Docker and AWS CLI are installed in every build image
+Provides customer build env
+
+*** 
+
+AWS code deploy  
+
+Automates code deployment to any instance and lambda
+
+Handle all complexity of updating your application
+
+Roll v=back automatically when fails are detected
+
+Deploy to EC2, lambda and on premise instances
+
+Codedeploy lambda
+
+Canary deployment.- shift 10% of traffic
+
+API Gateway >> Lambda > Vi function
+Validation hooks testing each stage of deployment. 
+
+AWS code deploy now automates blue green deployment to AWS Fargate and Amazon ECS. 
+
+CDK - Cloud development kit  https://www.youtube.com/watch?v=01ewawuL-IY
+
+***
+
 
