@@ -423,7 +423,7 @@ Config merely watches and reports on instances of rules being violated. It doesn
 ************
 Direct connect
 *************
-
+https://www.youtube.com/watch?v=DXFooR95BYc  
 ![DC](https://github.com/sisingh1212/Docs/blob/master/Direct_connect.png)
 AWS Direct Connect links your **internal network** to an **AWS Direct Connect location** over a **standard Ethernet fiber-optic cable**.
 **One end of this ethernet fiber optic** cable  is connected to **customer router** and other to **direct connect location router**
