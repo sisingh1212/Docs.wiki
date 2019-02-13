@@ -147,19 +147,19 @@ URL for new user - https://My_AWS_Account_ID.signin.aws.amazon.com/console/
 
 Q: What are temporary security credentials? 
 
-Temporary security credentials consist of the AWS access key ID, secret access key, and security token. Temporary security credentials are valid for a specified duration and for a specific set of permissions. Temporary security credentials are sometimes simply referred to as tokens. Tokens can be requested for IAM users or for federated users you manage in your own corporate directory. 
+Temporary security credentials consist of the AWS access key ID, secret access key, and security token. Temporary security credentials are valid for a **specified duration and for a specific set of permissions**. Temporary security credentials are sometimes simply referred to as tokens. Tokens can be requested for **IAM users or for federated users** you manage in your own corporate directory. 
 
 
 
-You can call the GetFederationToken, AssumeRole, AssumeRoleWithSAML, or AssumeRoleWithWebIdentity STS APIs.
+You can call the **GetFederationToken**, **AssumeRole**, **AssumeRoleWithSAML**, or **AssumeRoleWithWebIdentity** STS APIs.
 
 
 
-IAM users can request temporary security credentials for their own use by calling the AWS STS GetSessionToken API. The default expiration for these temporary credentials is 12 hours; the minimum is 15 minutes, and the maximum is 36 hours.
+IAM users can request temporary security credentials for their own use by calling **the AWS STS GetSessionToken API**. The **default** expiration for these temporary credentials is **12 hours**; the minimum is **15 minutes**, and the **maximum is 36 hours**.
 
 
 
-**Temporary credential requests cant be revoked  prior to its  expiration**
+**Temporary credential requests **cant be revoked**  prior to its  expiration**
 
 **Cant reactivate or extend the expiration of temporary security credentials**
 
@@ -183,9 +183,9 @@ Depending on the API used to create the temporary security credentials, you can 
 
 ### Federated users:
 
-Federated access simply allows external entities to temporarily connect and access AWS resources without requiring an existing IAM user account. Unlike the restriction with IAM users, **there are no limits on the number of federated users you can have.**
+**Federated access** simply allows **external entities** to temporarily **connect and access AWS resources** without requiring an **existing IAM user account**. Unlike the restriction with IAM users(**5000**), **there are no limits on the number of federated users you can have.**
 
-Enterprise Identity Federation and Web Identify Federation. 
+**Enterprise/web**  Identity Federation .  
 
 
 
@@ -201,9 +201,9 @@ The Security Token Service (STS) is an AWS web service that allows you to gain t
 
 The AWS Trusted Advisor is like having your own AWS specialist constantly looking over your shoulder ensuring you are keeping an eye on your infrastructure for **optimal performance, security and best practices**. 
 
-From here it can displays checks for up to 47 different elements across 4 different areas:
+From here it can displays checks for up to **47 different elements** across **4 different areas**:
 
-Cost optimisation
+Cost optimization
 Security
 Fault Tolerance
 Performance Improvement
@@ -212,13 +212,13 @@ Performance Improvement
 
 
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_saml.html
-With **identity provider** you  Can  can manage your **user identities outside of AWS** no need of creating IAM users in the AWS account, This is useful if your organization** already has its own identity system**, such as a corporate user directory. 
+With **identity provider(IdP)** you  Can  can manage your **user identities outside of AWS** no need of creating IAM users in the AWS account, This is useful if your organization** already has its own identity system**, such as a **corporate user directory**. 
 
-You use IdP, **you create IAM identity provider**  entity to **establish a trust relationship between  your aWS account** and entity.  IAM supports IdP compatible with SAML, Open ID.
+You use IdP, **you create IAM identity provider entity** to **establish a trust relationship between  your aWS account** and entity.  IAM supports IdP compatible with SAML, Open ID.
 
 Instead, build your app so that it requests temporary AWS security credentials dynamically when needed using web identity federation.   
 
-With web identity federation, you don't need to create custom sign-in code or manage your own user identities. Instead, users of your app can sign in using a **well-known external identity provider (IdP)**, such as Login with Amazon, Facebook, Google, or any other OpenID Connect (OIDC)-compatible IdP. They can receive an authentication token, and then exchange that token for temporary security credentials in AWS that map to an IAM role with permissions to use the resources in your AWS account.   
+**With web identity federation**, you don't need to create **custom sign-in code ** or **manage your own user identities**. Instead, users of your app can sign in using a **well-known external identity provider (IdP)**, such as Login with Amazon, Facebook, Google, or any other OpenID Connect (OIDC)-compatible IdP. They can receive an authentication token, and then exchange that token for temporary security credentials in AWS that map to an IAM role with permissions to use the resources in your AWS account.   
 
 **Amazon Cognito because it acts as an identity broker and does much of the federation work for you**. For mobile apps.
 
