@@ -1,26 +1,27 @@
 AWS Directory Service provides multiple ways to use **Amazon Cloud Directory** and **Microsoft Active Directory (AD) with other AWS services**.
 ***
-AWS Directory Service provides multiple directory choices for customers who want to use existing Microsoft AD or Lightweight Directory Access Protocol (LDAP)–aware applications in the cloud.  
+**AWS Directory Service** provides multiple directory choices for customers who want to use existing Microsoft AD or Lightweight Directory Access Protocol (LDAP)–aware applications in the cloud.  
 
 Select AWS Directory Service for Microsoft Active Directory (Standard Edition or Enterprise Edition) if you **need an actual Microsoft Active Directory in the AWS Cloud that supports Active Directory–aware workloads**, or AWS applications and services such as **Amazon WorkSpaces and Amazon QuickSight,** or you need LDAP support for Linux applications.
 
 * It enables you to migrate a broad range of Active Directory–aware applications to the AWS Cloud
-* It also supports AWS managed applications and services including Amazon WorkSpaces, Amazon WorkDocs, Amazon QuickSight, Amazon Chime, Amazon Connect, and Amazon Relational Database Service for Microsoft SQL Server 
+* It also supports AWS managed applications and services including Amazon WorkSpaces, Amazon WorkDocs, Amazon QuickSight, Amazon Chime, Amazon Connect, and **Amazon Relational Database Service for Microsoft SQL Server**.  
 
-* AWS Managed Microsoft AD also supports federated use cases using Active Directory credentials.  
+* AWS Managed Microsoft AD also supports f**ederated use cases** using Active Directory credentials.  
 
-* Because Active Directory is an LDAP directory, you can also use AWS Managed Microsoft AD for Linux Secure Shell (SSH) authentication and for other LDAP-enabled applications. 
+* Because Active Directory is an LDAP directory, you can also **use AWS Managed Microsoft AD for Linux Secure Shell (SSH) authentication** and for other **LDAP-enabled applications**. 
 
-Standard Edition: 5000 users
-Enterprise: Enterprise applications
+**Standard Edition**: 5000 users
+**Enterprise**: Enterprise applications
 
-AWS Managed Microsoft AD is your best choice if you need actual Active Directory features to support AWS applications or Windows workloads, including Amazon Relational Database Service for Microsoft SQL Server. It's also best if you want a standalone AD in the AWS Cloud that supports Office 365 or you need an LDAP directory to support your Linux applications. 
+AWS Managed Microsoft AD is your best choice if you need actual Active Directory features to support AWS applications or Windows workloads, including Amazon Relational Database Service for Microsoft SQL Server. It's also best if you want a standalone AD in the AWS Cloud that **supports Office 365** or you need an **LDAP directory to support your Linux applications**. 
 
 
 
 ***
 
-Use AD Connector if you only need to **allow your on-premises users to log in to AWS applications and services with their Active Directory credentials**. You can also use AD Connector to join Amazon EC2 instances to your existing Active Directory domain. 
+Use AD Connector if you only need to **allow your on-premises users to log in to AWS applications and services with their Active Directory credentials**.   
+You can also use AD Connector to **join Amazon EC2 instances to your existing Active Directory domain**. 
 
  With AD Connector , you can simply add one service account to your Active Directory. AD Connector also eliminates the need of directory synchronization or the cost and complexity of hosting a federation infrastructure.  
 
@@ -37,8 +38,8 @@ https://theithollow.com/2018/04/23/aws-directory-service-ad-connector/
 **AD Connector is your best choice when you want to use your existing on-premises directory with compatible AWS services.**
 ***
 
-Use Simple AD if you need a **low-scale, low-cost directory with basic Active Directory** compatibility that supports Samba 4–compatible applications, or you need LDAP compatibility for LDAP-aware applications.   
-Simple AD only supports internal, unencrypted traffic over port 389.  
+Use Simple AD if you need a **low-scale, low-cost directory with basic Active Directory compatibility** that supports Samba 4–compatible applications, or you need LDAP compatibility for LDAP-aware applications.   
+Simple AD only supports internal, un-encrypted traffic over port 389.  
 
 
 
@@ -62,7 +63,7 @@ https://theithollow.com/2018/04/16/aws-directory-service-simple-ad/
 ***
 Use Amazon Cloud Directory if you need a **cloud-scale directory** to share and control access to **hierarchical data between your applications**
 
-Amazon Cloud Directory is a cloud-native directory that can store hundreds of millions of application-specific objects with multiple relationships and schemas. Use Amazon Cloud Directory if you need a highly scalable directory store for your application’s hierarchical data.
+Amazon Cloud Directory is a cloud-native directory that can store hundreds of millions of application-specific objects with multiple relationships and schemas. Use Amazon Cloud Directory if you need a highly scalable **directory store for your application’s hierarchical data**.
 
 Amazon Cloud Directory is a great choice when you need to build application directories such as **device registries, catalogs, social networks, organization structures, and network topologies**
 
