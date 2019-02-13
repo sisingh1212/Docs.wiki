@@ -6,10 +6,11 @@ Table > Items(like rows, max size 400 KBs) > Attribute(can have 1 attribute 2 at
 Main attribute(Mandatory) is partition keys which identifies the place where data is stored.(**determines data distribution**)  
 Also another attribute is short key , sorts data on the disk(time time stamp)**Enables rich query capabilities**
 
-Indexes: **original Local secondary index** - just sorting the data in different way
+Indexes:  
+ **original Local secondary index** - just sorting the data in different way
 limit 10 GB of data; LSI can only be created when table is made
-limites number of sort keys created.  
-Global secondary index - 
+limited number of sort keys created.    
+**Global secondary index** -   
 Alternate partition+ sort keys
 Here attributes are completely re arranged - 
 Separate dynamodb table  in AWS(not seen by you), it has separate provisioned capacity (WCU and RCU) 
