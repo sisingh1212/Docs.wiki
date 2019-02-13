@@ -274,10 +274,10 @@ It also supports static and elastic IP addresses and load balancing to multiple 
 
 Classic Load Balancer, Application Load Balancer, and Network Load Balancer. 
 
-If you need to support a **static** or **elastic IP address**: **Use Network Load Balancer ** 
-if you need control over your **SSL cipher**: **Use Classic Load Balancer**  
-If using **container services and/or ECS**: Use **Application Load Balancer** or **Network Load Balancer**  
-If you need to support **SSL offloading**: Use **Application Load Balancer** or **Classic Load Balancer**
+* If you need to support a **static** or **elastic IP address**: **Use Network Load Balancer ** 
+* if you need control over your **SSL cipher**: **Use Classic Load Balancer**  
+* If using **container services and/or ECS**: Use **Application Load Balancer** or **Network Load Balancer**  
+* If you need to support **SSL offloading**: Use **Application Load Balancer** or **Classic Load Balancer**
 
 
 
@@ -288,9 +288,9 @@ Application Load Balancer is arguably the most protocol-oriented load balancing 
 
 So, should I consider upgrading from Classic Load Balancer to the new Network Load Balancer? The answer should probably be yes if you:  
 
-Want to support **spiky and unpredictable TCP traffic without pre-warming**.  
-Need to support an **IP address or an IP target outside of the VPC**.  
-Want to support and monitor **multiple services running on ports on an EC2 instance**.  
+* Want to support **spiky and unpredictable TCP traffic without pre-warming**.  
+* Need to support an **IP address or an IP target outside of the VPC**.  
+* Want to support and monitor **multiple services running on ports on an EC2 instance**.  
 
 
 
