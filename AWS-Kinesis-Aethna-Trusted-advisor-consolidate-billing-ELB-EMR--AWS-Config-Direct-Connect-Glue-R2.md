@@ -140,21 +140,21 @@ For e.g., Bob and Susan each have an account on Bob’s consolidated bill. Susan
 ### ELB
 
 ### ELB Monitoring
-* ELB publishes data points about load balancers and back-end servers
-* ELB reports etric only when requsts are flowing through the Load balancer(duration is 60 seconds, metric is not sent if no request flows in or out)
+* ELB publishes **data points** about load balancers and back-end servers
+* ELB reports metric only when requests are flowing through the Load balancer(duration is 60 seconds, metric is not sent if no request flows in or out)
 
 ### Metrics available:
 * Healthyhostcount, unhealthy host count
 * Requestcount - No of requests completed or connections made
-* Latency - TIme elapsed  after the request leaves the load balancer  until headers of the response are recived
+* Latency - TIme elapsed  after the request leaves the load balancer  until headers of the response are received
 * Surgequeue length -  No of requests pending routing
-1.  Load balancer queues a request if its unable to  establish connection with a healthy instance;  max size is 1024 , additional request are rehected if queue  is full
-* Spillover count - total number of requests rejects  due to surge queue leangth
+1.  Load balancer queues a request if its unable to  establish connection with a healthy instance;  max size is 1024 , additional request are rejected if queue  is full.
+* Spillover count - total number of requests rejects  due to surge queue length
 * ELB 400, 500, backend 200, 300, 400, 500
 
 ### ELB access logs
 * Capture detailed logs about requests sent to the load balancer
-* Each log contains -  time the request was received;  Client IP address; latencies;  request paths and server responses.
+* Each log contains -  Time the request was received;  Client IP address; latencies;  request paths and server responses.
 * ELB captures the log and stores it in S3 buckets
 * Access logging is  disabled by default and can be enabled without extra charges.
 ***
@@ -294,26 +294,26 @@ https://medium.com/containers-on-aws/using-aws-application-load-balancer-and-net
 
 https://www.youtube.com/watch?v=qy7zNaDTYGQ
 
-Supports load balancing  of applications using HTTP, HTTPs, and HTTp/2(improved page load times from most of todays modern browsers)
+* Supports load balancing  of applications using HTTP, HTTPs, and HTTp/2(improved page load times from most of todays modern browsers)
 
-    supports WebSockets and Secure WebSockets natively -  supporting full duplex communication channel over single TCP connections
+* supports WebSockets and Secure WebSockets natively -  supporting full duplex communication channel over single TCP connections
 
-  HTTP CONNECT method, which is not supported by Elastic Load Balancing. 
+* HTTP CONNECT method, which is not supported by Elastic Load Balancing. 
 Supports  request tracing
 
-    supports Sticky Sessions (Session Affinity) using load balancer generated cookies, to route requests from the same client to the same target
-    Improved  performance for  real time  and streaming applications
-    supports SSL termination, to decrypt the request on ALB before sending it to the underlying targets.
-    Supports X- forwarded for features
-    Scales automatically
-    Provides high availability
-    Integrates with ACM to  to provision and  bind SSL/TLS  certificate  to load balancer thereby making the entire  entire SLL offload process very easy 
-    Supports IPv6
-    Support requests tracking
-    supports Request Tracking, where in a new custom identifier “X-Amzn-Trace-Id” HTTP header is injected on all requests to help track in the request flow across various services
-    supports Security Groups to control the traffic allowed to and from the load balancer.
-    provides Access Logs, to record all requests sent the load balancer, and store the logs in S3 for later analysis in compressed format
-    provides Delete Protection, to prevent the ALB from accidental deletion
+* supports Sticky Sessions (Session Affinity) using load balancer generated cookies, to route requests from the same client to the same target
+* Improved  performance for  real time  and streaming applications
+* supports SSL termination, to decrypt the request on ALB before sending it to the underlying targets.
+* Supports X- forwarded for features
+* Scales automatically
+* Provides high availability
+* Integrates with ACM to  to provision and  bind SSL/TLS  certificate  to load balancer thereby making the entire  entire SLL offload process very easy 
+* Supports IPv6
+* Support requests tracking
+* supports Request Tracking, where in a new custom identifier “X-Amzn-Trace-Id” HTTP header is injected on all requests to help track in the request flow across various services
+* supports Security Groups to control the traffic allowed to and from the load balancer.
+* provides Access Logs, to record all requests sent the load balancer, and store the logs in S3 for later analysis in compressed format
+* provides Delete Protection, to prevent the ALB from accidental deletion
 
 Cloud watch support 1 min granularity
 
