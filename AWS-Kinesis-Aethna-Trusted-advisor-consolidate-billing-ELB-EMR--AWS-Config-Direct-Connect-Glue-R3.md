@@ -319,14 +319,12 @@ Supports  request tracing
 
 Cloud watch support 1 min granularity
 
-Metrics provided at load balancer and target group levels
+* Metrics provided at load balancer and target group levels
 
-Elastic Load Balancing does not support registering instances launched using paid AMIs from Amazon DevPay.  
-    integrates with CloudWatch to provide metrics such as request counts, error counts, error types, and request latency
-
-
-    integrates with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing rules configuration based on IP addresses, HTTP headers, and custom URI strings
-    integrates with CloudTrail to receive a history of ALB API calls made on the AWS account
+* Elastic Load Balancing does not support registering instances launched using paid AMIs from Amazon DevPay.  
+* integrates with CloudWatch to provide metrics such as request counts, error counts, error types, and request latency
+* integrates with AWS WAF, a web application firewall that helps protect web applications from attacks by allowing rules configuration based on IP addresses, HTTP headers, and custom URI strings
+* integrates with CloudTrail to receive a history of ALB API calls made on the AWS account
 
 Your AWS account has the following limits related to Classic Load Balancers.
 
@@ -344,20 +342,20 @@ Your AWS account has the following limits related to Classic Load Balancers.
 
 ### Application  load balancers listeners
 
-    Listener is a process that checks connections request   using configured port  or protocol
-    Supports HTTP/HTTPS and 1- 65535 
-    ALB SUPPORTS  SSL termination  doe HTTP listeners
-    Each listener has a default rule - consists of priority,  Action (the and target group)and optional host condition and path condition
+* Listener is a process that checks connections request   using configured port  or protocol
+* Supports HTTP/HTTPS and 1- 65535 
+* ALB SUPPORTS  SSL termination  doe HTTP listeners
+* Each listener has a default rule - consists of priority,  Action (the and target group)and optional host condition and path condition
+
 https://www.sumologic.com/blog/amazon-web-services/aws-elb-alb/
-ALB can have 10 rules per ALB
+* ALB can have 10 rules per ALB
 
 Use API
 
 
-    If end to end encryption is a requirement it would make more sense to use a level 4 network load balancer instead of a level 7 load balancer
-    es, you would need to use a separate load balancer per service when utilizing NLB instead of ALB. Unfortunately this makes NLB a bit more expensive than a shared ALB for all services. 
-    However, in certain scenarios, if there is a flash traffic spike expected or a load test cannot be configured to gradually increase traffic, recommended to contact AWS support to have the load balancer “pre-warmed”
-    Only one subnet per AZ can be attached to the ELB. Attaching a subnet with an AZ already attached replaces the existing subnet
+If end to end encryption is a requirement it would make more sense to use a level 4 network load balancer instead of a level 7 load balanceres, you would need to use a separate load balancer per service when utilizing NLB instead of ALB. Unfortunately this makes NLB a bit more expensive than a shared ALB for all services. 
+ However, in certain scenarios, if there is a flash traffic spike expected or a load test cannot be configured to gradually increase traffic, recommended to contact AWS support to have the load balancer “pre-warmed”
+Only one subnet per AZ can be attached to the ELB. Attaching a subnet with an AZ already attached replaces the existing subnet
 
 
     Each Subnet must have a CIDR block with at least a /27 bitmask and has at least 8 free IP addresses, which ELB uses to establish connections with the back-end instances.
