@@ -376,7 +376,13 @@ S3 Bucket Policies allow you to set conditions with the Policy, for example allo
 An explicit deny within the policy will always take precedence over an ‘allow’. Access of least privilege will always over-rule where conflicts between policies exist. 
 granting access to specific objects through the use of Access Control Lists (ACLs), allowing a more finely grained access approach than a Bucket Policy. 
 
-* This will generate an additional line for a new Grantee. The Grantee options are as follows: o Everyone – This will allow access to this object by anyone, and that doesn’t just mean any AWS users, but anyone with access to the Internet o Authenticated AWS Users – This option will only allow IAM users or other AWS Accounts to access the object via a signed request o Log Delivery – This allows logs to be written to the Bucket when it is being used to store server access logs o Me – This relates to your current IAM AWS User Account
+### ACLS permissions(if you want to to have fine grained control on a bucket use ACLs)  
+* This will generate an additional line for a new Grantee. The Grantee options are as follows:   
+**Everyone** – This will allow access to this object by anyone, and that doesn’t just mean any AWS users, but anyone with access to the Internet .  
+* **Authenticated AWS Users** – This option will only allow IAM users or other AWS Accounts to access the object via a signed request   
+* **Log Delivery** – This allows logs to be written to the Bucket when it is being used to store server access logs
+
+ o Me – This relates to your current IAM AWS User Account
 
 To ensure that no-one can access your Origin Bucket unless they are going via your CDN then you can create an Origin Access Identity (OAI) and associate that with your CloudFront Distribution. 
 
