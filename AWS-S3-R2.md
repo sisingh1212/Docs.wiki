@@ -405,19 +405,19 @@ https://docs.aws.amazon.com/AmazonS3/latest/dev/access-control-auth-workflow-buc
 https://www.trek10.com/blog/aws-s3-permissions/
 
 
-all Amazon S3 resources—buckets, objects, and related subresources (for example, lifecycleconfiguration and website configuration)—are private
-Only resource owner the AWS account that created it  can access the resource
-Resource owner can optionally grant permissions  to  others by writing an access policy
+all Amazon S3 resources—buckets, objects, and related subresources (for example, lifecycleconfiguration and website configuration)—are private  
+Only resource owner, the AWS account that created it  can access the resource.  
+Resource owner can optionally grant permissions  to  others by writing an access policy  
 
-Access policies:(who has access to what)
-Resource based policy  - Access policy you attach with your resources (Bucket and object )
-User policies - Access policy you attach to your user accounts
+Access policies:(who has access to what). 
+**Resource based policy**  - Access policy you attach with your resources (Bucket and object )  
+**User policies** - Access policy you attach to your user accounts
 
-Bucket sub resources - Lifecycle, website, versioning,  logging , CORS, policy and acls
-Object subresources - acls, restore
+**Bucket sub resources** - Lifecycle, website, versioning,  logging , CORS, policy and acls  
+**Object subresources** - acls, restore(restore from Glacier)
 
-Resources owner creates one user and one bucket, now if the newly created user creates one object in the bucket the object belongs to Resources owner
-Bucket owner can grant cross account permission to another user to upload an object. The account that creates the object is the owner of the object and the Resource owner is not the owner of the object; however the resource owner can:
+Scenario 1:Resources owner creates one user and one bucket, now if the newly created user creates one object in the bucket the object belongs to Resources owner
+Scenario 2: Bucket owner can grant cross account permission to another user to upload an object. The account that creates the object is the owner of the object and the Resource owner is not the owner of the object; however the resource owner can:
 1. Deny or delete the object 
 2. Archive or restore the object
 
@@ -431,14 +431,14 @@ Both bucket and object ACLs use the same XML schema.
 
 
 
-Bucket policy -  to grant other AWS account for IAM users access to bucket and objects in it . Objects permissions apply to he object that the bucket owner creates
+Bucket policy -  to grant other AWS account or IAM users access to bucket and objects in it . Objects permissions apply to he object that the bucket owner creates
 Bucket policies supplement and in some cases replace ACLs based policies
 
 Bucket policy JSON file
 
-User polices - You can use  AIM  to manage access to  amazon S3 resources. IAM can be used to create user, groups and roles and attaching access policies to them granting them access to AWS resources
+User polices - You can use  AIM  to manage access to  amazon S3 resources. **IAM can be used to create user, groups and roles and attaching access policies to them granting them access to AWS resources**
 
-You cannot grant anonymous permissions in an IAM user policy, because the policy is attached to a user. 
+You **cannot grant anonymous permissions** in an IAM user policy, because the policy is attached to a **IAM AWS Account user**. 
 To perform a specific operation on a resource, an IAM user needs permission from both the parent AWS account to which it belongs and the AWS account that owns the resource.
 An object ACL is the only way to manage access to objects not owned by the bucket owner
 
@@ -448,29 +448,29 @@ Bucket policy
 
 VS SEPARC
 
-Policies can implement very complex rules and permissions, ACLs are simplistic (they have ALLOW but no DENY). 
+**Policies can implement very complex rules and permissions**, **ACLs are simplistic**(they have ALLOW(ACLs only allow) but no DENY). 
 
-you implement both ACLs and policies. The end permission set will be the least privilege union of both.
+you implement both ACLs and policies. The end permission set will be the **least privilege union of both**.
 
 
 When a bucket policy is applied the permissions assigned apply to all objects within the Bucket.
 Again similarly to IAM Policies, S3 Bucket Policies allow you to set conditions with the Policy, for example allowing specific IP subnets to access the Bucket and perhaps restricting a specific IP address. The example below shows how to implement such conditions.
 
-{“id””fffff,
-“version”:”67656776”, 
-“statement”:[
-{
-“Sid”:7657657678,
-“Effect”:”Allow”
-“Action”:[
-“S3:DeleteObject”,
-“S3:PutObjdt”
-],
-“Principal” :”*”,
-Resource:”arn:aws:s3:::cloud-academy”
-Condition:{
-{“IPadress”:”18.11.22.11”},
-{“NotIP address:”12.12.11.22””}
+{“id””fffff,  
+“version”:”67656776”,   
+“statement”:[  
+{  
+“Sid”:7657657678,  
+“Effect”:”Allow”  
+“Action”:[  
+“S3:DeleteObject”,  
+“S3:PutObjdt”  
+],  
+“Principal” :”*”,  
+Resource:”arn:aws:s3:::cloud-academy”  
+Condition:{  
+{“IPadress”:”18.11.22.11”},  
+{“NotIP address:”12.12.11.22””}  
 }
 ]
 }
