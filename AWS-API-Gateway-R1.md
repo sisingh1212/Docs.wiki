@@ -1,6 +1,6 @@
 API Gateway:
 https://aws.amazon.com/api-gateway/faqs/ 
-
+https://www.youtube.com/watch?v=9ElpSPXk-g8&list=LLClZ2UiQDiRqwDUhxu9QWlg  
 Amazon API Gateway can execute AWS Lambda functions in your account, start AWS Step Functions state machines, or call HTTP endpoints hosted on AWS Elastic Beanstalk, Amazon EC2, and also non-AWS hosted HTTP based operations that are accessible via the public Internet.API Gateway also allows you to specify a mapping template to generate static content to be returned, helping you mock your APIs before the backend is ready. You can also integrate API Gateway with other AWS services directly – for example, you could expose an API method in API Gateway that sends data directly to Amazon Kinesis. 
 
 REST APIS
