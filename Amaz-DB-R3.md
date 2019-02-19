@@ -7,6 +7,15 @@ OLTP
 * Amazon Aurora - Massive performance and very good redundancy
 * MariaDB
 
+***
+**RDS charges**:
+* Instance class  
+* Instance hours  (one db having 2 instance for 1 hours== two Db with one instance each). 
+* I/O cost  
+* Data transfer cost  
+* Storage cost(provisioned)
+* Backup storage. 
+***
 # Non Relational DB
 **No SQL** - DB - DynamoDB  
 Database > Collection(Table) > Document(ROW) > Key Value Pairs(Fields)
