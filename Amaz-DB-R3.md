@@ -54,13 +54,13 @@ SOMPAM - Multi AZ
  
 5 RR in prod by default
 90% of read traffic;   
-RR allows you to have read only copy of your prod DB. Achived by asynchrounous replication from the primary RDS instance to read replica. Used for very heavy DB workloads.  
+RR allows you to have read only copy of your prod DB. Achived by **asynchrounous replication** from the primary RDS instance to read replica. Used for very heavy DB workloads.  
 * Each read replica has its own DNS end point.  
 * You can have read replicas that have multi -AZ 
 * You can create read replicas of multi-AZ source dbs 
 * RR can be promoted to be their own DBs- this breaks replication.
-* RR ccan be set in another region.  (replication is synchronous)
-* RR  not supported for Oracele and MS SQL
+* RR ccan be set in another region.  
+* RR  not supported for Oracle and MS SQL
 MPMA - RR  
 
 
