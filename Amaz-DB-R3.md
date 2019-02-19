@@ -1,4 +1,5 @@
 # Relational DB
+OLTP  
 * Microsoft SQL Server
 * Oracle
 * MySQL
