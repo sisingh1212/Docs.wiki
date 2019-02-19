@@ -53,3 +53,7 @@ Each AWS CloudFormation account is limited to a maximum of 200 stacks.
 https://iaasacademy.com/aws-certified-developer-associate-exam/amazon-cloudformation-exam-tips/
 ***
 http://jayendrapatil.com/aws-cloudformation/
+
+***
+
+When you delete a stack the default action includes the deletion of resources that was launched with that stack. If you need to keep a resource even after deleting a stack, you can define a **DeletionPolicy attribute** for each resource that you retain.
