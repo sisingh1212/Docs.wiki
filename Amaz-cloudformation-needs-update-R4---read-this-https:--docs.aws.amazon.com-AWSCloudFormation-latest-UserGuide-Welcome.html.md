@@ -57,3 +57,6 @@ http://jayendrapatil.com/aws-cloudformation/
 ***
 
 When you delete a stack the default action includes the deletion of resources that was launched with that stack. If you need to keep a resource even after deleting a stack, you can define a **DeletionPolicy attribute** for each resource that you retain.
+
+*** 
+Rollbacks are enabled by default so that if your deployment fails, CloudFormation will attempt a rollback.
