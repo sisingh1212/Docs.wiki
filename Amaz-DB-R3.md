@@ -14,7 +14,11 @@ Database > Collection(Table) > Document(ROW) > Key Value Pairs(Fields)
 **Redshift** - OLAP  
 Cognos, Jaspersoft, SQL Server, Oracle Hyperion - Used to pull very large and complex data
 ***
+computation and memory capacity of an DB instance is determined by its DB instance class, which can be selected as per the needs.  
 
+
+
+***
 ### Elastic cache
 Webservice which makes it easy to deploy, operate, and scale an in-memory cache in the cloud.
 
