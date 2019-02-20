@@ -44,8 +44,22 @@ Enabled by default - c4, d2, , m4, p2 and x1
 can b enabled at instance launch or later
 Not an option for top end of c3, r3, i2 8xl 's (10 Gbps instance types)
 
+You can share an encrypted snapshot only with **specific AWS accounts**. For others to use your **shared, encrypted snapshot, you must also share the CMK key that was used to encrypt** it. Users with access to your encrypted snapshot **must create their own personal copy of it and then use that copy to restore the volume**. Your copy of a shared, encrypted snapshot can **also be re-encrypted with a different key**.
+
+### How to take snapshots:
+* Pause and file writes. 
+* if you cant pause writes, un-mount the volume  from within an instance,  issue snapshot command,  and then remount the  volume to  ensure  a consistent  and complete  snapshot.  
+* You can remount and use your volume while the snapshot status is pending.  
+* **Amazon EBS volume that serves as a root device, you should stop the instance before taking the snapshot**.  
+*  the snapshot deletion process is designed so that you need to retain only the most recent snapshot in order to restore the volume.  
+* Note that you can't delete a snapshot of the root device of an EBS volume used by a registered AMI. You must first deregister the AMI before you can delete the snapshot.   
+
+* Each account can have up to 5 concurrent snapshot copy requests to a single destination Region.
+
 # Encryption -   
-its a chek box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted
+its a check box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted.  
+
+Copying to new regions for un-encrypted and encrypted  snapshots with same CMK is always incremental, howeveer, if the encrypted snapshots has a different CMK, then it wont be incremental
 
 # SSD(parallel)  and HDD (sequential)
 #SSD
