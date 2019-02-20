@@ -261,6 +261,9 @@ After a block device is attached to an instance, it must be mounted by the opera
 
 For the root volume, you can only modify the following: **volume size, volume type, and the Delete on Termination flag.**
 
+There are various instance– and volume-related tasks you can do when an Amazon EBS-backed instance is in a stopped state. For example, you can **modify the properties of the instance, change its size, or update the kernel** it is using, or you can attach your root volume to a different running instance for debugging or any other purpose.  
+
+
 When you modify an EBS volume, you can't decrease its size. Therefore, you must specify a snapshot whose size is equal to or greater than the size of the snapshot specified in the block device mapping of the AM
 
 NVMe instance store volumes are not included in the block device mapping.  
