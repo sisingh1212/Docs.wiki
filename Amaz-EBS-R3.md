@@ -46,6 +46,7 @@ Not an option for top end of c3, r3, i2 8xl 's (10 Gbps instance types)
 
 You can share an encrypted snapshot only with **specific AWS accounts**. For others to use your **shared, encrypted snapshot, you must also share the CMK key that was used to encrypt** it. Users with access to your encrypted snapshot **must create their own personal copy of it and then use that copy to restore the volume**. Your copy of a shared, encrypted snapshot can **also be re-encrypted with a different key**.
 
+By modifying the permissions of a snapshot, you can **share it with the AWS accounts that you specify**. Users that **you have authorized can use the snapshots** you share as the basis for creating their own EBS volumes, while your original snapshot remains unaffected. If you choose, **you can make your UNENCRYPTED snapshots available publicly to all AWS users**. You **can't make** your **ENCRYPTED snapshots available publicly**.
 ### How to take snapshots:
 * Pause and file writes. 
 * if you cant pause writes, un-mount the volume  from within an instance,  issue snapshot command,  and then remount the  volume to  ensure  a consistent  and complete  snapshot.  
@@ -55,6 +56,11 @@ You can share an encrypted snapshot only with **specific AWS accounts**. For oth
 * Note that you can't delete a snapshot of the root device of an EBS volume used by a registered AMI. You must first deregister the AMI before you can delete the snapshot.   
 
 * Each account can have up to 5 concurrent snapshot copy requests to a single destination Region.
+
+* AWS prevents you from sharing snapshots that were encrypted with your default CMK. Snapshots that you intend to share must instead be encrypted with a custom CMK.   
+
+* If you have access to a shared encrypted snapshot and you want to restore a volume from it, you must create a personal copy of the snapshot and then use that copy to restore the volume.   
+
 
 # Encryption -   
 its a check box -- boot and data volumes can be encrytped, u can attach encrypted and unencypted volumes to an instance, no performance impact, snapshots in also encrypted.  
