@@ -78,7 +78,7 @@ Data warehousing databases use different type of architecture both from a db per
 **Single node** - 160 GB  
 **Multi node** -
 * Leader node - manages client connections and receives queries
-* Compute node( store data and perform queries and computations. upto 128 compute nodes.  
+* Compute node( store data and perform queries and computations. upto 200 compute nodes. (101 per cluster) 
 
  The **dense storage (DS)** node types are **storage optimized**. The **dense compute** (DC) node types are **compute optimized**.  
 **You understand you data and want to make /run queries  , you know what data is, and you know the value to add  **
@@ -121,7 +121,13 @@ Scaling a datawarehouse
 These task include - provisioning capacity, monitoring and backing up cluster, applying patched  and upgrades to redshift engine  
 **You can add or remove compute nodes to the cluster without any interruption to the service.**
 
-f you intend to keep your cluster running for a year or longer, you can save money by reserving compute nodes for a one-year or three-year period. 
+DC2 node types in a virtual private cloud (VPC). 
+
+You can shut down your cluster if you want to stop it from running and incurring charges. When you shut it down, you can optionally create a final snapshot.   
+Regardless of whether you shut down your cluster with a final manual snapshot, all automated snapshots associated with the cluster will be deleted after the cluster is shut down.  
+
+
+If you intend to keep your cluster running for a year or longer, you can save money by reserving compute nodes for a one-year or three-year period. 
 
 ### Snapshots are point in time backups of cluster, manual well as automated; stored  internally in S3
 
