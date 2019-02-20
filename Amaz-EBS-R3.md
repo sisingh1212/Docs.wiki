@@ -32,6 +32,7 @@ Logical volume
 point in time b/ks of data on your volumes which are stored in S3( regional service) and hads a greated magnitude with 11 9 durability.  
 Snapshot works -- first time u take a snapshot - copy every modified block on your volume to S3, any subsequent snapshots in same volume is going to be incremental  
 deleting snapshots within that  volume sequence of snapshots, will only remove data which is exclusive to the snapshot.  
+There is a limit of five pending snapshots for a single gp2, io1, or Magnetic volume, and one pending snapshot for a single st1 or sc1 volume.  
 
 # what to do with snapshot
 * Create AMI blueprint to launch more instances
