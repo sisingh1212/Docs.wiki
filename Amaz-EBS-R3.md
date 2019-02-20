@@ -221,7 +221,7 @@ Note that some instance types, such as the micro instances (t1, t2) and the Comp
 Performance specifications of the storage-optimized (i2) and densestorage (d2) i
 
 
-EC2 local instance store volumes are ideal for temporary storage of information that is continually changing, such as buffers, caches, scratch data, and other temporary content, or for data that is replicated across a fleet of instances, such as a load-balanced pool of web servers.
+EC2 local instance store volumes are ideal for temporary storage of information that is **continually changing, such as buffers, caches, scratch data, and other temporary content, or for data that is replicated across a fleet of instances**, such as a load-balanced pool of **web servers**.
 
 
 For high I/O and high storage, use EC2 instance storage targeted to these use cases. High I/O instances (the i2 family) provide instance store volumes backed by SSD and are ideally suited for many high-performance database workloads. Example applications include NoSQL databases like Cassandra and MongoDB, clustered databases, and online transaction processing (OLTP) systems. High storage instances (the d2 family) support much higher storage density per EC2 instance and are ideally suited for applications that benefit from high sequential I/O performance across very large datasets. Example applications include data warehouses, Hadoop/MapReduce storage nodes, and parallel file systems.
