@@ -80,6 +80,7 @@ Data warehousing databases use different type of architecture both from a db per
 * Leader node - manages client connections and receives queries
 * Compute node( store data and perform queries and computations. upto 128 compute nodes.  
 
+ The **dense storage (DS)** node types are **storage optimized**. The **dense compute** (DC) node types are **compute optimized**.  
 **You understand you data and want to make /run queries  , you know what data is, and you know the value to add  **
 **Athena and Redhshift for old , retrospective data**
 **Kinesis is for now, real time **
