@@ -355,6 +355,12 @@ And there are plenty of cases where containers(ECS  fargate) make senses, most n
 
 Fargate: https://www.youtube.com/watch?v=CarajwQKKFs
 Fargate is hosting - gives choice against EC2
+Fargate - if you just want to configure with just task definition and default networking use fargate, cant exec to container /access underlying host .
+Fargate - No classic LB,  NLB and ALB with target groups for IP
+Fargate - No windows containers. 
+
+EC2 - good if you need to customize. 
+
 https://www.youtube.com/watch?v=4xqOoRPrnAw
 **ECS**
 * Scheduling and orchestration
