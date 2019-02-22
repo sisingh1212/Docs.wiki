@@ -628,7 +628,42 @@ AWS create peering connection by using existing infrastructure of the VPC
 
 Communication over ClassicLink only works if both VPCs in the VPC peering connection are in the same region.   
 
+### VPC peering - same region (https://aws.amazon.com/answers/networking/aws-single-region-multi-vpc-connectivity/) 
+* high-level connectivity options for multiple VPCs within the same AWS Region using VPC peering or AWS Direct Connect connections.   
 
-
+_**Partially meshes network (VPC peering)**_
+* common strategy for customers who have a central VPC that contains shared resources.  
+* hub-and-spoke formation. 
+* This option is best suited for customers with the following use case/requirements:
+1. They do not require full connectivity between all the VPcs.  
+1. Central VPC to host shared resources- like central repo or AD. 
+1. They require fewer than 125 peering connections per VPC. 
+1. They have a business need to allow other AWS customers to connect to their VPC, such as a SaaS provider who wants to share resources with customers.
  
+  
+_**Fully Meshed VPC Peers**_ 
+This option is best suited for customers with the following use case/requirements:
 
+1. Their AWS resources are logically separated across different VPCs for each business or IT unit, but different departments might need to be able to route to any other group’s resources. For example, finance and accounting departments often require access to one another’s data.
+1. They require fewer than 125 peering connections per VPC. (Consider using AWS Direct Connect, especially if you have an existing relationship with an AWS Direct Connect provider.)
+1. There is no one centralized shared-services VPC to serve as a hub for hosting shared resources.
+
+
+_**VPCs Connected with AWS Direct Connect**_
+
+customers who need to connect a **high number of VPCs** to a **central VPC or to on-premises resources**, or who **already have** an **AWS Direct Connect connection** in place. 
+ability to incorporate transitive routing into their network design. 
+
+For example, if VPC A and VPC B are both connected to an on-premises network using AWS Direct Connect connections, then the two VPCs can be connected to each other via AWS Direct Connect.  
+
+They need to create more than 125 connections per VPC.  
+
+Transit VPC
+This approach uses customer-managed Amazon Elastic Compute Cloud (Amazon EC2) VPN instances in a dedicated transit VPC with an Internet gateway. The EC2 instances initiate the VPN connections and route traffic between multiple VPCs and shared-services VPCs. The spoke VPCs can leverage VPC peering to circumvent the transit VPC, providing more scalable, direct access between VPCs.
+
+This design requires the customer to deploy, configure, and manage EC2-based VPN appliances, which will result in additional EC2, and potentially third-party product and licensing charges. Therefore, it is best suited for customers who have already implemented a transit VPC and want to leverage it to manage more advanced connection types, such as inter-region connectivity, or multi-VPC connectivity to on-premises resources.
+
+Note that this design will generate additional data transfer charges for traffic traversing the transit VPC: data is charged when it is sent from a spoke VPC to the transit VPC, and again from the transit VPC to the on-premises network or a different AWS Region.  
+
+
+### 
