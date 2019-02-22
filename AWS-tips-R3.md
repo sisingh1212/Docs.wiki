@@ -356,6 +356,9 @@ And there are plenty of cases where containers(ECS  fargate) make senses, most n
 Fargate: https://www.youtube.com/watch?v=CarajwQKKFs
 Fargate is hosting - gives choice against EC2
 https://www.youtube.com/watch?v=4xqOoRPrnAw
+**ECS**
+* Scheduling and orchestration
+* Has cluster manager and placement engine
 ***
 
 Connection Invent link - https://www.youtube.com/watch?v=LNYY3bMSiHM
