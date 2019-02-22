@@ -24,9 +24,9 @@ Complete control over your Virtual networking environment including selection of
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
 
-****Gateway type endpoints**** are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
+****Gateway VPC endpoints**** are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
 
-****Interface type endpoints**** - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect  
+****Interface VPC endpoints**** - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect  
 VPN connection-hours are billed for any time your VPN connections are in the "available" state.   
 
 
