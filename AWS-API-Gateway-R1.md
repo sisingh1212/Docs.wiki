@@ -46,7 +46,46 @@ Protect data from attacks  ^^
 
 Authorosers
 Gateway responses. 
+***
 
+API Endpoint:
+* Edge optimized. 
+* Regional. 
+* Private
+Never locked into API endpoint  
+***
+
+API Gateway cache- go to stage env and enable caching - 0.5 to 237 GB  - define which method and what parameter. 
+***
+Control connections:
+* Usage plans  - Throttle or monetize your APIs.  Apply RPS, and quotas by API, stage or methods. 
+
+***
+
+Protect your APIs:
+* Resource policies  
+1. Apply global security for the entire API  
+1. IP Whitelist/Blacklist. 
+1. Cross account access.  
+1. 
+* Lambda authorizer  
+1. Most flexible, when API gateway receive a authorization request , it invokes lambda authorizer(a lambda function), you can use any customer auth that you need.  
+* IAM policies 
+1. All the requests made to API gateway endpoint needs to be signed by AWS sig4 signature  - API aws keys, id keys and secret keys - base 64 coded . 
+* Cognito authorizer  - sign in , sign up, logout - user will sign in a congnito, cognito will return JWT token in authorization header.
+
+***
+Error handling 
+* API calls count
+* 4xx and 5xx  
+* Cache hit count 
+* Cache miss count  
+* Latency  
+* Integration latency. 
+
+Detail monitoring - method level  
+
+ 
 
 API key usage plan:
 
