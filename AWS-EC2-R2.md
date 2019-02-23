@@ -185,7 +185,8 @@ Best of infrequently access data
 
 * take advantage of the capacity reservation, then you should buy an RI in a specific Availability Zone.
 
-
+PIAZTTo- Platform(linux), I - instance type, AZ- avail zone, T - Tenancy, T - term, O - offering  
+modify yes - AZ, networking, instance size   
 
 * Yes, you can modify the Availability Zone of the RI, change the scope of the RI from Availability Zone to region (and vice-versa), change the network platform from EC2-VPC to EC2-Classic (and vice versa) or modify instance sizes within the same instance family (on the Linux/Unix platform).
 
@@ -193,7 +194,7 @@ Best of infrequently access data
 
 * If you change the scope from region to Availability Zone, you lose Availability Zone flexibility and instance size flexibility (if applicable). For more information, see 
 
-* RI is associated with a specific region, which is fixed for the duration of the reservation's term.
+* RI is associated **with a specific region**, which is fixed for the duration of the reservation's term.
 
 * You can also exchange a Convertible Reserved Instance for another Convertible Reserved Instance with a different configuration, including instance family
 
@@ -246,8 +247,8 @@ Amazon EC2 provides three types of Accelerated Computing instances –
 
 * In the case of hibernate, your instance gets hibernated and the RAM data persisted. In the case of Stop, your instance gets shutdown and RAM is cleared.
 
-* In both the cases, data from your EBS root volume and any attached EBS data volumes is persisted. Your private IP address remains the same, as does your elastic IP address (if applicable). The network layer behavior will be similar to that of EC2 Stop-Start workflow. Stop and hibernate are available for Amazon EBS backed instances only. Local instance storage is not persisted.
-* Hibernation needs to be enabled when you launch the instance.
+* In both the cases, data from your EBS root volume and any attached EBS data volumes is persisted. Your private IP address remains the same, as does your elastic IP address (if applicable). The network layer behavior will be similar to that of EC2 Stop-Start workflow. **Stop and hibernate** are available for **Amazon EBS backed instances** only. Local instance storage is not persisted.
+* Hibernation needs to be **enabled when you launch** the instance.
 * As with the Stop feature, root device and attached device data are stored on the corresponding EBS volumes. Memory (RAM) contents are stored on the EBS root volume
 
 
@@ -307,10 +308,10 @@ You are charged for each hour or partial hour that a Classic Load Balancer is ru
 
 ***
 AWS provides the root or system privileges only for a limited set of services, which includes
-Elastic Cloud Compute (EC2)
-Elastic MapReduce (EMR)
-Elastic BeanStalk
-Opswork
+Elastic Cloud Compute (EC2). 
+Elastic MapReduce (EMR). 
+Elastic BeanStalk. 
+Opswork. 
 
 ***
 # IOPS extra info . 
