@@ -19,7 +19,7 @@ AWS Managed Microsoft AD is your best choice if you need actual Active Directory
 
 
 ***
-
+https://aws.amazon.com/blogs/security/how-to-connect-your-on-premises-active-directory-to-aws-using-ad-connector/
 Use AD Connector if you only need to **allow your on-premises users to log in to AWS applications and services with their Active Directory credentials**.   
 You can also use AD Connector to **join Amazon EC2 instances to your existing Active Directory domain**. 
 
