@@ -433,9 +433,13 @@ Create a **virtual interface to enable access to AWS services**. A public virt
 
 supports **both the IPv4 and IPv6**
 AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China (Beijing))
-
+AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC in your account in any other public Region   
 You can therefore use a **single AWS Direct Connect connection to build multi-Region services**.
+DX creates a Hosted VIF and assigns it to an Account ID - **Direct connect can connect to different account** but **Transit gateway** **doesn’t** support **DX yet**.  
+There is a **direct connect gateway** though, but it **doesn’t work with multiple accounts**, so you need to do **VIFs per account**.
 
+
+Transit gateway doesn’t support DX yet. There is a direct connect gateway though, but it doesn’t work with multiple accounts, so you need to do VIFs per account.  
 All networking **traffic remains on the AWS global network backbone**, regardless of whether you access public AWS services or a VPC in another Region.
 
 You can create a **Direct Connect gateway in any public Region**. Use it to connect your **AWS Direct Connect connection over a private virtual interface** to VPCs in your account that are located in different Regions. 
