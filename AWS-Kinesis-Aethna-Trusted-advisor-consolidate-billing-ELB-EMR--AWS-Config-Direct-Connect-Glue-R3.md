@@ -424,25 +424,28 @@ Config merely watches and reports on instances of rules being violated. It doesn
 ************
 Direct connect
 *************
-https://www.youtube.com/watch?v=DXFooR95BYc  
+https://www.youtube.com/watch?v=DXFooR95BYc  and http://aws-de-media.s3.amazonaws.com/images/AWS_Summit_2018/June7/Coral/AWS%20Direct%20Connect%20Deep%20Dive.pdf  
 ![DC](https://github.com/sisingh1212/Docs/blob/master/Direct_connect.png)
 AWS Direct Connect links your **internal network** to an **AWS Direct Connect location** over a **standard Ethernet fiber-optic cable**.
 **One end of this ethernet fiber optic** cable  is connected to **customer router** and other to **direct connect location router**
-An AWS Direct Connect location provides **access to AWS in the Region with which it is associated**.
+
 Create a **virtual interface to enable access to AWS services**. A public virtual interface enables access to public services, such as Amazon S3. A private virtual interface enables access to your VPC. 
 
 supports **both the IPv4 and IPv6**
 AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access public services in any other public Region (excluding China (Beijing))
+
 AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC in your account in any other public Region   
+
+Multiple AWS accounts can share  a Direct connection connection.  
+
 You can therefore use a **single AWS Direct Connect connection to build multi-Region services**.
-DX creates a Hosted VIF and assigns it to an Account ID - **Direct connect can connect to different account** but **Transit gateway** **doesn’t** support **DX yet**.  
-There is a **direct connect gateway** though, but it **doesn’t work with multiple accounts**, so you need to do **VIFs per account**.
 
 
-Transit gateway doesn’t support DX yet. There is a direct connect gateway though, but it doesn’t work with multiple accounts, so you need to do VIFs per account.  
+
+  
 All networking **traffic remains on the AWS global network backbone**, regardless of whether you access public AWS services or a VPC in another Region.
 
-You can create a **Direct Connect gateway in any public Region**. Use it to connect your **AWS Direct Connect connection over a private virtual interface** to VPCs in your account that are located in different Regions. 
+You can create a **Direct Connect gateway in any public Region**. Use it to connect your **AWS Direct Connect connection over a private virtual interface** to VPCs in **YOUR ACCOUNT** that are located in different Regions. 
 
 Alternatively, you can create a **public virtual interface** for your AWS Direct Connect connection and then establish a **VPN connection** to your VPC in the remote Region
 
