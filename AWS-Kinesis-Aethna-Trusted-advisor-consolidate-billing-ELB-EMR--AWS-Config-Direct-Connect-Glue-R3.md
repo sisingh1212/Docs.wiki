@@ -445,7 +445,7 @@ Alternatively, you can create a **public virtual interface** for your AWS Direct
 Particularly for **enterprises that cannot use the public Internet to transfer data** for fear of compliance concerns, Direct Connect is a helpful workaround.
 
 WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is **significantly more expensive** as compared to a VPN.
-
+https://www.youtube.com/watch?v=LNYY3bMSiHM ALL THE CONNECTION OPTIONS EXPLAINED
 SITE TO SITE VPN  
 The hardware only VPN uses a hardware VPN device to connect the virtual private gateway on the AWS end to a customer VPN gateway on the customers end, via IPsec VPN tuneels.
 
@@ -502,6 +502,9 @@ You can therefore use a single AWS Direct Connect connection to build multi-Regi
 
 You can use an AWS Direct Connect gateway to connect your AWS Direct Connect connection over a private virtual interface to one or more VPCs in your account that are located in the same or different Regions. You associate a Direct Connect gateway with the virtual private gateway for the VPC. Then, create a private virtual interface for your AWS Direct Connect connection to the Direct Connect gateway. You can attach multiple private virtual interfaces to your Direct Connect gateway.   
 
+Direct connect gateway - only used for VPC attachment, no public connectivity  
+Non inter VPC connecttions
+Helps connect 10 VGWs(VPCs), all in same account  
 You cannot create a public virtual interface to a Direct Connect gateway.  
 
 ***
