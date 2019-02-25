@@ -16,7 +16,7 @@ the temporary security credentials created by AssumeRole last **for one hour**.
 
 You can provide a value from 900 seconds (15 minutes) up to the maximum session duration setting for the role. This setting can have a value from 1 hour to 12 hours. 
 
-To assume a role, your AWS account must be trusted by the role. The trust relationship is defined in the role's trust policy when the role is created. That trust policy states which accounts are allowed to delegate access to this account's role.  
+**To assume a role**, your AWS account must be **trusted by the role**. The **trust relationship** is defined in the **role's trust policy** when the role **is created**. That **trust policy states** which **accounts are allowed** to **delegate access** to this account's role.  
 
 ### AssumeRolewith SAML  
 Returns a set of temporary security credentials for users who have been authenticated via a SAML authentication response.   
