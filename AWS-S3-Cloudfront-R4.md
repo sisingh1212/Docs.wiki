@@ -1,3 +1,4 @@
+Read - http://jayendrapatil.com/aws-cloudfront/  
 # CDN - Content delivery network is a system of **distributed servers (network)** that delivers webpages and other content to an user based on  the **geographic locations** of the users,  **the origin of the webpage and  a content delivery server.** . 
 
 * Edge location - This is the location where content will be cached
