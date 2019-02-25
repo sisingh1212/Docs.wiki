@@ -12,7 +12,7 @@ Event source >> lambda function
 
 Lambda function has key aspects -   
 **handler** (entry point of the code)  - function to be executed upon invocation    
-**Event object** - datas sent during lambda function invocation. 
+**Event object** - datas sent during lambda function invocation.   
 **Context object** - method available to interact with runtime information. 
 
 
