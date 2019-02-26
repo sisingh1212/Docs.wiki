@@ -367,7 +367,7 @@ https://www.youtube.com/watch?v=4xqOoRPrnAw
 * Has cluster manager and placement engine
 ***
 
-Connection Invent link - https://www.youtube.com/watch?v=LNYY3bMSiHM
+[Very good]Various connections in AWS Connection Invent link - https://www.youtube.com/watch?v=LNYY3bMSiHM
 
 
  
