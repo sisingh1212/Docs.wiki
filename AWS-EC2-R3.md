@@ -544,7 +544,17 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstances.htm
 Capture screenshot of unreachanble instabce
 Take console output of machine having issue starting  
 
+***
 
+Dedicated host:
+
+* Physical EC2 server dedicated for your use
+* Control over instance placement
+* Gail visibility in to  number of sockets and cores installed on the host.
+
+* You can use this to use your per socket and per core license including  Windows, MS SQL and SUSE servers
+
+* Software assurance s is not required
 
 
 
