@@ -272,6 +272,7 @@ allows defining routing rules based on content across multiple services or conta
 * Support for monitoring the health of each service independently, as health checks are defined at the target group level and many CloudWatch metrics are reported at the target group level. 
 
 
+ALB : These supported CIDR blocks enable you to register the following with a target group: ClassicLink instances, instances in a peered VPC, AWS resources that are addressable by IP address and port (for example, databases), and on-premises resources linked to AWS through AWS Direct Connect or a VPN connection. 
 ****Cloudwatch****
 
 Healthyhost count
