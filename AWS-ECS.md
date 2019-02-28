@@ -201,3 +201,171 @@ ecsInstanceRole
 
 An initialization and nanny process to run and monitor the Amazon ECS agent. The Amazon ECS-optimized AMIs use the ecs-init RPM to manage the agent.  
 
+If your container instance was not launched using an Amazon ECS-optimized AMI, you can install the Amazon ECS container agent manually  
+
+***
+
+### Logging:
+You can configure your container instances to send log information to CloudWatch Logs.   
+* you must create an IAM policy to allow your container instances to use the CloudWatch Logs APIs, and then you must attach that policy to ecsInstanceRole.   
+* After you have added the ECS-CloudWatchLogs policy to your ecsInstanceRole, you can install the CloudWatch Logs agent on your container instances.  
+
+There are times when you might need to remove a container instance from a cluster; for example, to perform system updates, update the Docker daemon, or scale down the cluster size. Container instance draining enables you to remove a container instance from a cluster without impacting tasks in your cluster.  
+
+When you set a container instance to DRAINING, Amazon ECS prevents new tasks from being scheduled for placement on the container instance.  
+
+ttach the AmazonEC2RoleforSSM managed policy to your container instance role so that instances launched with this role can use Run Command.  
+
+When you are finished with a container instance, you can deregister it from your cluster.   If you have tasks running on the container instance when you deregister it, these tasks remain running until you terminate the instance or the tasks stop through some other means. 
+
+Any containers in orphaned service tasks that are registered with a Classic Load Balancer or an Application Load Balancer target group are deregistered. They begin connection draining according to the settings on the load balancer or target group. 
+
+If you terminate a running container instance with a connected Amazon ECS container agent, the agent automatically deregisters the instance from your cluster. Stopped container instances or instances with disconnected agents are not automatically deregistered when terminated.   
+
+**The Amazon ECS container agent is only supported on Amazon EC2 instances**.   
+The Amazon ECS container agent is included in the Amazon ECS-optimized AMIs, but you can also install it on any Amazon EC2 instance that supports the Amazon ECS specification.   
+
+
+The Amazon ECS container agent is installed on the AWS managed infrastructure used for tasks using the Fargate launch type.  
+
+The Amazon ECS container agent can authenticate with private registries, including Docker Hub, using basic authentication. When you enable private registry authentication, you can use private Docker images in your task definitions. This feature is only supported by tasks using the EC2 launch type.   
+
+Another method of enabling private registry authentication uses AWS Secrets Manager to store your private registry credentials securely and then reference them in your container definition. This allows your tasks to use images from private repositories. This method supports tasks using either the EC2 or Fargate launch types.  
+
+cat $ECS_CONTAINER_METADATA_FILE  
+
+Container metadata Metadata - This feature is disabled by default.  
+
+To view container instance metadata - curl -s http://localhost:51678/v1/metadata | python -mjson.tool  
+
+You can configure your Amazon ECS container instances to use an HTTP proxy for both the Amazon ECS container agent and the Docker daemon. This is useful if your container instances do not have external network access through an Amazon VPC internet gateway, NAT gateway, or instance.   
+
+### Parameters to define in task definition
+ICL mein DON LOG CON COMMAND VOl ROle
+I- Which docker image to run for each continaer in the task    
+C - CPU and memory for each task or for each container within the task  
+L -  Launch type to use  
+DON - **DO**cker **N**etworking mode to use
+LOG - Logging configuration to use  
+CON - If the task should continue if the  continae rfinished r fails  
+COmmand - command the conatiner shouod run   when it is started  
+Vol - data volumes that should be used with containers  
+ROle - IAM role that your task should use  
+
+
+n your services, you can associate containers with Elastic Load Balancing load balancers.  
+
+The Docker networking mode to use for the containers in the task. The valid values are **none, bridge, awsvpc, and host**. The default Docker network mode is **bridge**.
+
+The host and awsvpc network modes offer the highest networking performance for containers because they use the Amazon EC2 network stack instead of the virtualized network stack provided by the bridge mode.   
+
+With the host and awsvpc network modes, **exposed container ports are mapped directly to the corresponding host port (for the host network mode) or the attached elastic network interface port **(for the awsvpc network mode), so **you cannot take advantage** of **dynamic host port mappings**.  
+
+Docker for Windows uses a different network mode (known as NAT) than Docker for Linux.  
+
+The Amazon ECS container agent only monitors and reports on the health checks specified in the task definition. Amazon ECS does not monitor Docker health checks that are embedded in a container image and not specified in the container definition. Health check parameters that are specified in a container definition override any Docker health checks that exist in the container image.  
+
+Fargate tasks only support nonpersistent storage volumes.  
+For EC2 tasks, use data volumes in the following common examples:
+
+    To provide persistent data volumes for use with a container
+
+    To define an empty, nonpersistent data volume and mount it on multiple containers
+
+    To share defined data volumes at different locations on different containers on the same container instance
+
+    To provide a data volume to your task that is managed by a third-party volume driver
+
+  
+The lifecycle of the volume can be tied to either a specific task or to the lifecycle of a specific container instance.  
+
+**Fargate task storage**   
+When provisioned, each Fargate task receives the following storage. Task storage is ephemeral. After a Fargate task stops, the storage is deleted.
+
+1. 10 GB of Docker layer storage
+1. An additional 4 GB for volume mounts. This can be mounted and shared among containers using the volumes, mountPoints and volumesFrom parameters in the task definition. 
+
+**Docker volumes** - When using Docker volumes, **the built-in local driver** or a **third-party volume driver** can be used.  
+
+If a third-party driver is used, it should be installed on the container instance before the task is launched. Docker volumes are managed by Docker and a directory is created in /var/lib/docker/volumes on the container instance that contains the volume data.   
+
+Docker volumes are only supported when using the EC2 launch type. Windows containers only support the use of the local driver.  
+
+**Bind volumes**With bind mounts, a file or directory on the host machine is mounted into a container. Bind mount host volumes are supported when using either the EC2 or Fargate launch types.  
+
+AWSVPC -  When you use the awsvpc network mode in your task definitions, every task that is launched from that task definition gets its own elastic network interface, a primary private IP address, and an internal DNS hostname.   
+
+Task networking also provides greater security for your containers by allowing you to use security groups and network monitoring tools at a more granular level within ECS tasks.  
+
+ Because each task gets its own elastic network interface, you can also take advantage of other Amazon EC2 networking features like VPC Flow Logs so that you can monitor traffic to and from your tasks.   
+
+Additionally, containers that belong to the same task can communicate over the localhost interface.   
+
+### AWS Logs logdriver
+configure the containers in your tasks to send log information to CloudWatch Logs.   
+If you are using the Fargate launch type for your tasks, this allows you to view the logs from your containers. If you are using the EC2 launch type, this enables you to view different logs from your containers in one convenient location, and it prevents your container logs from taking up disk space on your container instances.   
+
+The awslogs log driver can send log streams to existing log groups in CloudWatch Logs, but it cannot create log groups.  
+
+Private registry authentication for tasks using AWS Secrets Manager enables you to store your credentials securely and then reference them in your container definition.   
+
+Amazon ECS enables you to inject sensitive data into your containers by storing your sensitive data in either AWS Secrets Manager secrets or AWS Systems Manager Parameter Store parameters and then referencing them in your container definition.   
+
+For tasks that use the Fargate launch type, the only supported method is referencing an Systems Manager Parameter Store parameter.
+
+If the Systems Manager Parameter Store parameter exists in the same Region as the task you are launching, then you can use either the full ARN or name of the parameter. If the parameter exists in a different Region, then the full ARN must be specified. 
+
+To update a task definition, create a task definition revision. If the task definition is used in a service, you must update that service to use the updated task definition.   
+
+### Scheduling  
+Each task that uses the Fargate launch type has its own isolation boundary and does not share the underlying kernel, CPU resources, memory resources, or elastic network interface with another task. 
+
+Amazon ECS provides:  
+* **a service scheduler** (for long-running tasks(stateless services and application ) and applications),
+
+The service scheduler optionally also makes sure that tasks are registered against an Elastic Load Balancing load balancer.  
+
+You can update your services that are maintained by the service scheduler, such as deploying a new task definition, or changing the running number of desired tasks.   
+
+
+1.  two service scheduler strategies available:Replica:The replica scheduling strategy places and maintains the desired number of tasks across your cluster. By default, the service scheduler spreads tasks across Availability Zones. You can use task placement strategies and constraints to customize task placement decisions  
+
+Daemon : The daemon scheduling strategy deploys exactly one task on each active container instance that meets all of the task placement constraints that you specify in your cluster.   
+
+When using this strategy, there is no need to specify a desired number of tasks, a task placement strategy, or use Service Auto Scaling policies.  
+
+Fargate tasks do not support the DAEMON scheduling strategy.   
+
+
+ 
+* **the ability to run tasks manually** (for batch jobs or single run tasks) - processes such as batch jobs that perform work and then stop.   
+* Running task like  cron type scedule - tasks to run at set intervals in your cluster, such as a backup operation or a log scan, you can use the Amazon ECS console to create a CloudWatch Events rule that runs one or more tasks in your cluster at specified times.   
+
+* Custom schedulers(only compatible with EC2 launch type): Amazon ECS allows you to create your own schedulers that meet the needs of your business, or to leverage third party schedulers. Blox is an open-source project that gives you more control over how your containerized applications run on Amazon ECS.     
+
+### ECS task placement:  
+A task placement strategy : is an algorithm for selecting instances for task placement or tasks for termination.Pinback, randoom and spread    
+
+A task placement constraint is a rule that is considered during task placement.Distinctinstance or memberof   
+
+Task placement strategies are a best effort. Amazon ECS still attempts to place tasks even when the most optimal placement option is unavailable. However, task placement constraints are binding, and they can prevent task placement.   
+
+
+Cluster queries are expressions that enable you to group objects. For example, you can group container instances by attributes such as Availability Zone, instance type, or custom metadata.   
+
+### Services
+
+Amazon ECS allows you to run and maintain a specified number of instances of a task definition simultaneously in an Amazon ECS cluster. This is called a service. If any of your tasks should fail or stop for any reason, the Amazon ECS service scheduler launches another instance of your task definition to replace it and maintain the desired count of tasks in the service depending on the scheduling strategy used.
+
+In addition to maintaining the desired count of tasks in your service, you can optionally run your service behind a load balancer. The load balancer distributes traffic across the tasks that are associated with the service. 
+
+The daemon service scheduler does not support the use of Classic Load Balancers.  
+
+### ECS deployment types:Determines the deployment strategy  
+
+
+
+
+
+* with Amazon ECS placing tasks on your cluster for you. 
+
