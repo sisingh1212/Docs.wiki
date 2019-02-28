@@ -361,11 +361,113 @@ In addition to maintaining the desired count of tasks in your service, you can o
 
 The daemon service scheduler does not support the use of Classic Load Balancers.  
 
-### ECS deployment types:Determines the deployment strategy  
-
-
-
-
-
 * with Amazon ECS placing tasks on your cluster for you. 
+
+### ECS deployment types:Determines the deployment strategy   
+
+* Rolling update  - 
+1. COntrolled by ECS
+1. This involves the service scheduler replacing the current running version of the container with the latest version.  
+1. The number of tasks Amazon ECS adds or removes from the service during a rolling update is controlled by the deployment configuration.
+1. A deployment configuration consists of the minimum and maximum number of tasks allowed during a service deployment.   
+
+* Blue green deployment with CodeDeploy:
+1. The blue/green deployment type uses the blue/green deployment model controlled by CodeDeploy.
+1. This deployment type allows you to verify a new deployment of a service before sending production traffic to it.   
+
+The service must be configured to use either an Application Load Balancer or Network Load Balancer. Classic Load Balancers are not supported.  
+
+
+
+The following are components of CodeDeploy that Amazon ECS uses when a service uses the blue/green deployment type: 
+* CodeDeploy application:A collection of CodeDeploy resources. This consists of one or more deployment groups. 
+* CodeDeploy deployment group
+
+CodeDeploy deployment configuration:how CodeDeploy routes production traffic to your replacement task set during a deployment. The only supported value at this time is CodeDeployDefault.AllAtOnce, which means all traffic is routed from the original task set to the replacement task set at the same time.  
+
+Revision: A revision is the CodeDeploy application specification file (AppSpec file). In the AppSpec file, you specify the full ARN of the task definition and the container and port of your replacement task set where traffic is to be routed when a new deployment is created.   
+
+
+
+
+* Blue green deployment with code deploy:
+Blue/Green Deployment Considerations
+
+There are several things to consider when using the blue/green deployment type:
+
+    When an Amazon ECS service using the blue/green deployment type is initially created, an Amazon ECS task set is created.
+
+    The service must be configured to use either an Application Load Balancer or Network Load Balancer. Classic Load Balancers are not supported. The following are the load balancer requirements:
+
+        A production listener must be added to the load balancer, which is used to route production traffic.
+
+        An optional test listener can be added to the load balancer, which is used to route test traffic. If you specify a test listener, CodeDeploy routes your test traffic to the replacement task set during a deployment.
+
+        Both the production and test listeners must belong to the same load balancer.
+
+        A target group must be defined for the load balancer. The target group routes traffic to the original task set in a service through the production listener.
+
+    When an CodeDeploy application and deployment group are initially created, the following must be specified:
+
+        Two target groups must be defined for the load balancer. One target group should be the initial target group defined for the load balancer when the Amazon ECS service was created. The second target group's only requirement is that it cannot be associated with a different load balancer than the one the service uses.
+
+    When an CodeDeploy deployment has been created for an Amazon ECS service, CodeDeploy creates a replacement task set (or green task set) in the deployment. If a test listener was added to the load balancer, CodeDeploy routes your test traffic to the replacement task set. This is when any validation tests can be run. Then, CodeDeploy reroutes the production traffic from the original task set to the replacement task set according to the traffic rerouting settings for the deployment group.
+
+
+
+### Service load balancing:
+Your Amazon ECS service can optionally be configured to use Elastic Load Balancing to distribute traffic evenly across the tasks in your service.
+
+Elastic Load Balancing supports the following types of load balancers: Application Load Balancers, Network Load Balancers, and Classic Load Balancers, and Amazon ECS services can use either type of load balancer.   
+
+Application Load Balancers are used to route HTTP/HTTPS (or Layer 7) traffic. Network Load Balancers and Classic Load Balancers are used to route TCP (or Layer 4) traffic.   
+
+Application Load Balancers offer several features that make them attractive for use with Amazon ECS services:
+
+* Application Load Balancers allow containers to use **dynamic host port mapping **(so that **multiple tasks from the same service are allowed per container instance**).
+
+* Application Load Balancers support **path-based routing** and **priority rules** (so that multiple services can use the same listener port on a single Application Load Balancer).  
+
+We do not recommend connecting multiple services to the same Classic Load Balancer.   
+
+ limit of one load balancer or target group per service.  
+
+Services with tasks that use the awsvpc network mode (for example, those with the Fargate launch type) only support Application Load Balancers and Network Load Balancers. Classic Load Balancers are not supported. Also, when you create any target groups for these services, you must choose ip as the target type, not instance.   
+
+Container health checks are not supported for tasks that are part of a service that is configured to use a Classic Load Balancer.   
+Currently, Amazon ECS services can only specify a single load balancer or target group. If your service requires access to multiple load balanced ports (for example, port 80 and port 443 for an HTTP/HTTPS service), you must use a Classic Load Balancer with multiple listeners. To use an Application Load Balancer, separate the single HTTP/HTTPS service into two services, where each handles requests for different ports. Then, each service could use a different target group behind a single Application Load Balancer.   
+
+When you associate a target group to an Amazon ECS service, Amazon ECS automatically registers and deregisters containers with your target group.  
+
+READ LOAD BALANCERS AGAIN FOR ECS - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-standard-load-balancer.html  
+
+### Auto scaling 
+
+Amazon ECS publishes CloudWatch metrics with your service’s average CPU and memory usage  
+
+Amazon ECS Service Auto Scaling supports the following types of scaling policies:
+
+    Target Tracking Scaling Policies—Increase or decrease  the number of tasks that your service runs based on a target value for a specific metric. This is similar to the way that your thermostat maintains the temperature of your home. You select temperature and the thermostat does the rest.
+
+    Step Scaling Policies—Increase or decrease the number of tasks that your service runs based on a set of scaling adjustments, known as step adjustments, which vary based on the size of the alarm breach.
+
+ 
+
+You can improve the security posture of your VPC by configuring Amazon ECS to use an interface VPC endpoint. Interface endpoints are powered by AWS PrivateLink, a technology that enables you to privately access Amazon ECS APIs by using private IP addresses. PrivateLink restricts all network traffic between your VPC and Amazon ECS to the Amazon network. You don't need an internet gateway, a NAT device, or a virtual private gateway.   
+
+To allow your tasks to pull private images from Amazon ECR, you must create the interface VPC endpoints for Amazon ECR  
+
+If your VPC doesn't have an internet gateway and your tasks use the awslogs log driver to send log information to CloudWatch Logs, you must create an interface VPC endpoint for CloudWatch Logs  
+
+VPC endpoints currently don't support cross-Region requests.    
+
+### Amazon ECR repository:
+
+Amazon ECR is a managed AWS Docker registry service. 
+
+Amazon ECS sends two types of events to CloudWatch Events: container instance events and task events.   
+
+
+
+
 
