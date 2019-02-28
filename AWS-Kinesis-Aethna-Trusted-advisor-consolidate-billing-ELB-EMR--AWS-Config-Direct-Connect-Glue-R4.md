@@ -174,7 +174,7 @@ If a load balancer is in a VPC with ClassicLink enabled, its instances can be li
 * Logs collected by CloudTrail can be used to monitor the activity of your load balancers and determine what API call was made, what source IP address was used, who made the call, when it was made, and so on
 
 ***
- 
+BEST COMPARISON: https://aws.amazon.com/elasticloadbalancing/features/#compare
 ELB
 
 TCP/SSL Protocol - You can enable Proxy Protocol, which adds a header with the connection information of the client, such as the source IP address, destination IP address, and port numbers.  
@@ -255,10 +255,14 @@ access logs that capture detailed information about requests sent to your load b
 
 ### Application Load Balancer
 
-
+Target type can be - instance, IP or Lambda function  
 Operates at application layer, layer 7 
 
 allows defining routing rules based on content across multiple services or containers running on one or more EC2 instances.
+If a target group contains only unhealthy registered targets, the load balancer nodes route requests across its unhealthy targets.  
+
+You cannot register the IP addresses of another Application Load Balancer in the same VPC. If the other Application Load Balancer is in a peered VPC, you can register its IP addresses.   
+
 
 
 ### Application load balancer benefits:
@@ -273,6 +277,21 @@ allows defining routing rules based on content across multiple services or conta
 
 
 ALB : These supported CIDR blocks enable you to register the following with a target group: ClassicLink instances, instances in a peered VPC, AWS resources that are addressable by IP address and port (for example, databases), and on-premises resources linked to AWS through AWS Direct Connect or a VPN connection. 
+
+Lambda functions as target:
+
+Limits
+
+    The maximum size of the request body that you can send to a Lambda function is 1 MB. For related size limits, see HTTP Header Limits.
+
+    The maximum size of the response JSON that the Lambda function can send is 1 MB.
+
+    WebSockets are not supported. Upgrade requests are rejected with an HTTP 400 code.
+
+The load balancer supports Lambda invocation for requests over both HTTP and HTTPS. The load balancer sends an event in JSON format. The load balancer adds the following headers to every request: X-Amzn-Trace-Id, X-Forwarded-For, X-Forwarded-Port, and X-Forwarded-Proto.   
+
+If a target group contains only unhealthy targets, the load balancer routes requests to the unhealthy targets.   
+
 ****Cloudwatch****
 
 Healthyhost count
