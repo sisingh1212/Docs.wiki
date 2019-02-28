@@ -77,5 +77,70 @@ need to create an IAM role for your task, using the 'Amazon EC2 Container Servic
 
  Monthly Uptime Percentage of at least 99.99% for Amazon ECS.  
 
+***
+
+### User guide:
+Amazon ECS can be used to create a consistent deployment and build experience, manage, and scale batch and Extract-Transform-Load (ETL) workloads, and build sophisticated application architectures on a microservices model.  
+
+* Amazon ECS is regional service.  
+* You can create AMAzon clusters  within new and existing  VPC.  
+* you can define task definitions and services that specify which Docker container images to run across your clusters.   
+* Container images are stored in and pulled from container registries, which may exist within or outside of your AWS infrastructure.   
+* A Docker container is a standardized unit of software development, containing everything that your software application needs to run: code, runtime, system tools, system libraries, etc.  
+* ontainers are created from a read-only template called an image.
+
+Images are typically built from a Dockerfile, a plain text file that specifies all of the components that are included in the container. These images are then stored in a registry from which they can be downloaded and run on your cluster. For more information about container technology,  
+
+### Task definition:
+The task definition is a text file, in JSON format, that describes one or more containers, up to a maximum of ten, that form your application. It can be thought of as a blueprint for your application.  
+
+Task definition parameter example:
+* which launch type to use, 
+* which ports should be opened for your application, 
+* and what data volumes should be used with the containers in the task.  
+
+Tasks and sceduling:
+**A task** is instantiation of task definition   within a cluster 
+Each task that uses the Fargate launch type has it's own isolation boundary and does not share the underlying kernel, CPU resources, memory resources, or elastic network interface with another task.   
+
+The **Amazon ECS task scheduler** is responsible for placing tasks within your cluster.
+When you run tasks using Amazon ECS, you place them on a cluster, which is a logical grouping of resources.   
+
+**When using the Fargate launch type with tasks within your cluster, Amazon ECS manages your cluster resources. When using the EC2 launch type, then your clusters are a group of container instances you manage.**  
+
+An Amazon ECS container instance is an Amazon EC2 instance that is running the Amazon ECS container agent.   
+
+The ECS container agent runs on each infrastructure resource within an Amazon ECS cluster. It sends information about the resource's current running tasks and resource utilization to Amazon ECS, and starts and stops tasks whenever it receives a request from Amazon ECS. 
+
+ECS related services:
+*  AWS IAM - can be used to control access to  container instance level using iAM roles and  tas level using IAM task roles.  
+* Amazon EC2 auto scaling
+1. Auto Scaling is a web service that enables you to automatically scale out or in your tasks based on user-defined policies, health status checks, and schedules.
+2. You can use Auto Scaling with a Fargate task within a service to scale in response to a number of metrics or with an EC2 task to scale the container instances within your cluster.   
+
+* ELB - Elastic Load Balancing automatically distributes incoming application traffic across the tasks in your Amazon ECS service.  
+* You can use Elastic Load Balancing to create an endpoint that balances traffic across services in a cluster.  
+* ECR - Amazon ECR is a managed AWS Docker registry service that is secure, scalable, and reliable. Amazon ECR supports private Docker repositories with resource-based permissions using IAM so that specific users or tasks can access repositories and images.   
+* AWS Cloud formation - AWS CloudFormation gives developers and systems administrators an easy way to create and manage a collection of related AWS resources, provisioning and updating them in an orderly and predictable fashion. You can define clusters, task definitions, and services as entities in an AWS CloudFormation script.   
 
 
+In addition to using the AWS CLI to access Amazon ECS resources, you can use the Amazon ECS CLI, which provides high-level commands to simplify creating, updating, and monitoring clusters and tasks from a local development environment using Docker Compose.   
+
+For tasks using the EC2 launch type, you can create an IAM role that allows the agent to know which account it should register your container instances with. When you launch a container instance with the Amazon ECS-optimized AMI provided by Amazon using this role, the agent automatically registers the container instance into your default cluster.  
+
+The Amazon ECS container agent also makes calls to the Amazon EC2 and Elastic Load Balancing APIs on your behalf, so container instances can be registered and deregistered with load balancers.  
+
+ This requirement applies to any Amazon ECS service that you plan to use with a load balancer. This role is referred to as the Amazon ECS service scheduler IAM role.   
+
+For tasks using the Fargate launch type, you can create an IAM role that allows the agent to pull container images from Amazon ECR or to use the awslogs log driver, which is currently the only supported logging option for this launch type. This role is referred to as the Amazon ECS task execution IAM role.  
+
+If your account supports Amazon EC2 Classic in a region, then you do not have a default VPC in that region.   
+
+Amazon ECS container instances do not require any inbound ports to be open. However, you might want to add an SSH rule so you can log into the container instance and examine the tasks with Docker commands. You can also add rules for HTTP and HTTPS if you want your container instance to host a task that runs a web server. Container instances do require external network access to communicate with the Amazon ECS service endpoint. Complete the following steps to add these optional security group rules.  
+
+One of the  following should be true:
+Your user has administrator access.
+Your user has the IAM permissions to create a service role. 
+A user with administrator access has manually created the task execution role so that it is available on the account to be used.   
+
+**Fargate task definitions require that the network mode is set to awsvpc**
