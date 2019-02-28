@@ -489,7 +489,7 @@ If you remove the outbound rule from the security group, then all traffic to and
 
 ***
 **Placement group** : You can launch or start instances in a placement group, which determines how instances are placed on underlying hardware.--- **Cluster, Partition, spread**.  
-
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html  
 A **cluster placement group** is a **logical grouping of instances** within a **single Availability Zone**.   
 Cluster placement groups are recommended for applications that benefit:   
 * Low latency
