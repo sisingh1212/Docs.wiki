@@ -144,3 +144,60 @@ Your user has the IAM permissions to create a service role.
 A user with administrator access has manually created the task execution role so that it is available on the account to be used.   
 
 **Fargate task definitions require that the network mode is set to awsvpc**
+When you run your tasks and services with the Fargate launch type, you package your application in containers, specify the CPU and memory requirements, define networking and IAM policies, and launch the application.   
+
+Fargate task definitions require that you specify CPU and memory at the task level.   
+
+Fargate task definitions only support the awslogs log driver for the log configuration.  
+
+Clusters can contain tasks using both the Fargate and EC2 launch types.   
+
+When a task reaches its scheduled retirement date, it is stopped or terminated by AWS. If the task is part of a service, then the task is automatically stopped and the service scheduler starts a new one to replace it. If you are using standalone tasks, then you receive notification of the task retirement.  
+
+### Amazon ECS cluster:  
+
+* Logical grouping of task or services.
+* If you are running tasks or services that use the EC2 launch type, a cluster is also a grouping of container instances.  
+* When you first use Amazon ECS, a default cluster is created for you, but you can create multiple clusters in an account to keep your resources separate.   
+
+Clusters are:
+* Region specific
+* Clusters can contain tasks using both  Fargate and EC2 launch types.  
+* For tasks using the EC2 launch type, clusters can contain multiple different container instance types, but each container instance may only be part of one cluster at a time.   
+* create custom IAM policies for your clusters to allow or restrict user access to specific clusters.  
+
+
+If you do not launch your container instance with the proper IAM permissions, your Amazon ECS agent does not connect to your cluster.  
+
+Clusters with Fargate tasks can be scaled using Service Auto Scaling.   
+
+### ECS container instance:  
+An Amazon ECS container instance is an Amazon EC2 instance that is running the Amazon ECS container agent and has been registered into a cluster. When you run tasks with Amazon ECS, your tasks using the EC2 launch type are placed on your active container instances.   
+
+Container instance concepts:
+* Must be running ECS container agent  to register into one of the clusters.  
+* If you are using an Amazon ECS-optimized AMI, the agent is already installed.  
+* Because the Amazon ECS container agent makes calls to Amazon ECS on your behalf, you must launch container instances with an IAM role that authenticates to your account and provides the required resource permissions.   
+
+* If any of the containers associated with your tasks require external connectivity, you can map their network ports to ports on the host Amazon ECS container instance so they are reachable from the internet. Your container instance security group must allow inbound access to the ports you want to expose.   
+
+Container instances need external network access to communicate with the Amazon ECS service endpoint, so if your container instances do not have public IP addresses, then they must use network address translation (NAT) to provide this access.   
+
+Because each container instance has unique state information that is stored locally on the container instance and within Amazon ECS  
+You should not deregister an instance from one cluster and re-register it into another. To relocate container instance resources, we recommend that you terminate container instances from one cluster and launch new container instances with the latest Amazon ECS-optimized Amazon Linux 2 AMI in the new cluster.   
+
+You cannot stop a container instance and change its instance type. Instead, we recommend that you terminate the container instance and launch a new container instance with the desired instance size and the latest Amazon ECS-optimized Amazon Linux 2 AMI in your desired cluster.   
+
+***
+Container instance life cycle:
+* When the Amazon **ECS container agent registers** an instance into **your cluster**, the container instance reports its **status as ACTIVE** and its agent **connection status as TRUE**.  
+* This container instance can accept run task requests.   
+* If you stop (not terminate) an Amazon ECS container instance, the status remains ACTIVE, but the agent connection status transitions to FALSE within a few minutes. Any tasks that were running on the container instance stop. If you start the container instance again, the container agent reconnects with the Amazon ECS service, and you are able to run tasks on the instance again.   
+
+* If you change the status of a container instance to DRAINING, new tasks are not placed on the container instance. Any service tasks running on the container instance are removed, if possible, so that you can perform system updates.   
+* If you deregister or terminate a container instance, the container instance status changes to INACTIVE immediately, and the container instance is no longer reported when you list your container instances. However, you can still describe the container instance for one hour following termination. After one hour, the instance description is no longer available.   
+
+ecsInstanceRole
+
+An initialization and nanny process to run and monitor the Amazon ECS agent. The Amazon ECS-optimized AMIs use the ecs-init RPM to manage the agent.  
+
