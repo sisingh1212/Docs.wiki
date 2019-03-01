@@ -100,6 +100,14 @@ AD connector is a proxy, seamless domain join
 Managed AD - use with RDS SQL server
 Trust model
 
+AWS Directory Service provides multiple ways to **use Microsoft Active Directory with other AWS services**. You can choose the directory service with the features you need at a cost that fits your budget:
+
+* **AWS Directory Service for Microsoft Active Directory **is a feature-rich managed Microsoft Active Directory hosted on the AWS cloud. AWS Managed Microsoft AD is your best choice if you **have more than 5,000 users** and **need a trust relationship set up between an AWS hosted directory and your on-premises directories**.
+
+* AD Connector simply connects your existing on-premises Active Directory to AWS. AD Connector is your best choice when you want to use your existing on-premises directory with AWS services.
+
+* Simple AD is an inexpensive Active Directory–compatible service with the common directory features. In most cases, Simple AD is the least expensive option and your best choice if you have 5,000 or fewer users and don’t need the more advanced Microsoft Active Directory features.
+
 You got on premises directory and users
 Create managed directory in cloud
 
