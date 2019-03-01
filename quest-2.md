@@ -3,7 +3,11 @@ You have been tasked with building an ECS cluster using the EC2 launch type and 
 
 seup trust relationship to extend authntication from on premise msad to aws cloud  
 
-perfect forward secrecy  
+perfect forward secrecy: Perfect Forward Secrecy is a feature that provides **additional safeguards** against the **eavesdropping of encrypted data**, through the use of a **unique random session key**. This prevents the decoding of captured data, even if the secret long-term key is compromised. 
+
+Server Order Preference lets you configure the load balancer to enforce cipher ordering, providing more control over the level of security used by clients to connect with your load balancer.  
+
+The new Predefined Security Policy simplifies the configuration of your load balancer by providing a recommended cipher suite that adheres to AWS security best practices. The policy includes the latest security protocols (TLS 1.1 and 1.2), enables Server Order Preference, and offers high security ciphers such as those used for Elliptic Curve signatures and key exchanges.
 
 rpo in db  
 
