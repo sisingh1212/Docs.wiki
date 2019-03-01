@@ -23,7 +23,58 @@ Your organization is deploying a multi-language website on the AWS Cloud. The we
 
 ·       http://d12345678aabbcc0.cloudfront.net/main.html?language=fr
 
-You need to configure CloudFront to deliver the cached content. What method can be used?44
+You need to configure CloudFront to deliver the cached content. What method can be used? answer below:
+You can configure CloudFront do one of the following:
+
+* Don't forward query strings to the origin at all. If you don't forward query strings, CloudFront doesn't cache based on query string parameters.
+
+* Forward query strings to the origin, and cache based on all parameters in the query string.
+
+* Forward query strings to the origin, and cache based on specified parameters in the query string.
+* CloudFront to forward query strings to your origin   
+* For **RTMP distributions**, you **cannot configure CloudFront** to **forward query string parameters** to your **origin**. If you have an **RTMP distribution**, before CloudFront forwards a request to the origin server, it **removes any query string parameters**. [more info](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html)
+
+**_Singed URL_**  
+A signed URL includes additional information, for example, an expiration date and time, that gives you more control over access to your content. This additional information appears in a policy statement, which is based on either a canned policy or a custom policy. When you create a signed URL, you write a policy statement in JSON format that specifies the restrictions on the signed URL, for example, how long the URL is valid.   
+* Reuse policy statement for multiple files  
+* Specify date and time users  can begin to access  you content  
+* SPecify date and time, user can no longer access your content.  
+* IP address or range of IP address for users who can access your content  
+* signed uRL consists for base-64 encoded version , which results in longer URL  
+
+**How signed URL works**
+* CloudFront distribution, specify one or more trusted signers, which are the AWS accounts that you want to have permission to create signed URLs  
+* ou develop your application to determine whether a user should have access to your content and to create signed URLs for the files or parts of your application that you want to restrict access to.   
+
+*  user requests a file for which you want to require signed URLs.  
+Your application verifies that the user is entitled to access the file: they've signed in, they've paid for access to the content, or they've met some other requirement for access.  
+Your application creates and returns a signed URL to the user.  
+The signed URL allows the user to download or stream the content.  
+
+* CloudFront uses the public key to validate the signature and confirm that the URL hasn't been tampered with. If the signature is invalid, the request is rejected.  
+
+When Does CloudFront Check the Expiration Date and Time in a Signed URL  
+* Web:at the time of the HTTP request- If a client begins to download a large file immediately before the expiration time, the download should complete even if the expiration time passes during the download. If the TCP connection drops and the client tries to restart the download after the expiration time passes, the download will fail.
+
+If a client uses Range GETs to get a file in smaller pieces, any GET request that occurs after the expiration time passes will fail.
+
+* RTMP : CloudFront checks the expiration time in a signed URL at the start of a play event.
+If a client starts to play a media file before the expiration time passes, CloudFront allows the entire media file to play. However, depending on the media player, pausing and restarting might trigger another play event. Skipping to another position in the media file will trigger another play event. If the subsequent play event occurs after the expiration time passes, CloudFront won't serve the media file.
+
+**_Signed cookies_**
+CloudFront signed cookies allow you to control who can access your content when you don't want to change your current URLs or when you want to provide access to multiple restricted files, for example, all of the files in the subscribers' area of a website.   
+
+you write a policy statement in JSON format that specifies the restrictions on the signed URL, for example, how long the URL is valid.   
+* Reuse policy statement for multiple files  
+* Specify date and time users  can begin to access  you content  
+* SPecify date and time, user can no longer access your content.  
+* IP address or range of IP address for users who can access your content  
+* signed uRL consists for base-64 encoded version , which results in longer URL  
+How signed cookies work:
+* In your CloudFront distribution, you specify one or more trusted signers, which are the AWS accounts that you want to have permission to create signed URLs and signed cookies.  
+* You develop your application to determine whether a user should have access to your content and, if so, to send three Set-Cookie headers to the viewer.  [signed cookies](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-cookies.html) 
+
+
 
 query string parameter, singned url, signed cookies,   44\
 
