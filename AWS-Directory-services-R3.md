@@ -128,3 +128,5 @@ Mixed trust - go to root of forest and from there  create  domino trust to the t
 
 
 Log forwarding to cloud watch ****
+
+Only one relationship can be set up between these two domains. If for example, you want to change the trust direction to one-way, you would first need to delete this existing trust relationship and create a new one.
