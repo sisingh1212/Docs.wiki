@@ -74,6 +74,34 @@ How signed cookies work:
 * In your CloudFront distribution, you specify one or more trusted signers, which are the AWS accounts that you want to have permission to create signed URLs and signed cookies.  
 * You develop your application to determine whether a user should have access to your content and, if so, to send three Set-Cookie headers to the viewer.  [signed cookies](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-cookies.html) 
 
+Use signed URLs in the following cases:
+
+You want to use an RTMP distribution. Signed cookies aren't supported for RTMP distributions.
+
+You want to restrict access to individual files, for example, an installation download for your application.
+
+Your users are using a client (for example, a custom HTTP client) that doesn't support cookies.
+
+Use signed cookies in the following cases:
+
+You want to provide access to multiple restricted files, for example, all of the files for a video in HLS format or all of the files in the subscribers' area of website.
+
+You don't want to change your current URLs.
+
+If you are not currently using signed URLs and if your URLs contain any of the following query string parameters, you cannot use either signed URLs or signed cookies:
+
+Expires
+
+Policy
+
+Signature
+
+Key-Pair-Id
+
+CloudFront assumes that URLs that contain any of those query string parameters are signed URLs and therefore won't look at signed cookies.
+
+  
+
 
 
 query string parameter, singned url, signed cookies,   44\
