@@ -516,7 +516,7 @@ AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access p
 On prem VPC  to AWS - Direct connect 
 VPC1 AWS to VPC2 AWS - no direct connect 
 
-AWS to AWS - VPC peering or Transit gateway. 
+AWS to AWS - VPC peering or Transit gateway. (MORE info on Trasit gateway - https://www.youtube.com/watch?v=yQGxPEGt_-w  Regional resource, connect VPCs and on premise to VPCs,  helps u avoid creating meshes VPCs, support multi account iside and outsid eyour org) 
 Overlapping IP adress cannt connect to trasit gateway
 Overlapping IP afress VPCs can be connected over trasit gateway. 
 
