@@ -516,7 +516,7 @@ Glacier supports the following basic archive operations: upload, download, and d
 
 You can replicate data objects, buckets from one regios to another regions, across accounts any storage class 
 
-
+Glacier - https://www.youtube.com/watch?v=rHeTn9pHNKo  second part
 
 
 
