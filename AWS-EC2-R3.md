@@ -556,6 +556,11 @@ Dedicated host:
 
 * Software assurance s is not required
 
+***
+
+If error is StatusCheckFailed_System then set action as recover the instance
+
+If error is StatusCheckFailed_Instance then set action as reboot  the instance
 
 
 
