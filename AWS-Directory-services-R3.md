@@ -126,7 +126,7 @@ Mixed trust - go to root of forest and from there  create  domino trust to the t
 
 **if you have AD in on premise physically, u might add an instance in vpc and have it replicate to  on premise directory  so if anything happens to direct connect or vpn connection fails, u can still use AD**
 
-
+https://www.youtube.com/watch?v=AoHo47Hl2t0  
 Log forwarding to cloud watch ****
 
 Only one relationship can be set up between these two domains. If for example, you want to change the trust direction to one-way, you would first need to delete this existing trust relationship and create a new one.
