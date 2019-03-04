@@ -514,6 +514,8 @@ If you’re still unsure of which to use, consider which audit question is most 
 ### Glacier:
 Glacier supports the following basic archive operations: upload, download, and delete. Downloading an archive is an asynchronous operation.
 
+You can replicate data objects, buckets from one regios to another regions, across accounts any storage class 
+
 
 
 
