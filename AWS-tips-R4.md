@@ -375,6 +375,33 @@ or costs are not inline with your forecasts. You can use tagging on resources to
 apply business and organization information to your usage and cost; this provides
 additional insights to optimization from an organization perspective
 
- 
+***
+
+Glacier:
+Glacier provides a console, which you can use to create and delete vaults. However, all other interactions with Glacier require that you use the AWS Command Line Interface (AWS CLI) or write code. 
+
+Amazon Simple Storage Service (Amazon S3) supports lifecycle configuration on an S3 bucket, which enables you to transition objects to the Amazon S3 GLACIER storage class for archival. When you transition Amazon S3 objects to the GLACIER storage class, Amazon S3 internally uses Glacier for durable storage at lower cost. Although the objects are stored in Glacier, they remain Amazon S3 objects that you manage in Amazon S3, and you cannot access them directly through Glacier.
+
+Valuts: Region specific
+Within a region valut name should be unique; an aws account can create same name valut in different regions.
+
+Retrieving an archive and vault inventory (list of archives) are asynchronous operations in Glacier in which you first initiate a job, and then download the job output after Glacier completes the job.  
+
+One SNS topic per vault in the notification configuration.  
+
+Glacier provides operations for you to upload and delete archives. You cannot update an existing archive; you must delete the existing archive and upload a new archive. Note that each time you upload an archive, Glacier generates a new archive ID.   
+
+Glacier also provides a console. You can use the console to create and delete vaults. However, all the archive and job operations require you to write code and make requests using either the REST API directly or the AWS SDK wrapper libraries.  
+
+In general, retrieving your data from Glacier is a two-step process:
+
+Initiate a retrieval job.
+
+After the job completes, download the bytes of data.  
+
+A vault is a container for storing archives. You can delete an Amazon S3 Glacier (Glacier) vault only if there are no archives in the vault as of the last inventory that Glacier computed and there have been no writes to the vault since the last inventory.  
+
+
+
 
 
