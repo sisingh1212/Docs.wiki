@@ -1,4 +1,4 @@
-### Fully managed cloud systems  
+### Fully managed cloud systems https://www.youtube.com/watch?v=4FQvJ2q6_oA 
 
 File system options:
 1. Amazon EFS - Filly managed  cloud native FS  for linux based applns
