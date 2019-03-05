@@ -368,7 +368,12 @@ https://www.youtube.com/watch?v=4xqOoRPrnAw
 ***
 
 [Very good]Various connections in AWS Connection Invent link - https://www.youtube.com/watch?v=LNYY3bMSiHM
-
+***
+In AWS you can use Cost Explorer to track your spend, and gain insights into exactly
+where you spend. Using AWS Budgets, you can send notifications if your usage
+or costs are not inline with your forecasts. You can use tagging on resources to
+apply business and organization information to your usage and cost; this provides
+additional insights to optimization from an organization perspective
 
  
 
