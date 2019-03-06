@@ -1,3 +1,5 @@
+![pic](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-06%20at%202.25.58%20PM.png)
+
 The Postgres, MySQL, MSSQL, **and many other RDBMS sweet spot is up to 1TB of data involved in analytics**. If this size is exceeded, you may experience degraded performance.  
 
 Amazon Redshift, Google BigQuery, Snowflake, and Hadoop-based solutions support a dataset size up to multiple petabytes in an optimal manner.  
