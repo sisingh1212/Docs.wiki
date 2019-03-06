@@ -45,7 +45,7 @@ With AWS Data Pipeline, you can define data-driven workflows, so that tasks can 
 pipeline definition, pipeline scedule and task runner
 
 ***
-
+Amazon Athena should be used to run ad-hoc queries on Amazon S3 data sets using ANSI SQL. It can process structured, unstructured, and semi-structured data formats. It can also have data integration with BI tools or SQL clients using JDBC, or with QuickSight for easy visualizations
 
 
 
