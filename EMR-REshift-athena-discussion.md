@@ -17,6 +17,9 @@ Redshift proper is a database, so it only supports structured data. However, AWS
 Using this service you can quickly perform data-intensive tasks for applications such as web indexing, data mining, log file analysis, machine learning, financial analysis, scientific simulation, and bioinformatics research.
 https://docs.aws.amazon.com/aws-technical-content/latest/aws-overview/analytics.html  
 
+When should you use Redshift?
+It is recommended to use Amazon Redshift on large sets of structured data. It is scalable enough that even if new nodes are added to the cluster, it can be easily accommodated with few configuration changes. Because it contains a number of replicas, even if any node is down, it interacts with other nodes and rebuilds the drive. Redshift can be integrated with Tableau, Informatica, Microstrategy, Pentaho, SAS, and other BI Tools. It can be used for log analysis, clickstream events, and real-time data sets.
+***
 EMR - Managed  hadoop framework, process and analyze vast amounts of data.  
 
 web data log machine SSB(web indexing, data mining, log file analysis, machine laearning, scienctific simulation, bioinformatics research )
@@ -46,6 +49,10 @@ pipeline definition, pipeline scedule and task runner
 
 ***
 Amazon Athena should be used to run ad-hoc queries on Amazon S3 data sets using ANSI SQL. It can process structured, unstructured, and semi-structured data formats. It can also have data integration with BI tools or SQL clients using JDBC, or with QuickSight for easy visualizations
+
+***
+
+Athena vs redshift - https://blog.panoply.io/an-amazonian-battle-comparing-athena-and-redshift
 
 
 
