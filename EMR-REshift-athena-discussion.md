@@ -13,8 +13,37 @@ Redshift Spectrum, which allowed customers to query s3 files directly through Re
 Redshift proper is a database, so it only supports structured data. However, AWS also allows you to use Redshift Spectrum, which allows easy querying of unstructured files within s3 from within Redshift.
 
 Using this service you can quickly perform data-intensive tasks for applications such as web indexing, data mining, log file analysis, machine learning, financial analysis, scientific simulation, and bioinformatics research.
+https://docs.aws.amazon.com/aws-technical-content/latest/aws-overview/analytics.html  
 
-EMR - web data log machine SSB(web indexing, data mining, log file analysis, machine laearning, scienctific simulation, bioinformatics research )
+EMR - Managed  hadoop framework, process and analyze vast amounts of data.  
+
+web data log machine SSB(web indexing, data mining, log file analysis, machine laearning, scienctific simulation, bioinformatics research )
 
 Amazon EMR launches all nodes for a given cluster in the same Amazon EC2 Availability Zone
+
+Elastic search - Logan, full, application, click , scale security (log analytics, full-text search, application monitoring, and clickstream analytics, with enterprise-grade availability, scalability, and security.)  
+
+***
+ Amazon  Kinesis  Data firehouse
+Reliably  load  streaming data  into data store and analytics tool Capture, trasform and  load  streaming data in to S3,  Redshift and  Elsatic saerch 
+
+Automatically scales, it can also betc (batch, encrypt, compress and transform) before loading.  
+
+You can also configure your delivery stream to automatically convert the incoming data to columnar formats like Apache Parquet and Apache ORC, before the data is delivered to Amazon S3, for cost-effective storage and analytics.  
+***
+
+Amazon Kinesis Data Streams
+Amazon Kinesis Data Streams (KDS) is a **massively scalable and durable real-time data streaming service**. KDS can continuously **capture gigabytes of data** per second from hundreds of thousands of sources such as website clickstreams, database event streams, financial transactions, social media feeds, IT logs, and location-tracking events. The data collected is available in milliseconds to enable real-time analytics use cases such as real-time dashboards, real-time anomaly detection, dynamic pricing, and more.
+Kinesis streams - website clickstream put in to database events to get financial trxs and feed it to socail media, see logs and track locations
+
+***
+
+Data pipeline - used to automate  movement and trasformation of data
+With AWS Data Pipeline, you can define data-driven workflows, so that tasks can be dependent on the successful completion of previous tasks. You define the parameters of your data transformations and AWS Data Pipeline enforces the logic that you've set up.  
+pipeline definition, pipeline scedule and task runner
+
+***
+
+
+
 
