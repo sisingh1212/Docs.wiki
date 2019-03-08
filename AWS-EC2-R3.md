@@ -7,6 +7,14 @@ Per second billing applies to **linux RI, Spot and On demand , EMR and  AWS Batc
 Dedicated Per Region Fee is billed on an hourly basis.
 
 ***
+Launch configuration:
+AMI
+Instance type
+User data
+Block device mapping
+SG
+Key pairs
+***
 
 ### Options
 
