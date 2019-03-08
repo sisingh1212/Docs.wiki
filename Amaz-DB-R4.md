@@ -294,6 +294,25 @@ Caching improves application performance by storing critical pieces of data in m
 2 Types:
 Aurora replicas( currently 15)
 MySQL read replicas( currently 5)
+***
+
+Aurora
+
+Scale-out distributed architecture
+
+Storage volume is stripped across 100s of storage nodes distributed over 3 Dif availability zones
+
+6 copies of data, 2 copies in each AZ
+
+Aurora can:
+Invike lambda from stored procedure/triggers
+Load data from S3
+
+Upto 15 promotable read replica across multiple AZ
+Re-dp log replication leads to low replica lag
+Reader end point with load balancing and to scaling
+
+Zero downtime patching
 
 ***
 ### Redshift pricing
