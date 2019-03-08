@@ -91,6 +91,7 @@ Amazon Kinesis makes it easy to collect, process, and analyze real-time, streami
 * An online resource to reduce cost, increase performance and improve security by optimizing  your AWS environment
 * real time guidance to help you provision your resources following AWS best practices.
 * AWS Trusted Advisor analyzes your AWS environment and provides best practice recommendations in five categories:
+(CoSFPi)
 1. Cost optimization
 1. Performance
 1. Security
