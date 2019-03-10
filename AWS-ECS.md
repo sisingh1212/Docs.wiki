@@ -35,7 +35,7 @@ Tasks include all the information that Amazon ECS needs to make the placement de
 
 The Amazon ECS Service scheduler can manage long-running applications and services  
 
-The Service scheduler helps you maintain application availability and allows you to scale your containers up or down to meet your application's capacity requirements.   
+The **Service scheduler** helps you **maintain application availability** and allows you to scale your containers up or down to meet your application's capacity requirements.   
 
 The Service scheduler allows you to distribute traffic across your containers using Elastic Load Balancing.   
 
