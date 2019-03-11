@@ -55,7 +55,7 @@ Amazon ECR is integrated with Amazon ECS allowing you to easily store, run, and 
 
 With Fargate, the concept of server provisioning, cluster management, and orchestration completely goes away.   
 
-Amazon ECS uses containers provisioned by Fargate to automatically scale, load balance, and manage scheduling of your containers for availability, providing an easier way to build and operate containerized applications.  
+Amazon ECS uses containers provisioned by Fargate to **automatically scale**, **load balance**, and **manage scheduling** of your containers for availability, providing an easier way to build and operate containerized applications.  
 
 Customers who **require greater control of their EC2 instances** to support **compliance and governance** requirements or **broader customization option**s can choose to use **ECS without Fargate** to launch EC2 instances.  
 
@@ -88,7 +88,7 @@ Amazon ECS can be used to create a consistent deployment and build experience, m
 * You can create AMAzon clusters  within new and existing  VPC.  
 * you can define task definitions and services that specify which Docker container images to run across your clusters.   
 * Container images are stored in and pulled from container registries, which may exist within or outside of your AWS infrastructure.   
-* A Docker container is a standardized unit of software development, containing everything that your software application needs to run: code, runtime, system tools, system libraries, etc.  
+* A Docker container is a standardized unit of software development, containing everything that your software application needs to run: **code, runtime, system tools, system libraries** , etc.  
 * ontainers are created from a read-only template called an image.
 
 Images are typically built from a Dockerfile, a plain text file that specifies all of the components that are included in the container. These images are then stored in a registry from which they can be downloaded and run on your cluster. For more information about container technology,  
