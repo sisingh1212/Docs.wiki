@@ -52,6 +52,19 @@ Support 2 open-source in-memory caching engines:
 **Restore** - Restored version of DB will be new RDS instance with new DNS endpoint.
 
 **Encryption** - Encryption of existing DB is not supported.  
+For an Amazon RDS encrypted DB instance, all logs, backups, and snapshots are encrypted. A Read Replica of an Amazon RDS encrypted instance is also encrypted using the same key as the master instance when both are in the same region. If the master and Read Replica are in different regions, you encrypt using the encryption key for that region.  
+
+You can only enable encryption for an Amazon RDS DB instance when you create it, not after the DB instance is created.
+
+  
+
+You can only enable encryption for an Amazon RDS DB instance when you create it, not after the DB instance is created.
+
+However, because you can encrypt a copy of an unencrypted DB snapshot, you can effectively add encryption to an unencrypted DB instance. That is, you can create a snapshot of your DB instance, and then create an encrypted copy of that snapshot. You can then restore a DB instance from the encrypted snapshot, and thus you have an encrypted copy of your original DB instance.  
+
+To copy an encrypted snapshot from one region to another, you must specify the KMS key identifier of the destination region. This is because KMS encryption keys are specific to the region that they are created in.  
+
+
 
 **Multi-AZ**Used for DR not improving performance; synchronous   
   
