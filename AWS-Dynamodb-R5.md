@@ -207,6 +207,7 @@ DynamoDB auto scaling requires the presence of a service linked role (AWSService
 
 **Point-in-time recovery helps protect your Amazon DynamoDB tables from accidental write or delete operations.** With point in time recovery, you don't have to worry about creating, maintaining, or scheduling on-demand backups. For example, suppose that a test script writes accidentally to a production DynamoDB table. With point-in-time recovery, you can restore that table to any point in time during the last 35 days. DynamoDB maintains incremental backups of your table.   
 
+Point in time recovery is not enabled by default and u need to enable it on each table explicitly 
 **If you delete a table with point-in-time recovery enabled, a system backup is automatically created and is retained for 35 days (at no additional cost)**  
 
 **Amazon DynamoDB global tables** provide a fully managed solution for deploying a multi-region, multi-master database, without having to build and maintain your own replication solution. **When you create a global table, you specify the AWS regions where you want the table to be available**.  
