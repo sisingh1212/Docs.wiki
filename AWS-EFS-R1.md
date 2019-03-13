@@ -1,12 +1,12 @@
 ### Fully managed cloud systems https://www.youtube.com/watch?v=4FQvJ2q6_oA 
 
 File system options:
-1. Amazon EFS - Filly managed  cloud native FS  for linux based applns
+1. Amazon EFS - Fully managed  cloud native FileSystem  for linux based applns
 2. Amazon FSx for win file server - Fully managed  win file servers  for buisness applns.  
 3. Amazon ESx for lustre - Lustre file system for compute intensive workloads
 
 ### Properties - Petabyte file system
-Simple,  Elastic - no need to provision stores increases and decreses based on the file u add or delete   
+Simple,  Elastic - no need to provision stores increases and decreases based on the file u add or delete   
 Data is replicated  within and across  multiple AZs  
 
 ### Various modes of access:
@@ -29,7 +29,7 @@ General purpose -
 * Recommended for majority of workloads
 * Lowest latency per file operation but limited to 7000 IOPS 
 Max I/O
-* Recomeneded for scale out workloads  / data heavy
+* Recommended for scale out workloads  / data heavy
 * Slightly high  latency per file operation but unlimited  IOPS 
 
 ### Throughput  modes:
@@ -38,14 +38,14 @@ Bursting throughput
 * default 
 * Variable throughput demands 
 
-Provisioned throuhput
+Provisioned throughput
 * Set the throughput independent of file system size
 * You know the throughput required
 * higher throughput vs storage ratio  
 * Separate throughput charge  
 
-### Provisioned thoughput mode specialities:
-1. Proviiosned throuhput independent of data stored  
+### Provisioned throughput mode specialties:
+1. Provisioned throughput independent of data stored  
 2.  Increase as often as you want
 3. Switch or decrease once every 24 hours  
 
@@ -53,8 +53,8 @@ Provisioned throuhput
 Automated lifecycle management  
 
 ### Security model
-*  Control network traffice using SG and NACLs
+*  Control network traffic using SG and NACLs
 * Control file and directory access using POSIX permissions
-*  COntrol administrative access 
+*  Control administrative access 
 *  Encrypt data at rest(using KMS) and in transit (SSl or improved TLS)
 
