@@ -203,11 +203,11 @@ The AWS Trusted Advisor is like having your own AWS specialist constantly lookin
 
 From here it can displays checks for up to **47 different elements** across **4 different areas**:
 
-Cost optimization
-Security
-Fault Tolerance
-Performance Improvement
-
+Cost optimization. 
+Security. 
+Fault Tolerance. 
+Performance Improvement. 
+**COPISEFATO**
 ***
 
 
