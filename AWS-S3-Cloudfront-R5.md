@@ -13,7 +13,7 @@ Used for :
 * Objects are cached for the life of the TTL
 * You can clear cached objects but you will be charged
 
-
+Important: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html  
 ### Cloudfront:
 
 Yes. You do not need to make any changes to your CloudFront distributions; this feature is enabled by default for all new and existing CloudFront distributions. 
