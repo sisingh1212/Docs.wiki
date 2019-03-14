@@ -7,7 +7,7 @@ AWS Storage Gateway, by default, uploads data using SSL and provides data encryp
 
 This service enables you to securely storage data to AWS cloud for scalable and cost efffective storage.
 
-
+https://tutorialsdojo.com/aws-cheat-sheet-aws-storage-gateway/   
 * Software applicance is available for download as a VMI that you istall on a host in your datacenter.
 
 * Supports VMWare ESXi or Microsoft Hyper V.
