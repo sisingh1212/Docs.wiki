@@ -30,10 +30,10 @@ Metrics for requests, errors,  throttles.
 Amazon cloud watch logs. 
 x ray integration. 
 
-Lambda execution models:
-Synchronous (push) -  Amazon API gateway  to  lambda. 
-Asynchrounous (Events) -    SNS or S3  Lambda. 
-Poll based -  Amazon dynamo  db or Kinesis  or SQS are polled by lambda service  and in case of changed  lambda is invoked. 
+Lambda execution models:  
+**Synchronous (push)** -  Amazon API gateway  to  lambda.   
+**Asynchrounous (Events)** -    SNS or S3  Lambda.   
+**Poll based** -  Amazon dynamo  db or Kinesis  or SQS are polled by lambda service  and in case of changed  lambda is invoked. 
 
 Use cases:
 Web application:Satis websites, complex web apps, packages for flask and espresso. 
