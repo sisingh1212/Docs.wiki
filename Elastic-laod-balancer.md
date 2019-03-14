@@ -7,7 +7,7 @@ Distributes application traffic to multiple targets - EC2 instances, IP addresse
 
 |Application|Network|Classic|
 |-----------|-------|-------|
-|Operating at request level|suitable for high throughput/millions of request|both layer 7 and layer 4 (not feautur e rich)|
+|Operating at request level|connection level - suitable for high throughput/millions of request|both layer 7 and layer 4 (not feautur e rich)|
 |HTTPS/HTTPs|TCP|both http/s and TCP|
 |Terminates yr connections|Assign static IP- Elastic IP-whitelist firewall||
 |Feature rich load balancer|Preservation of the source IP||
