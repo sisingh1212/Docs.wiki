@@ -44,7 +44,7 @@ Network loadbalancer -
 Along with application health check , there is network healthchekcs
 It has flow logs instead of access logs 
 
-
+![](https://github.com/sisingh1212/Docs/blob/master/differents.png)
 
 
 
