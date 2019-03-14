@@ -23,7 +23,7 @@ Distributes application traffic to multiple targets - EC2 instances, IP addresse
 
 ***
 Load balancer >> Listener(port and protocol) >> Target groups  
-Virtual grouping of targets(EC2, IP and containers), targets in a a target group should be homogeneous  
+Virtual grouping of targets(EC2, IP and containers),lambda function as targets in a a target group should be homogeneous  
 Health check is configured on target groups, associate autoscaling to target grp and scale target groups individually.  
 Target can be associated with different target groups.
 Rules - conditions and actions 
