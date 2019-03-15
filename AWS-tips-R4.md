@@ -222,10 +222,10 @@ price for CloudFront data transfer is lower than the price for Amazon S3 data tr
 
 you can specify an :
 Amazon S3 bucket or 
-a MediaStore container,
-a MediaPackage channel, 
+a MediaStore container,  
+a MediaPackage channel,   
 
-or a custom origin:  
+or a custom origin:    
 such as an Amazon EC2 instance or your own HTTP web server.
 
 ***
@@ -291,13 +291,13 @@ Attach load balancer:
 Adding > added and >> in - service state  
 After load balancer inters In-Service state only ELB can terminate  replace instances  
 If connection draining is enabled ELB wait for in - flight requests  complete or for maximum timeout to expire  
-Connection draining  not enabled on classic load balancer by default and needs to be enabled
-**ELB sends data about ELB and instances to cloud watch**
-**Cloudwatch collects performance data of the instances and present it as metrics**
-** After you attach a load balancer to your Auto Scaling group, you can create scaling policies that use Elastic Load Balancing metrics to scale your application automatically.**
+Connection draining  not enabled on classic load balancer by default and needs to be enabled  
+**ELB sends data about ELB and instances to cloud watch**.  
+**Cloudwatch collects performance data of the instances and present it as metrics**  
+After you attach a load balancer to your Auto Scaling group, you can **create scaling policies** that use **Elastic Load Balancing metrics** to scale your application automatically.
 
-create a load balancer in the same region as the Auto Scaling group
-When you enable Auto Scaling group metrics, Auto Scaling sends sampled data to CloudWatch every minute.
+create a load balancer in the same region as the Auto Scaling group  
+When you enable Auto Scaling group metrics, Auto Scaling sends sampled data to CloudWatch every minute.  
 
 
 use the put-metric-alarm command to update each alarm. 
@@ -313,7 +313,7 @@ However, **you can optionally configure the Auto Scaling group to use Elastic Lo
 
 When the alarm changes to the ALARM state and remains in that state for a number of periods, it invokes one or more actions. The actions can be a message sent to an Auto Scaling group to change the desired capacity of the group.
 
-
+https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-add-elb-healthcheck.html
 Amazon SNS can deliver notifications as **HTTP or HTTPS POST**, **email** (SMTP, either plaintext or in JSON format), or as a **message posted to an Amazon SQS queue**
 
 ***
