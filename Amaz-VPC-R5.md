@@ -62,6 +62,11 @@ An IP address assigned to a running instance can ****only be used again****
 ### Security   
 Amazon EC2 security groups can be used to help secure instances within an Amazon VPC   
 Security groups in a VPC enable you to specify both inbound and outbound network traffic that is allowed to or from each Amazon EC2 instance.  
+Security rules always allows, if there is no security group listed that means all traffic is denied.   
+* Security rules format:
+1. Protocol
+2. Port
+3. Origin - Ip or subnet 
 
 In addition to security groups, network traffic entering and exiting each subnet can be allowed or denied via network Access Control Lists (ACLs).   
 
