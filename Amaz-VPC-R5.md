@@ -232,7 +232,8 @@ SG control what can and cannot access our instances that reside in the VPC.
 
 
 ****NACL**** Optional layer of security for VPC that acts as a firewall for controlling traffic in and out of one or more subnets. 
-NACL is placed between route table and subnet  
+NACL is placed between route table and subnet   
+u need to specify  Source IP, protocol, port   AND allow or deny
 
 ![NACLvsSG](https://github.com/sisingh1212/Docs/blob/master/NACL_SG.jpg) 
 
