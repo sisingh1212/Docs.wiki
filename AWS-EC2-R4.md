@@ -505,6 +505,14 @@ Cluster placement groups are recommended for applications that benefit:
 * if the majority of the network traffic is between the instances  
 * A placement group can span peered VPCs in the same Region.  
 
+|Cluster|Partitioned|Spread|
+|----------|-------------|----------|
+|Clusters in to low latency groups n a **single AZ** |Group of instances spread across partitions, instances in one partition does not share underlying hardware with instances in another partition|Each placed in distict underlying hardware|
+|Can span peer VPC in same region|7 partitions per AZ, number of instances is limited by your account, **can span multiple AZ in a region**|Can span multiple AZ; 7 instance per AZ per group|
+|non blocking, non oversubscribed, fully bi directions connectivity|Used for large distributed and replicated workloads, hadoop, hbase cassandra to avoid correlated failures|Critical instances that needs to be kept separate from each other, suitable for launching mized instances type and launching instances overtime|
+||Offers visibility in partitions, only API/CLI||
+|Can launch multiple instacne types but reduces liklihood that he required capacity would be available|max of 2 partitions for dedicated intances||
+
 The chief benefit of a cluster placement group, **in addition to a 10 Gbps flow limit**, is **the non-blocking, non-oversubscribed, fully bi-sectional nature of the connectivity**. 
 
 single Availability Zone that are placed into a partition placement group with three partitions, Partition 1, Partition 2, and Partition 3. Each partition comprises multiple instances. The instances in each partition do not share underlying hardware with the instances in the other partitions, limiting the impact of hardware failure to only one partition.   
