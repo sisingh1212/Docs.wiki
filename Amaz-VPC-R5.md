@@ -84,7 +84,7 @@ Yes. Instances in one region can communicate with each other using Inter-Region 
 4. Starting at what time and ending at what time
 5. Was the attemt allows or denied 
 6. Was the data logged successfully.  
-
+Output goes to cloud-watch logs
 Subnet cant span availability zones
 When you launch an Amazon EC2 instance, you must specify the subnet in which to launch the instance. The instance will be launched in the Availability Zone associated with the specified subnet.
 
