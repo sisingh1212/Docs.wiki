@@ -579,6 +579,9 @@ If error is StatusCheckFailed_Instance then set action as reboot  the instance
 1. ENA (100 GBPS)and Virtual function interface(10 GBps)(CDRIM- C3,4, D2,R3, I2, M4). 
 **Enhanced networking is supported only for HVM instances. Enabling enhanced networking with a PV instance can make it unreachable.**
 
+If you lose connectivity while enabling enhanced networking, the ixgbevf module might be incompatible with the kernel. Try installing the version of the ixgbevf module included with the distribution of Linux for your instance.
+
+  
 
 
 
