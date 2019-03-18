@@ -74,7 +74,16 @@ network ACLs perform stateless filtering while security groups perform stateful 
 
 Yes. Instances in one region can communicate with each other using Inter-Region VPC Peering, public IP addresses, NAT gateway, NAT instances, VPN Connections or Direct Connect connections.  
 
-### You can use the Amazon VPC Flow Logs feature to monitor the network traffic in your VPC.
+### You can use the Amazon VPC Flow Logs feature to monitor the network traffic in your VPC.  
+* Additional layer of security. 
+* Forensic data capture. 
+* Logs every connection:
+1. Who is connected or tried to connect and to whom. 
+2. What ports are connected. 
+3. Using what protocol. 
+4. Starting at what time and ending at what time
+5. Was the attemt allows or denied 
+6. Was the data logged successfully.  
 
 Subnet cant span availability zones
 When you launch an Amazon EC2 instance, you must specify the subnet in which to launch the instance. The instance will be launched in the Availability Zone associated with the specified subnet.
