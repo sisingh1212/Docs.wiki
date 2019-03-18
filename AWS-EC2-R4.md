@@ -571,6 +571,14 @@ If error is StatusCheckFailed_System then set action as recover the instance
 If error is StatusCheckFailed_Instance then set action as reboot  the instance
 
 
+***
+### Enhanced networking:
+* Uses single ROV(root I/O virtualization)
+* Provides high I/O with reduced CPU usage; provides high bandwdth ,high PPS, and low inter instacne latencies. 
+* Types:
+1. ENA (100 GBPS)and Virtual function interface(10 GBps)(CDRIM- C3,4, D2,R3, I2, M4). 
+**Enhanced networking is supported only for HVM instances. Enabling enhanced networking with a PV instance can make it unreachable.**
+
 
 
 
