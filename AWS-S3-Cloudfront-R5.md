@@ -226,4 +226,8 @@ Remove permission for anyone else to use Amazon S3 URLs to read the files.
 ### Query string parameters 
 For RTMP distributions, you cannot configure CloudFront to forward query string parameters to your origin. If you have an RTMP distribution, before CloudFront forwards a request to the origin server, it removes any query string parameters. [Query string parameters](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html)
 
+Amazon S3 and some HTTP servers do not process cookies. Do not configure CloudFront cache behaviors to forward cookies to an origin that doesn't process cookies, or you'll adversely affect cacheability and, therefore, performance   
 
+***
+
+The CloudFront **geo restriction** (blacklist or whitelist) feature lets you control distribution of your content at **the country leve**l for all files that you're distributing with a given web distribution. If you have geographic restrictions on where your content can be distributed and the restrictions don't follow country boundaries, or if you want to limit access to only some of the files that you're distributing through CloudFront, you can combine CloudFront with a **third-party geolocation** service. This can allow you to control access to your content based not only on country but also based on city, zip or postal code, or even latitude and longitude.
