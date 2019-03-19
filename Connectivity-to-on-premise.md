@@ -1,3 +1,5 @@
+[YT link](https://www.youtube.com/watch?v=LNYY3bMSiHM)
+
 Connectivity options
 ![](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-19%20at%206.06.52%20PM.png)
 
