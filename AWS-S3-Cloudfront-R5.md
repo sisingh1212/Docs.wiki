@@ -183,3 +183,18 @@ AWS sheiled advacned - layer 3,4
 AWS cerificate manager  
 AWS config  
  AWS cloudwatch  
+
+***
+
+ If u are using Amazon **S3 bucket** configured as a **website endpoint**, you must set it up with **CloudFront as a custom origin** and you can't use the origin access identity feature . You can restrict access to content on a custom origin by using **custom headers**.  
+Forwarding custom headers only applies to web distributions.  
+You can configure CloudFront to include custom headers whenever it forwards a request to your origin. [document_link](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/forward-custom-headers.html#forward-custom-headers-restrict-access)  
+ you can use custom headers to prevent users from bypassing CloudFront and requesting content directly from your origin.  
+
+You can control user access to your private content in two ways, as shown in the following illustration:
+
+* Restrict access to files in CloudFront edge caches
+
+* Restrict access to files in your Amazon S3 bucket (unless you've configured it as a website endpoint)  
+
+
