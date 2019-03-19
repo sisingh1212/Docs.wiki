@@ -162,3 +162,6 @@ Amazon CloudFront has two pricing components: regional data transfer out (per GB
 
 
 Note that if you use an AWS service as the origin (for example, Amazon S3, Amazon EC2, Elastic Load Balancing, or others), data transferred from the origin to edge locations (i.e., Amazon CloudFront “origin fetches”) will be free of charge. For web distributions, data transfer out of Amazon CloudFront to your origin server will be billed at the “Regional Data Transfer Out of Origin” rates.
+
+
+Perfect forward secrecy - used by cloudfront as well as ELB
