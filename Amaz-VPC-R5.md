@@ -181,6 +181,7 @@ Amazon Virtual Private Cloud (VPC) ClassicLink allows EC2 instances in the EC2-C
 
 Allows customers to access services hosted on AWS in high available and scaleable manner, while keeping all the network traffic within AWS network
 
+Also used for connecting consumer VPC to AWS service
 
 Well, there are few small details one needs to be aware of: AWS PrivateLink only allows the consumer of the service to initiate request to the provider (unidirectional). If you need bi-directional connectivity, then maybe VPC peering is a better choice.  In addition, traffic to the PrivateLink is load balanced so it inherits many of the restrictions of the load balancers. For example, only TCP traffic is supported for the PrivateLink service.  
 ****Service user**** create interface type VPC endpoints for services that are powered by PrivateLink.
@@ -189,7 +190,7 @@ These service endpoints will appear as Elastic Network Interfaces (ENIs) with pr
 
 Once these endpoints are created, any traffic destined to these IPs will get privately routed to the corresponding AWS services.
 ![PL](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-19%20at%204.40.58%20PM.png)
-* Eliminates the need of NAT, VPN, proxy devices
+* Eliminates the need of NAT, VPN, proxy devices, IGW  
 * Can operate across VPCs that have overlapping IP spaces
 
 As a ****service owner**** , you can onboard your service to AWS PrivateLink by establishing a Network Load Balancer (NLB) to front your service
