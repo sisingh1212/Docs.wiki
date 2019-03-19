@@ -44,6 +44,11 @@ Amazon CloudFront does not cache the responses to POST, PUT, DELETE, and PATCH r
 
 **HTTP/2 is automatically enabled for all new CloudFront distributions**.
 
+### Signed URL signed cookies and query string parameter
+![](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-19%20at%2012.36.38%20PM.png)
+signed URL - IP, start time, end time
+
+WAF - Block and allow content based on based on characterirtics of HTTP request
 
 
 **WebSocket is a real-time communication protocol** that provides **bidirectional communication between a client and a server over a long-held TCP connection**. By using a persistent open connection, the client and the server can send real-time data to each other without the client having to frequently reinitiate connections checking for new data to exchange. WebSocket connections are often used in **chat applications, collaboration platforms, multiplayer games, and financial trading **platforms. 
@@ -97,7 +102,10 @@ When you **create or modify** a CloudFront distribution, you can **enable access
 
 Yes. Amazon CloudFront supports **cost allocation tagging**. 
 
-
+Performance and security  enhancements:
+* SSL TLS optimization
+* OCSP Stapling
+* Perfect forward secrecy
 
 **Lambda@Edge** allows you to run **code at global AWS edge locations without provisioning or managing servers**, responding to end users at the lowest network latency. You just upload your Node.js code to AWS Lambda and configure your function to be triggered in response to Amazon CloudFront requests (i.e., when a viewer request lands, when a request is forwarded to or received back from the origin, and right before responding back to the end user). The code is then ready to execute at every AWS edge location when a request for content is received, and scales with the volume of requests across CloudFront edge locations.
 
