@@ -275,7 +275,7 @@ NLB doesn’t have to be “pre-warmed” before traffic arrives.
 
 Network Load Balancer is tightly integrated with other AWS managed services such as Auto Scaling, ECS (Amazon EC2 Container Service), and CloudFormation. 
 
-
+An Auto Scaling group can contain Amazon EC2 instances from multiple Availability Zones within the same Region. However, an Auto Scaling **group can't contain instances from multiple Regions**.
 
 It also supports static and elastic IP addresses and load balancing to multiple ports on the same instance.
 
