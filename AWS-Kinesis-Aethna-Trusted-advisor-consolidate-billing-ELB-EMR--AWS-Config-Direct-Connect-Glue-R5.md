@@ -459,7 +459,7 @@ AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access p
 
 AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC in your account in any other public Region   
 
-**Multiple AWS accounts can share  a Direct connection connection**    
+**Multiple AWS accounts can share  a Direct connection connection but not direct connection gateway**    
 
 You can therefore use a **single AWS Direct Connect connection to build multi-Region services**.
 
@@ -535,7 +535,12 @@ You can use an AWS Direct Connect gateway to connect your AWS Direct Connect con
 Direct connect gateway - only used for VPC attachment, no public connectivity  
 Non inter VPC connecttions
 Helps connect 10 VGWs(VPCs), all in same account  
-You cannot create a public virtual interface to a Direct Connect gateway.  
+You cannot create a public virtual interface to a Direct Connect gateway. 
+you cannot access gateway vpc endpoints using direct connect gatway, however it allows interface vpc endpoints
+  
+Public virtual interface - allows connectivity of aws public services to direct connect across all aws regions.
+ 
+
 
 ***
 ### Amazon Cognito:  
