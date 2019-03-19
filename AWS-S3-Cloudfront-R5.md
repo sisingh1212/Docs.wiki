@@ -214,11 +214,6 @@ One part of a signed URL or a signed cookie is hashed and signed using the priva
 
 **Restricting Access to Files in Amazon S3 Buckets**
 You can optionally secure the content in your Amazon S3 bucket so users can access it through CloudFront but cannot access it directly by using Amazon S3 URLs. This prevents anyone from bypassing CloudFront and using the Amazon S3 URL to get content that you want to restrict access to. This step isn't required to use signed URLs, but we recommend it. Be aware that this option is only available if you have not set up your Amazon S3 bucket as as website endpoint.
-
-***
-### Query string parameters 
-For RTMP distributions, you cannot configure CloudFront to forward query string parameters to your origin. If you have an RTMP distribution, before CloudFront forwards a request to the origin server, it removes any query string parameters. [Query string parameters](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html)
-
 To require that users access your content through CloudFront URLs, you perform the following tasks:
 
 Create a special CloudFront user called an origin access identity.
@@ -226,3 +221,9 @@ Create a special CloudFront user called an origin access identity.
 Give the origin access identity permission to read the files in your bucket.
 
 Remove permission for anyone else to use Amazon S3 URLs to read the files.
+
+***
+### Query string parameters 
+For RTMP distributions, you cannot configure CloudFront to forward query string parameters to your origin. If you have an RTMP distribution, before CloudFront forwards a request to the origin server, it removes any query string parameters. [Query string parameters](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html)
+
+
