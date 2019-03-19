@@ -199,7 +199,8 @@ As a ****service owner**** , you can onboard your service to AWS PrivateLink by 
 
 create a PrivateLink service to register with the NLB. 
 
-
+As a proxy:
+![Proxy ](https://github.com/sisingh1212/Docs/blob/master/VPCE_VPC_peering.png)
 
 Amazon Elastic Compute Cloud (EC2), Elastic Load Balancing (ELB), Kinesis Streams, Service Catalog, EC2 Systems Manager, and Amazon SNS.  Support private link
 
