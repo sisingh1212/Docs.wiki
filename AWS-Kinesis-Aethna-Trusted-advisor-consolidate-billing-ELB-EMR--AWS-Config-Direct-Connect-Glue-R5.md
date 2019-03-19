@@ -443,7 +443,9 @@ Config merely watches and reports on instances of rules being violated. It doesn
 ***
 ### Direct Connect
 ************
-Direct connect
+Direct connect - 
+* Direct connect connection - **multiple account , multiple regions**
+* Direct connect gateway - **multiple regions, but not multiple accounts**
 *************
 https://www.youtube.com/watch?v=DXFooR95BYc  and http://aws-de-media.s3.amazonaws.com/images/AWS_Summit_2018/June7/Coral/AWS%20Direct%20Connect%20Deep%20Dive.pdf  
 ![DC](https://github.com/sisingh1212/Docs/blob/master/Direct_connect.png)
