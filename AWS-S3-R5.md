@@ -167,8 +167,9 @@ An Amazon VPC Endpoint for Amazon S3 is a logical entity within a VPC that allow
 
 ### Bucket characteristics:
 * When we create a bucket - objects and buckets are not public
-* To make public:(****Block public access settings can be applied on account level as well****)
+* To make public:(****Block public access settings can be applied on account level as well****). 
 
+All objects and buckets by default are private. **The presigned URLs are useful** if you want your user/customer to be able to upload a specific object to your bucket, but you don't require them to have AWS security credentials or permissions.   
 Edit Public access settings
 Uncheck Manage public ACLs
 Uncheck Manage Public Bucket policy
