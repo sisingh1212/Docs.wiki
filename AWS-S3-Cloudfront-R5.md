@@ -103,7 +103,7 @@ When you **create or modify** a CloudFront distribution, you can **enable access
 Yes. Amazon CloudFront supports **cost allocation tagging**. 
 
 Performance and security  enhancements:
-* SSL TLS optimization
+* SSL session tickets
 * OCSP Stapling
 * Perfect forward secrecy
 
