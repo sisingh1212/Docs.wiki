@@ -173,3 +173,13 @@ Note that if you use an AWS service as the origin (for example, Amazon S3, Amazo
 
 
 Perfect forward secrecy - used by cloudfront as well as ELB
+
+
+![](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-19%20at%201.39.31%20PM.png)
+
+Additional security features:
+WAF - layer 7  
+AWS sheiled advacned - layer 3,4  
+AWS cerificate manager  
+AWS config  
+ AWS cloudwatch  
