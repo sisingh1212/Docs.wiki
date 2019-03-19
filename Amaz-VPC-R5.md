@@ -203,7 +203,7 @@ As a proxy:
 ![Proxy ](https://github.com/sisingh1212/Docs/blob/master/VPCE_VPC_peering.png)
 
 Amazon Elastic Compute Cloud (EC2), Elastic Load Balancing (ELB), Kinesis Streams, Service Catalog, EC2 Systems Manager, and Amazon SNS.  Support private link
-Also, you can use private link to access services in AWS from on prem - from on prem connect to a vpc via direct connect or VPN and then create a VPC endpoint on the connectted voc, now from this vpc endpoint connect to NLS of the vpc which is acting as service provider
+Also, you can use private link to access services in AWS from on prem - from on prem connect to a vpc via direct connect or VPN and then create a VPC endpoint on the connectted voc, now from this vpc endpoint connect to NLS of the vpc which is acting as service provider - **when u dont need layer 3 access with onprem and AWS**
 
 
 You can have:
