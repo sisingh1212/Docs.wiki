@@ -188,8 +188,9 @@ Well, there are few small details one needs to be aware of: AWS PrivateLink only
 These service endpoints will appear as Elastic Network Interfaces (ENIs) with private IPs in your VPCs.
 
 Once these endpoints are created, any traffic destined to these IPs will get privately routed to the corresponding AWS services.
-
-
+![PL](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-19%20at%204.40.58%20PM.png)
+* Eliminates the need of NAT, VPN, proxy devices
+* Can operate across VPCs that have overlapping IP spaces
 
 As a ****service owner**** , you can onboard your service to AWS PrivateLink by establishing a Network Load Balancer (NLB) to front your service
 
