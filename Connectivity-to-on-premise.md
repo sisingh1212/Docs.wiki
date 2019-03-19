@@ -3,6 +3,10 @@ Connectivity options
 
 
 ### Transit gateway - multi account support
+VPN consolidation and peering for 1000 os vpcs
 Hub and spoke network designs
 Transit gateway hub
 can have multiple route tables
+
+when you want  a vpn connection to multiple vpcs
+![](https://github.com/sisingh1212/Docs/blob/master/trasitgateway.png)
