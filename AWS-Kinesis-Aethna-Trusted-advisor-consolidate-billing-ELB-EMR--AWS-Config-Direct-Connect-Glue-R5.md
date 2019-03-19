@@ -457,7 +457,7 @@ AWS Direct Connect locations in public Regions or AWS GovCloud (US) can access p
 
 AWS Direct Connect connections in public Regions or AWS GovCloud (US) can be configured to access a VPC in your account in any other public Region   
 
-Multiple AWS accounts can share  a Direct connection connection.  
+**Multiple AWS accounts can share  a Direct connection connection**    
 
 You can therefore use a **single AWS Direct Connect connection to build multi-Region services**.
 
@@ -472,9 +472,9 @@ Alternatively, you can create a **public virtual interface** for your AWS Direct
 
 Particularly for **enterprises that cannot use the public Internet to transfer data** for fear of compliance concerns, Direct Connect is a helpful workaround.
 
-WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is **significantly more expensive** as compared to a VPN.
+WS Direct Connect can be used as a replacement for a VPN connection over the public internet, to connect customer networks with AWS. The Direct Connect is likely to provide a more reliable level of performance however it is **significantly more expensive** as compared to a VPN.  
 https://www.youtube.com/watch?v=LNYY3bMSiHM ALL THE CONNECTION OPTIONS EXPLAINED
-SITE TO SITE VPN  
+SITE TO SITE VPN   
 The hardware only VPN uses a hardware VPN device to connect the virtual private gateway on the AWS end to a customer VPN gateway on the customers end, via IPsec VPN tuneels.
 
 If your servers are in a major data center but not in EC2, you might consider using **DirectConnect ports to get significantly higher bandwidth** (you pay per port). 
