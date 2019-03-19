@@ -267,7 +267,7 @@ Versioning
 Policy and acl
 
 CORS - Cross origin resource sharing - Supports configuring your bucket to allow cross-origin requests 
-
+options(Access control request headers) , get put  methods should be allowedorigins
 Logging-
 
 
