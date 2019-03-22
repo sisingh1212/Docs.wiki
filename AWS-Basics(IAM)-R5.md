@@ -35,8 +35,14 @@ Role - Secure way to grant access to entities you trust.
 
 ***
 
+### Within account policies
+![](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-22%20at%205.14.06%20PM.png)
 
+***
 
+Across account policies
+![](https://github.com/sisingh1212/Docs/blob/master/Screen%20Shot%202019-03-22%20at%205.18.54%20PM.png)
+***
 
 ### IAM
 An IAM role is an IAM entity that defines a set of permissions for making AWS service requests. I
