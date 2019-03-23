@@ -41,7 +41,9 @@ An application is the primary resource in Kinesis Analytics that you can create 
 
 Analytics can reference a file from S3 for comparison etc 
 
-As mentioned earlier, Kinesis Analytics outputs its results to either Kinesis Streams or Kinesis Firehose(S3, Reshift, Elasticsearch).
+As mentioned earlier, Kinesis Analytics outputs its results to either Kinesis Streams or Kinesis Firehose(S3, Reshift, Elasticsearch).  
+
+kinesis quick overview - https://www.youtube.com/watch?v=jKPlGznbfZ0
 ***
 
 ***
