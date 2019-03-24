@@ -690,4 +690,7 @@ This design requires the customer to deploy, configure, and manage EC2-based VPN
 Note that this design will generate additional data transfer charges for traffic traversing the transit VPC: data is charged when it is sent from a spoke VPC to the transit VPC, and again from the transit VPC to the on-premises network or a different AWS Region.  
 
 
-### 
+***
+
+### VPC sharing
+VPC sharing allows customers to **share subnets** with **other AWS accounts** within the **same AWS Organization**. 
