@@ -193,8 +193,9 @@ Best of infrequently access data
 
 * take advantage of the capacity reservation, then you should buy an RI in a specific Availability Zone.
 
-PIAZTTo- Platform(linux), I - instance type, AZ- avail zone, T - Tenancy, T - term, O - offering  
-modify yes - AZ, networking, instance size   
+**Reserved instances**: POP-IT-T2 - Platform, Offering, Payment options, Inst, Type, Tenancy, Term
+_Not sure - PIAZTTo- Platform(linux), I - instance type, AZ- avail zone, T - Tenancy, T - term, O - offering  _
+_modify yes - AZ, networking, instance size   _
 
 * Yes, you can modify the Availability Zone of the RI, change the scope of the RI from Availability Zone to region (and vice-versa), change the network platform from EC2-VPC to EC2-Classic (and vice versa) or modify instance sizes within the same instance family (on the Linux/Unix platform).
 
