@@ -193,7 +193,7 @@ Best of infrequently access data
 
 * take advantage of the capacity reservation, then you should buy an RI in a specific Availability Zone.
 
-**Reserved instances**: POP-IT-T2 - Platform, Offering, Payment options, Inst, Type, Tenancy, Term
+**Reserved instances**: POP-IT-T2 - Platform, Offering, Payment options, Inst, Type, Tenancy, Term  
 _Not sure - PIAZTTo- Platform(linux), I - instance type, AZ- avail zone, T - Tenancy, T - term, O - offering  _
 _modify yes - AZ, networking, instance size   _
 
