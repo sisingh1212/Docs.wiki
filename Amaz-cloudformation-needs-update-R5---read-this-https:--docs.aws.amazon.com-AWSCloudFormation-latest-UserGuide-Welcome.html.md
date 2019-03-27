@@ -14,7 +14,15 @@ Template-Driven Provisioning
 Elastic Beanstalk is intended to make developers' lives easier. CloudFormation is intended to make systems engineers' lives easier.
 
  It's simply a way to define all the resources needed for deployment in a huge JSON file. So a CloudFormation template might actually create two ElasticBeanstalk environments (production and staging), a couple of ElasticCache clusters, a DyanmoDB table, and then the proper DNS in Route53. I then upload this template to AWS, walk away, and 45 minutes later everything is ready and waiting. 
+***
 
+**Stack creation options: RPMCOM**
+Resource(Mandatory)
+P- Parameter - Dynamic input
+M - Mapping
+C - Conditional
+O- Output
+M - Matadata
 ***
 ### Cloudformation
 AWS CloudFormation is a service that gives developers and businesses an easy way to create a collection of related AWS resources and provision them in an orderly and predictable fashion.
