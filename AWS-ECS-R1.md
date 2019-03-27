@@ -1,6 +1,17 @@
 https://aws.amazon.com/ecs/resources/#Demo_videos  
 
-Highly **scalable and high performance** **CONTAINER MANAGEMENT SERVICE** which supports docker  on a **managed cluster of EC2 instances**.  
+Highly **scalable and high performance** **CONTAINER MANAGEMENT SERVICE** which supports docker  on a **managed cluster of EC2 instances**.
+
+***
+ECS agent and ECS config file
+Use ECS ready AMI(which still needs config file)  
+ECS config file - /etc/ecs/ecs.config  
+1. ECS_Cluster - to which cluster it belongs
+1.ECS_ENgine_Auth_Data - Private repository
+1. ECS_aVailable_Logging Driver - data needs to be send to cloudwatch
+1. ECS_ENABLR_TASK_IAM_Role  
+
+***  
 
 Eliminates the need of you to install, operate and scale your won cluster management infrastructure.  
 
