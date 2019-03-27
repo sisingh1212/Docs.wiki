@@ -7,9 +7,10 @@ By using information collected by CloudTrail, you can determine **what requests*
 
 Following actions are supported:  
 
-AssumeRole - returns set of temporary security credntials to access AWS resource you might not have normall access to.  
+**AssumeRole** - returns set of temporary security credntials to access AWS resource you might not have normall access to.  
 temporary credentials consist of an access key ID, a secret access key, and a security token.  
-you use AssumeRole for cross-account access or federation  
+
+**you use AssumeRole for cross-account access or federation**  
 
 **You cannot use AWS account root user credentials to call AssumeRole**.  
 the temporary security credentials created by AssumeRole last **for one hour**.
