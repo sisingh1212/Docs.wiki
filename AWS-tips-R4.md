@@ -400,8 +400,30 @@ Initiate a retrieval job.
 After the job completes, download the bytes of data.  
 
 A vault is a container for storing archives. You can delete an Amazon S3 Glacier (Glacier) vault only if there are no archives in the vault as of the last inventory that Glacier computed and there have been no writes to the vault since the last inventory.  
+***
+AWS Step functions:
+Build serverless visual workflow  to orchestrate your lambda functions   
+Represent flow as JSOn state machine  
+Feautures - Sequence, parallel, conditions, timeout, error handling  
+Can integrate with EC2, ECS, on prem server and API Gateway   
+Max execution time 1 year  
 
+Use cases:
+* Order fullfillment
+* Data processing
+* 
 
+***
+Simple workflow service  
+* Coordinate work amongst applications  
+* Code runs on EC2(not serverless)
+* 1 year max runtime  
+* activity step ad decision step  
+* Human intervention step  
+* Order fullfillement from web to warehourse to delivery  
+**Step fucntions is recommended to be used for new applications, except:**
+* IF you need external siglas to intervene in the process  
+* If you need child processes that return values to parent processes  
 
 
 
