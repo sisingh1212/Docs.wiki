@@ -146,23 +146,23 @@ If you intend to keep your cluster running for a year or longer, you can save mo
 
 Amazon Redshift periodically takes incremental snapshots that track changes to the cluster since the previous snapshot.
 
-Automated snapshots - Amazon Redshift periodically takes snapshots of that cluster, usually every eight hours or following every 5 GB per node of data changes, or whichever comes first. 
+**Automated snapshots** - Amazon Redshift periodically takes snapshots of that cluster, usually every eight hours or following every 5 GB per node of data changes, or whichever comes first. 
 
-Automated snapshots are enabled by default when you create a cluster. 
+Automated snapshots are **enabled by default** when you create a cluster. 
 These snapshots are deleted at the end of a retention period. 
-Default retention period is one day  
+**Default retention period is one day**  
 To disable automated snapshots - set retention period to 1 day; once enabled all the current as well future snapshots are deleted.
 
-Automated snapshots cannot be deleted manually . Are automatically deleted once :  
+**Automated snapshots cannot be deleted manually** . Are automatically deleted once :  
 1. Retention period is  over.
 1. Cluster is deleted.
-1. Disbale aitomated snapshots  
+1. Disable automated snapshots  
 
 automated snapshot for a longer period, you can create a copy of it as a manual snapshot. 
 
-You can configure Amazon Redshift to automatically copy snapshots (automated or manual) for a cluster to another region.   
+You can **configure Amazon Redshift** to automatically copy snapshots (automated or manual) **for a cluster to another region**    
 
-The default retention period for copied snapshots is seven days. 
+The **default retention period** for **copied snapshots** is **seven days**. 
 
 
 You can disable automatic snapshot copy for a cluster at any time. When you disable this feature, snapshots are no longer copied from the source region to the destination region.   
