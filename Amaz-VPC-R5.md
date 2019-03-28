@@ -16,8 +16,7 @@ https://www.quora.com/What-are-the-important-whitepapers-to-study-for-AWS-Certif
 
 Amazon VPC lets you ****provision a logically isolated section of the Amazon Web Services (AWS) cloud where you can launch AWS resources in a virtual network**** that you define.  
 Custome defined virtual network within AWS cloud.  
-Virtual network closely resembles private DC with benefits of using AWS scalable infrastructure
-Enables to launch AWS resources into virtual network that you have defined
+
 Complete control over your Virtual networking environment including selection of IP address, subnets, routing tables and network gateways.You can also create hardware VPN between your corporate dc and  
 * VPC  ****leverage multiple layers of security**** including security groups and network access control lists  
 
