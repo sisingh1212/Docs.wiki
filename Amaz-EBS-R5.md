@@ -34,6 +34,9 @@ Snapshot works -- first time u take a snapshot - copy every modified block on yo
 deleting snapshots within that  volume sequence of snapshots, will only remove data which is exclusive to the snapshot.  
 There is a limit of five pending snapshots for a single gp2, io1, or Magnetic volume, and one pending snapshot for a single st1 or sc1 volume.  
 
+***
+An encrypted snapshot cant be shared as public, and can be shared with other AWS accounts, but you have to share the CMK associated with the snapshot in KMS to other accounts
+***
 # what to do with snapshot
 * Create AMI blueprint to launch more instances
 * Create new volumes either in same/diff AZ and you can create new size of volumes
