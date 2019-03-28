@@ -40,3 +40,4 @@ Traffic is routed to low latency servers
 
 default limit of 50 domani  names
 
+![alias](https://github.com/sisingh1212/Docs/blob/master/alias.png)
