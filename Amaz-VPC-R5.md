@@ -400,20 +400,6 @@ https://www.druva.com/blog/object-storage-versus-block-storage-understanding-tec
 In a pefect well architected system, the data base system will need to meet performance demands, availability needs and recoverability characteritics of a system
 
 
-Database systems and engines can be grouped into two major categories;
-Relational DBs - MySQL, Postgress, SQL Server, Oracle
-Unique number - Primary key
-
-Database columns contains a specfic attribute of the record
-
-Rel DB can be categorized as Online transaction processing, and Online Analytical processing
-
-Non relational( No SQL ) DBs
-
-***
-Route 53
-internet namespaces
-au, uk,com,gov
 
 
 
@@ -427,7 +413,7 @@ Resolver then awaits for response
 It may retranmits the query after timeout 
 It may fallback to querying a different name serer or different nming service entirely
 
-Reolution is a process by which resolvers and name servers ooperate to locate dta stored in DNS
+Reolution is a process by which resolvers and name servers co-operate to locate data stored in DNS
 
 
 resource records
