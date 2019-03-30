@@ -135,7 +135,7 @@ AWS Network ACLs are the network equivalent of the security groups we’ve seen 
 
 
 
-NACLs provide a ****rule-based tool**** for controlling network traffic ingress and egress at the ****protocol and subnet level.**** 
+NACLs provide a ****rule-based tool**** for controlling network traffic ingress and egress at the ****protocol and subnet level.****  dont forget ephemeral ports
 
 
 
