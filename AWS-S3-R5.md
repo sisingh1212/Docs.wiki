@@ -7,7 +7,9 @@ S3  is a global resource, **not dependent on regions **
 ****S3 Storage Classes can be configured at the object level**** and a single bucket can contain objects stored across S3 Standard, S3 Intelligent-Tiering, S3 Standard-IA, and S3 One Zone-IA  
 * Object storage - you save data files, pdfs , media files, **cant install oS, applications, DBs**  
 * Block storage - allows you to format the block and then partition it with the file system of your choice.
-
+***
+If an instance is not able to connect to S3 even if all settings are correct, u need to specify the region explicitely(if instance region is not us-east-1)
+***
 ### Basics:
 * S3 object based -  allows uploading files
 * Files can be from **0 Bytes to 5 TB**
