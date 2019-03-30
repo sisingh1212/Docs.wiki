@@ -428,3 +428,6 @@ Simple workflow service
 
 ***
 Enable Private DNS - Enable DNS hostname(default VPC/instance its always enabled, for non default new VPC need to enable it explicitely), enable dns support(enabled by default)
+
+***
+Section 16 udemy
