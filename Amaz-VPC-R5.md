@@ -23,10 +23,11 @@ Complete control over your Virtual networking environment including selection of
 1 vPC > 1 Regio > multiple As
 VPC is free, VPN connection si charged as well as NAT gateways'
 
-****Gateway VPC endpoints**** are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network.  
+****Gateway VPC endpoints**** are available only for AWS services including S3 and DynamoDB. These endpoints will add an entry to your route table you selected and route the traffic to the supported services through Amazon’s private network. 
+Needs a route table - rule gets added to the route table u select while creating VPC endpoint 
 
 ****Interface VPC endpoints**** - Interface type endpoints provide private connectivity to services powered by PrivateLink, being AWS services, your own services or SaaS solutions, and supports connectivity over Direct Connect 
-An interface endpoint is an **elastic network interface** with a **private IP address** that **serves as an entry point** for **traffic destined to a supported service**. 
+An interface endpoint is an **elastic network interface** with a **private IP address** that **serves as an entry point** for **traffic destined to a supported service**. Needs elastic IP as well as Security grps with private DNS enabled
 
 An interface VPC endpoint (interface endpoint) enables you to connect to services powered by AWS PrivateLink. These services include some AWS services, services hosted by other AWS customers and partners in their own VPCs (referred to as endpoint services), and supported AWS Marketplace partner services. The owner of the service is the **service provider**, and you, as the **principal creating the interface endpoint**, are the service consumer.  
  
