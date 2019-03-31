@@ -123,6 +123,7 @@ Transfer accelaration- fast and easy uses amazon cloudfrons globally distributed
 * Only new objects or  updated bucckets, not the existing buckets
 * Delete markers are not replicated
 * We can change the storge class while initiating a replication
+* Two regions , can be of same or doffferent account  
 ### Lifecycle management
 can have versionaing on or off for LCM
 * can be applied to current as well as previous version 
