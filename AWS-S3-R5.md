@@ -1,5 +1,9 @@
 # S3 Simple storage service   
+***
 
+S3 access logging both source and target bucket same rgion same account 
+***
+***
 Secure , durable, highly scalable object storage.  
 Simple web service to retrieve any amount of data from anywhere in the world.  
 S3  is a global resource, **not dependent on regions ** 
