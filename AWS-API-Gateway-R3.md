@@ -15,7 +15,7 @@ Websocket APIs
 Resource Method   
 
 
-Usage plans help you declare plans for third-party developers,  that restrict access only to certain APIs, define throttling and request quota limits, and associate them with API keys. You can also **extract utilization data on an per-API key** basis to analyze API usage and generate billing documents. 
+**Usage plans** help you declare plans for third-party developers,  that restrict access only to certain APIs, define throttling and request quota limits, and associate them with API keys. You can also **extract utilization data on an per-API key** basis to analyze API usage and generate billing documents. 
 
 Yes, you can apply a **Resource Policy to an API** to **restrict access** to a **specific Amazon VPC or VPC endpoint**. You can also give an **Amazon VPC or VPC endpoint** from a **different account** access to the **Private API using a Resource Policy**.
 
