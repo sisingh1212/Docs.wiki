@@ -38,13 +38,13 @@ You can use the **callback URL GET method** on the connection to identify if the
 https://www.youtube.com/watch?v=tIfqpM3o55s&t=54s - operating your serverless API
 ### Throttling
 
-API key level - configurable in usage plan. 
-Method level - configurable in stage settings 
-Account level   
+API key level - configurable in usage plan.   
+Method level - configurable in stage settings   
+Account level     
 
 Protect data from attacks  ^^
 
-Authorosers
+Authorizers
 Gateway responses. 
 ***
 
