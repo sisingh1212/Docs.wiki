@@ -432,4 +432,8 @@ Enable Private DNS - Enable DNS hostname(default VPC/instance its always enabled
 ***
 SQS FIFo has content based deduplication and grouping(only 1 worker is assigned)
 ***
+
+***
+RDS Read replica - Applications must update the connection string to leverage read replica(3 strings)
+***
 Section 16 udemy
