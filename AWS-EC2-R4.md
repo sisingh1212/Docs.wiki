@@ -355,7 +355,7 @@ In addition, a Reserved Instance has a number of attributes that determine how i
 
 After you purchase a Reserved Instance, you cannot cancel your purchase. However, you may be able to modify, exchange, or sell your Reserved Instance if your needs change.   
 
-Standard reserved instance: Some attributes can be modified -  instance size,  cannot be exchanged. Can be sold to reserved instance marketplace.
+Standard reserved instance: Some attributes can be modified -  instance size,  **cannot be exchanged**. Can be sold to reserved instance marketplace.
 
 Convertible reserved instance - can be exchanged with another convertible instance  with new attributes -  **family, OS(platform), or tenancy , can be modified as well**
 
