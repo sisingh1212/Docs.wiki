@@ -1,5 +1,7 @@
-Amazon DynamoDB is ideal for existing or new applications that need a **flexible NoSQL database with low read and write latencies** , and the ability to scale storage and throughput up or down as needed without code changes or downtime.
-Use cases require a highly available and scalable database because downtime or performance degradation has an immediate negative impact on an organization’s business, for e g. **mobile apps, gaming, digital ad serving, live voting and audience interaction for live events, sensor networks, log ingestion, access control for web-based content, metadata storage for Amazon S3 objects, e-commerce shopping carts, and web session management**
+Amazon DynamoDB is ideal for existing or new applications that need a **flexible NoSQL database with low read and write latencies** ,  
+and the **ability to scale storage and throughput up or down as needed** without **code changes or downtime**.
+Use cases require a highly available and scalable database because downtime or performance degradation has an immediate negative impact on an organization’s business,  
+for e g. **mobile apps, gaming, digital ad serving, live voting and audience interaction for live events, sensor networks, log ingestion, access control for web-based content, metadata storage for Amazon S3 objects, e-commerce shopping carts, and web session management**
 
 ### SUMMARY  - https://www.youtube.com/watch?v=KL-9auR9fes
 Table > Items(like rows, max size 400 KBs) > Attribute(can have 1 attribute 2 attribute or 100 of attributes )
