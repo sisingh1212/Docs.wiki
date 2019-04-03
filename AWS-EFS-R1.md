@@ -25,10 +25,10 @@ Data is replicated  within and across  multiple AZs
 
 ### Performance modes
 
-General purpose - 
+**General purpose** - 
 * Recommended for majority of workloads
-* Lowest latency per file operation but limited to 7000 IOPS 
-Max I/O
+* Lowest latency per file operation but limited to 7000 IOPS   
+**Max I/O**
 * Recommended for scale out workloads  / data heavy
 * Slightly high  latency per file operation but unlimited  IOPS 
 
