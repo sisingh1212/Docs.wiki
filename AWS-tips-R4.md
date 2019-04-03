@@ -429,6 +429,9 @@ Simple workflow service
 ***
 Enable Private DNS - Enable DNS hostname(default VPC/instance its always enabled, for non default new VPC need to enable it explicitely), enable dns support(enabled by default)
 
+If you use custom DNS domain names defined in a private hosted zone in Amazon Route 53, the enableDnsHostnames and enableDnsSupport attributes must be set to true.  
+
+
 ***
 SQS FIFo has content based deduplication and grouping(only 1 worker is assigned)
 ***
