@@ -33,12 +33,12 @@ Data is replicated  within and across  multiple AZs
 * Slightly high  latency per file operation but unlimited  IOPS 
 
 ### Throughput  modes:
-Bursting throughput
+**Bursting throughput**
 * Depends on size of the fie systems and increases with scales up o f fule system 
 * default 
 * Variable throughput demands 
 
-Provisioned throughput
+**Provisioned throughput**
 * Set the throughput independent of file system size
 * You know the throughput required
 * higher throughput vs storage ratio  
