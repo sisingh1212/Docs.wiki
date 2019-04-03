@@ -10,7 +10,7 @@ Memcached or Redis
 
 
 
-Memcached is a simple-to-use ****in-memory key/value store**** that can be used to store arbitrary types of data.
+**Memcached** is a simple-to-use ****in-memory key/value store**** that can be used to **store arbitrary types** of data.
 
 You can partition your cluster into shards and support parallelized operations for very high performance throughput. 
 
