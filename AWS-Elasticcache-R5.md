@@ -14,7 +14,12 @@ Memcached is a simple-to-use ****in-memory key/value store**** that can be used 
 
 You can partition your cluster into shards and support parallelized operations for very high performance throughput. 
 
+A **single Memcached cluster** can contain up to **20 nodes**.   
+**Redis clusters are always made up of a single node**; however, multiple clusters can be grouped into a **Redis replication group**.
 
+
+
+**new Memcached cluster always starts empty, while a Redis cluster can be initialized from a backup.**
 
 *** 
 
@@ -40,12 +45,7 @@ With the Redis engine, Amazon ElastiCache makes it easy to set up read replicas 
 
 
 
-A **single Memcached cluster** can contain up to **20 nodes**.   
-**Redis clusters are always made up of a single node**; however, multiple clusters can be grouped into a **Redis replication group**.
 
-
-
-**new Memcached cluster always starts empty, while a Redis cluster can be initialized from a backup.**
 
 
 
