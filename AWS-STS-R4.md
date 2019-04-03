@@ -87,7 +87,7 @@ VERY NICE - https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for
 
 * You are owner and proviing access to another account
 * Other account  provides you with External Id and account id
-*  In your account , you create a role (permission policy and trust policy) and specify the external id in your trust policy, also you assign the permissions to the particular account.
+*  In your account , you create a role (**permission policy and trust policy**) and specify the external id in your trust policy, also you assign the permissions to the particular account.
 * You get a ARN for this role you created in the above step, you pass on the ARN to the external user/account.
 * THey can call assumeRole:STS using ARna nd external id to get access to  your resources..  
 
