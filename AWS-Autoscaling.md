@@ -17,3 +17,8 @@ Attching an instance to auto caling group - running instance, instances AMI shou
 
 Because Amazon EC2 Auto Scaling attempts to launch new instances before terminating the old ones  
 
+***
+Launch template most part same as launch configuration; except:
+1. You can create versions of a template
+2. Use latest feature of EC2, like  T2 unlimited instances
+
