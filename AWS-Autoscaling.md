@@ -88,6 +88,7 @@ Amazon EC2 Auto Scaling can suspend processes for Auto Scaling groups that repea
 Suspend or resume scaling processes:
 ![suspend](https://github.com/sisingh1212/Docs/blob/master/suspecnd.JPG)
 
-
+***
+By default, basic monitoring is enabled when you create a launch template or when you use the AWS Management Console to create a launch configuration. Detailed monitoring is enabled by default when you create a launch configuration using the AWS CLI or an SDK.
 
 
