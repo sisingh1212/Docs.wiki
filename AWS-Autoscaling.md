@@ -81,6 +81,12 @@ Instane protection from scale in:
 * On Auto scaling group > actions > Instance protection 
 * Particula rinstance on auto scaling group > set delete protection  
 
+***
+Amazon EC2 Auto Scaling can suspend processes for Auto Scaling groups that repeatedly fail to launch instances. This is known as an administrative suspension. It most commonly applies to Auto Scaling groups that have been trying to launch instances for over 24 hours but have not succeeded in launching any instances. You can resume processes suspended for administrative reasons.
+
+***
+Suspend or resume scaling processes:
+![suspend](https://github.com/sisingh1212/Docs/blob/master/suspecnd.JPG)
 
 
 
