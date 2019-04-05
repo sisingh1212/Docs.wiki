@@ -21,4 +21,6 @@ Because Amazon EC2 Auto Scaling attempts to launch new instances before terminat
 Launch template most part same as launch configuration; except:
 1. You can create versions of a template
 2. Use latest feature of EC2, like  T2 unlimited instances
+3. provision capacity across multiple instance types using both On-Demand Instances and Spot Instances to achieve the desired scale, performance, and cost.
 
+*Auto scaling group settings trumps whats mentioned in launch templates*
