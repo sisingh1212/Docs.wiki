@@ -9,7 +9,7 @@ Autoscaling components:
 ***
 Autoscaling lifecycle:[link](https://docs.aws.amazon.com/autoscaling/ec2/userguide/AutoScalingGroupLifecycle.html)  
 ![AS](https://github.com/sisingh1212/Docs/blob/master/AS_LS.JPG)  
-Life cycle hooks  -    You can add a lifecycle hook to your Auto Scaling group so that you can perform custom actions when instances launch or terminate.  
+Life cycle hooks  -    You can add a lifecycle hook (wait state default 1 hour)to your Auto Scaling group so that you can perform custom actions when instances launch or terminate.  
 You can put any instance that is in an InService state into a Standby state. This enables you to remove the instance from service, troubleshoot or make changes to it, and then put it back into service.  
 ***
 
