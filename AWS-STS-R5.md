@@ -158,4 +158,14 @@ When you activate a region for an account, you enable the STS endpoints in that 
 
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_request.html
 
+***
+
+|AssumeRole|AssumeRoleWithWebIdentity|AssumeRoleWithSAML|GetFederationToken|
+|-----------|-------------------------|-----------------|-------------------|
+|Cross-Account Delegation and Federation Through a Custom Identity Broker|Federation Through a Web-based Identity Provider|Federation Through an Enterprise Identity Provider Compatible with SAML 2.0|Federation Through a Custom Identity Broker|mmm|
+|The AssumeRole API operation is useful for allowing existing IAM users to access AWS resources that they don't already have access to, such as resources in another AWS account|The AssumeRoleWithWebIdentity API operation returns a set of temporary security credentials for federated users who are authenticated through a public identity provider|The GetFederationToken API operation returns a set of temporary security credentials for federated users. This API differs from AssumeRole in that the default expiration period is substantially longer (12 hours instead of one hour).||
+| It is also useful as a means to temporarily gain privileged access—for example, to provide multi-factor authentication (MFA). You must call this API using existing IAM user credentials.|||The GetFederationToken call returns temporary security credentials that consist of the security token, access key, secret key, and expiration. You can use GetFederationToken if you want to manage permissions inside your organization (for example, using the proxy application to assign permissions). To view a sample application that uses GetFederationToken|
+|Use the DurationSeconds parameter to specify the duration of the role session from 900 seconds (15 minutes) up to the maximum session duration setting for the role. | 900 seconds (15 minutes) up to the maximum session duration setting for the role.|900 seconds (15 minutes) up to the maximum session duration setting for the role|The resulting credentials are valid for the specified duration, between 900 seconds (15 minutes) to 129,600 seconds (36 hours).||
+| If you do not pass this parameter, the temporary credentials expire in one hour. |A call to AssumeRoleWithWebIdentity is not signed (encrypted)|This is an unsigned call|  
+||||
 
