@@ -100,3 +100,12 @@ https://digitalcloud.training/certification-training/aws-solutions-architect-ass
 
 ***
 If you stop an instance from Auto scaling group, it will not stop, rather it will get terminated; if you indeed want to stop an instance - detach it first and decrease the desired count  
+***
+U can temporarily remove the instance by putting it into standby mode
+U can detach the instance and decrease desired countin ASG  
+You can suspend and then resume one or more of the scaling processes for your Auto Scaling group. This can be useful for investigating a configuration problem or other issues with your web application and making changes to your application without invoking the scaling processes.  
+
+
+Amazon EC2 Auto Scaling can suspend processes for Auto Scaling groups that repeatedly fail to launch instances. This is known as an administrative suspension. It most commonly applies to Auto Scaling groups that have been trying to launch instances for over 24 hours but have not succeeded in launching any instances.   
+
+
