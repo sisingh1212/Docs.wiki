@@ -94,3 +94,7 @@ By default, basic monitoring is enabled when you create a launch template or whe
 During AZ rebalancing - instance is created first and then the impaired/unhealthy instances is terminated.  
 Unlike AZ rebalancing, termination of unhealthy instances happens first, then Auto Scaling attempts to launch new instances to replace terminated instances
 
+***
+
+https://digitalcloud.training/certification-training/aws-solutions-architect-associate/compute/aws-auto-scaling/
+
