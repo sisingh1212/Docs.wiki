@@ -48,5 +48,15 @@ It has flow logs instead of access logs
 
 ![](https://github.com/sisingh1212/Docs/blob/master/differents.png)
 
+***
+Elastic Load Balancing supports the following protocols:
+
+HTTP
+
+HTTPS (secure HTTP)
+
+TCP
+
+SSL (secure TCP)  
 
 
