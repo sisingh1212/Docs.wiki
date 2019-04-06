@@ -156,5 +156,6 @@ MUST read 0 assumerole and getfederationtoken difference
 ***
 When you activate a region for an account, you enable the STS endpoints in that region to issue temporary credentials for users and roles in that account when a request is made to an endpoint in the region. The credentials are still recognized and usable globally. It is not the account of the caller, but the account from which temporary credentials are requested that must activate the region.  
 
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_request.html
 
 
