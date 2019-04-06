@@ -90,5 +90,7 @@ Suspend or resume scaling processes:
 
 ***
 By default, basic monitoring is enabled when you create a launch template or when you use the AWS Management Console to create a launch configuration. Detailed monitoring is enabled by default when you create a launch configuration using the AWS CLI or an SDK.
-
+***
+During AZ rebalancing - instance is created first and then the impaired/unhealthy instances is terminated.  
+Unlike AZ rebalancing, termination of unhealthy instances happens first, then Auto Scaling attempts to launch new instances to replace terminated instances
 
