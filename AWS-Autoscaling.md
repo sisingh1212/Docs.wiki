@@ -108,4 +108,5 @@ You can suspend and then resume one or more of the scaling processes for your Au
 
 Amazon EC2 Auto Scaling can suspend processes for Auto Scaling groups that repeatedly fail to launch instances. This is known as an administrative suspension. It most commonly applies to Auto Scaling groups that have been trying to launch instances for over 24 hours but have not succeeded in launching any instances.   
 
-
+***
+Health status is either hwalthy or unhealthy; initially instance is cnoncidered healthy unless ASG deterined/declaes it unhealthy - heathchecks are done from - ELB, EC2 status checks and custom health check 
