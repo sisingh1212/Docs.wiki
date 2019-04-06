@@ -98,3 +98,5 @@ Unlike AZ rebalancing, termination of unhealthy instances happens first, then Au
 
 https://digitalcloud.training/certification-training/aws-solutions-architect-associate/compute/aws-auto-scaling/
 
+***
+If you stop an instance from Auto scaling group, it will not stop, rather it will get terminated; if you indeed want to stop an instance - detach it first and decrease the desired count  
