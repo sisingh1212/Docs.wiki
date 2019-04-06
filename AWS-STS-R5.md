@@ -150,6 +150,10 @@ AWS STS also supports sending requests to regional endpoints in addition to the 
 
 By default, the AWS Security Token Service (AWS STS) is available as a global service, and all AWS STS requests go to a single endpoint at https://sts.amazonaws.com.  
 
+***
+
+MUST read 0 assumerole and getfederationtoken difference
+***
 When you activate a region for an account, you enable the STS endpoints in that region to issue temporary credentials for users and roles in that account when a request is made to an endpoint in the region. The credentials are still recognized and usable globally. It is not the account of the caller, but the account from which temporary credentials are requested that must activate the region.  
 
 
