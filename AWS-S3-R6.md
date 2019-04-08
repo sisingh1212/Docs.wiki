@@ -79,7 +79,7 @@ S3 IA One zone - 11-99.5
 1. ACLs
 2. Torrent
 
-
+![SSE](https://github.com/sisingh1212/Docs/blob/master/SSE.JPG)
 Storage tiered classes  
 
 | Storage Tier  | Availaibily |Durability|Misc|
