@@ -479,7 +479,9 @@ VPC endpoints currently don't support cross-Region requests.
 Amazon ECR is a managed AWS Docker registry service. 
 
 Amazon ECS sends two types of events to CloudWatch Events: container instance events and task events.   
+***
 
+You can create a task IAM role for each task definition that needs permission to call AWS APIs. 
 
 
 
