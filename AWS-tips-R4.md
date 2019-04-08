@@ -460,4 +460,6 @@ However, because you can encrypt a copy of an unencrypted DB snapshot, you can e
 
 To copy an encrypted snapshot from one region to another, you must specify the KMS key identifier of the destination region.    
 ***
+The difference between fault tolerance and high availability is that a **fault tolerant environment has no service interruption** but a **significantly higher cost**, while a **highly available environment** has a **minimal service interruption**. Many sites are willing to absorb a small amount of downtime with high availability rather than pay the much higher cost of providing fault tolerance.
+***
 Section 16 udemy
