@@ -448,4 +448,12 @@ NLB:If you have instances in a peered VPC/on premise , you must register them wi
 For auto scaling grp need instance ID
 
 ***
+Amazon RDS also supports encrypting an **Oracle or SQL Server** DB instance with **Transparent Data Encryption (TDE)**. TDE can be used with encryption at rest, although using TDE and encryption at rest simultaneously might slightly affect the performance of your database. You must manage different keys for each encryption method. 
+
+To manage the keys used for encrypting and decrypting your Amazon RDS resources, you use the AWS Key Management Service (AWS KMS).   
+
+A Read Replica of an Amazon RDS encrypted instance is also encrypted using the same key as the master instance when both are in the same region. If the master and Read Replica are in different regions, you encrypt using the encryption key for that region.   
+
+
+***
 Section 16 udemy
