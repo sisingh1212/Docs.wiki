@@ -439,4 +439,8 @@ SQS FIFo has content based deduplication and grouping(only 1 worker is assigned)
 ***
 RDS Read replica - Applications must update the connection string to leverage read replica(3 strings)
 ***
+If an instance is  unhealthy, Autoscaling terminates the instance and launches a new instance; however, if ELB is also in the architecture- Auto scaling ensure sooth deregistering of instance , before terminating it (followed by launching of new instance).
+
+If connection draiing is enabled - ELB will wait for connections to drain out before making it Out Of service 
+***
 Section 16 udemy
