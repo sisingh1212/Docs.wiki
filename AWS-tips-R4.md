@@ -443,4 +443,9 @@ If an instance is  unhealthy, Autoscaling terminates the instance and launches a
 
 If connection draiing is enabled - ELB will wait for connections to drain out before making it Out Of service 
 ***
+NLB:If you have instances in a peered VPC/on premise , you must register them with your load balancer by IP address, not by instance ID
+
+For auto scaling grp need instance ID
+
+***
 Section 16 udemy
