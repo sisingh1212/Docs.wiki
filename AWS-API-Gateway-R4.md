@@ -165,4 +165,6 @@ CDK - Cloud development kit  https://www.youtube.com/watch?v=01ewawuL-IY
 
 ***
 
+To verify and confirm that the requests ging to the back end is coming from the API Gateway; you can use API Gateway to generate a SSL certificate and pass on the public key to backend 
+Unfortunately, ELB does not support validating the **client certificate** for you. You can implement SSL termination on your service and use the ELB in TCP mode (or use the newer NLB). You don't need the private key of the client certificate, you simply add the public key/cert to your trusted CA on the service so that the service only trusts the API GW client certificate.
 
