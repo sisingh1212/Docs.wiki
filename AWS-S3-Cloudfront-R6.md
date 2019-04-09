@@ -2,7 +2,7 @@ Read - http://jayendrapatil.com/aws-cloudfront/
 # CDN - Content delivery network is a system of **distributed servers (network)** that delivers webpages and other content to an user based on  the **geographic locations** of the users,  **the origin of the webpage and  a content delivery server.** . 
 
 * Edge location - This is the location where content will be cached
-* Origin - Origin of all files which CDN is going to distribute - S3 buck, EC@ iinstance, Elastic laod balancer or Route53  
+* Origin - Origin of all files which CDN is going to distribute - **SECHEL** - S3 buck, EC2 instance, Elastic laod balancer or Route53  
 * Distribution - Name of the CDN collection of edge locations. 
 Used for :
 1. Web distribution -  Typically used for websites
