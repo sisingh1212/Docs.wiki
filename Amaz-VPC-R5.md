@@ -680,3 +680,15 @@ Note that this design will generate additional data transfer charges for traffic
 
 ### VPC sharing
 VPC sharing allows customers to **share subnets** with **other AWS accounts** within the **same AWS Organization**. 
+***
+
+https://medium.com/tensult/aws-transit-gateway-1c7bb1ef702b
+
+https://medium.com/tensult/vpc-peering-26346a4c0b9c
+
+https://medium.com/tensult/transit-vpc-7301ac57240a
+
+
+Using peering connection you had to implement a full mesh topology with the AWS VPC’s to make communication between each other. In VPC Peering you can’t create or connect VPN connections with an on-premises network.
+
+In Transit VPC concept you need to launch an AWS Marketplace VPN Appliance to the EC2 instance and connect all the network (VPC’s and on-premises) to the VPN Appliance using the VPN connection. 
