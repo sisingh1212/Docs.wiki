@@ -3,6 +3,8 @@ FAQS: https://aws.amazon.com/api-gateway/faqs/
 YouTube: https://www.youtube.com/watch?v=9ElpSPXk-g8&list=LLClZ2UiQDiRqwDUhxu9QWlg  - Go through this while re-visioning.  
   
   ![GW](https://github.com/sisingh1212/Docs/blob/master/Gateway.png)
+
+https://digitalcloud.training/certification-training/aws-solutions-architect-associate/networking-and-content-delivery/amazon-api-gateway/   
 Amazon API Gateway can **execute AWS Lambda functions** in your account, start AWS Step Functions state machines, or call **HTTP endpoints hosted on AWS Elastic Beanstalk**, **Amazon EC2**, and **also non-AWS hosted HTTP based operations that are accessible via the public Internet**.  
 
 API Gateway also allows you to **specify a mapping template** to generate **static content to be returned**, helping you mock your APIs before the backend is ready. 
@@ -27,7 +29,8 @@ Amazon API Gateway tracks the number of requests per second. Any requests over t
 
 First. API Gateway checks against your AWS account limit. If the traffic is below the set account limit, API Gateway checks the limit you have set on a stage or method. If the traffic is below the stage limit, then API Gateway applies the usage plans limits you set on a per-API key basis.  
 
-Yes. You can add **caching to API calls by provisioning an API Gateway cache** and specifying its size in gigabytes. The **cache is provisioned for a specific stage** of your APIs. This improves performance and reduces the traffic sent to your back end. Cache settings allow you to control the way the cache key is built and the time-to-live (TTL) of the data stored for each method. API Gateway also exposes management APIs that help you invalidate the cache for each stage. Caching is available for REST APIs in API Gateway.  
+Yes. You can add **caching to API calls by provisioning an API Gateway cache** and specifying its size in gigabytes. The **cache is provisioned for a specific stage** of your APIs. This improves performance and reduces the traffic sent to your back end. Cache settings allow you to control the way the cache key is built and the time-to-live (TTL) of the data stored for each method.  
+  API Gateway also exposes management APIs that help you invalidate the cache for each stage. Caching is available for REST APIs in API Gateway.  
 
 Amazon API Gateway bills **per million API calls**, plus the **cost of data transfer out**, in gigabytes. If you choose to **provision a cache for your API, hourly rates apply**. For **WebSocket APIs**, API Gateway bills based on **messages sent and received and the number of minutes a client is connected to the API**.   
 
@@ -102,9 +105,9 @@ Scales continuously and processes mutil=ple build  concurrently.
 
 Launched with codepipleline and Jenkins integration. 
 
-### AWS codepipeline 
-Build CD pipeline 
-Model and visualize your  software release process. 
+### AWS code pipeline 
+Build a CD pipeline 
+Model and visualize your software release process. 
 
 Build test and deploys your code every time  there is code change 
 
