@@ -87,7 +87,8 @@ MPMA - RR
 
 
 # Redshift- Fast and powerful, fully managed, petabyte-scale data warehouse service in the cloud.
-Data warehousing databases use different type of architecture both from a db perspective and infrastructure layer.  
+https://www.allthingsdistributed.com/2013/02/amazon-redshift-resilience.html  
+ata warehousing databases use different type of architecture both from a db perspective and infrastructure layer.  
 **Single node** - 160 GB  
 **Multi node** -
 * Leader node - manages client connections and receives queries
