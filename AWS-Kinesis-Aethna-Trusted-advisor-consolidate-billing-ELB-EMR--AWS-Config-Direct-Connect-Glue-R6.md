@@ -472,6 +472,7 @@ All networking **traffic remains on the AWS global network backbone**, regardles
 
 You can create a **Direct Connect gateway in any public Region**. Use it to connect your **AWS Direct Connect connection over a private virtual interface** to VPCs in **YOUR ACCOUNT** that are located in different Regions. 
 
+![DC gateway](https://github.com/sisingh1212/Docs/blob/master/Direct%20connect%20gateway.png)
 Alternatively, you can create a **public virtual interface** for your AWS Direct Connect connection and then establish a **VPN connection** to your VPC in the remote Region
 
 Particularly for **enterprises that cannot use the public Internet to transfer data** for fear of compliance concerns, Direct Connect is a helpful workaround.
