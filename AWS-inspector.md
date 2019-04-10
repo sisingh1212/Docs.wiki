@@ -1,0 +1,1 @@
+https://tutorialsdojo.com/amazon-inspector/
