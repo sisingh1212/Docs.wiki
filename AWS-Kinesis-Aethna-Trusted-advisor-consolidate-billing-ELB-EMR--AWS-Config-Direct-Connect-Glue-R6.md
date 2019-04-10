@@ -481,6 +481,7 @@ WS Direct Connect can be used as a replacement for a VPN connection over the pub
 https://www.youtube.com/watch?v=LNYY3bMSiHM ALL THE CONNECTION OPTIONS EXPLAINED
 SITE TO SITE VPN   
 The hardware only VPN uses a hardware VPN device to connect the virtual private gateway on the AWS end to a customer VPN gateway on the customers end, via IPsec VPN tuneels.
+Viertual interface mein BGP dena hi padta hai == ASN on customer side
 
 If your servers are in a major data center but not in EC2, you might consider using **DirectConnect ports to get significantly higher bandwidth** (you pay per port). 
 S3 Transfer Acceleration to get data into AWS faster simply by changing your API endpoints. 
