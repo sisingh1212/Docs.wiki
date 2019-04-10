@@ -543,6 +543,10 @@ you cannot access gateway vpc endpoints using direct connect gatway, however it 
   
 Public virtual interface - allows connectivity of aws public services to direct connect across all aws regions.
  
+Direct connect - Is used to connect in premise Data center to you r VPC using private virtual interface and YOURS as well as Public regions/resources using Public Virtual Interface.
+
+
+Direct connect gateway on the other hand connects your direct connect  connection  over a Private  VIFs VPC as well as VPCs in other regions using  Private Virtual Interface(no use of public virtual interface)
 
 
 ***
