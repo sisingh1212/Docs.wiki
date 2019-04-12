@@ -1,5 +1,6 @@
 ### SQS
-Amazon SNS/Lambda isn't currently compatible with FIFO queues.
+Amazon SNS/Lambda isn't currently compatible with FIFO queues.   
+https://www.youtube.com/watch?v=UesxWuZMZqI
 
 *** 
 When you subscribe an Amazon SQS queue to an Amazon SNS topic, Amazon SNS uses HTTPS to forward messages to Amazon SQS.   
