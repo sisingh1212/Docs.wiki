@@ -128,9 +128,10 @@ the volume of data transferred out, measured in GB, from the Amazon CloudFront e
 
 
  
-
+***
+When you want to deliver content to customer using your own domain and your own certificate:  
 Dedicated IP Custom SSL certificates associated with a CloudFront distribution.
-
+SNI Custom SSL Certificate
 
 ***
 
