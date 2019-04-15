@@ -97,3 +97,4 @@ You need complex data types, such as strings, hashes, lists, sets, sorted sets, 
 sort or rank in-memory datasets.
  use Redis streams, a log data structure that allows producers to append new items in real time and also allows consumers to consume messages either in a blocking or non-blocking fashion.  
 
+Read didgitalcloud training notes for revision
