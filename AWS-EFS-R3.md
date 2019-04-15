@@ -58,3 +58,6 @@ Automated lifecycle management
 *  Control administrative access 
 *  Encrypt data at rest(using KMS) and in transit (SSl or improved TLS)
 
+***
+
+When using EFS with on prem server , the server should be linux
