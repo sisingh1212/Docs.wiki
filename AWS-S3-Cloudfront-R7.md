@@ -234,3 +234,6 @@ Amazon S3 and some HTTP servers do not process cookies. Do not configure CloudFr
 The CloudFront **geo restriction** (blacklist or whitelist) feature lets you control distribution of your content at **the country leve**l for all files that you're distributing with a given web distribution. If you have geographic restrictions on where your content can be distributed and the restrictions don't follow country boundaries, or if you want to limit access to only some of the files that you're distributing through CloudFront, you can combine CloudFront with a **third-party geolocation** service. This can allow you to control access to your content based not only on country but also based on city, zip or postal code, or even latitude and longitude.
 ***
 ![domain](https://github.com/sisingh1212/Docs/blob/master/domains.png)
+
+***
+Good one - basics - https://www.youtube.com/watch?v=AAq-DDbFiIE
