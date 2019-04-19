@@ -464,4 +464,8 @@ The difference between fault tolerance and high availability is that a **fault t
 ***
 Because CloudWatch Logs has an event size limitation of 256 KB, 
 ***
+Alias record:
+1. Cloudfront - name of alias record must be same to name of cloud front alernate domain name
+2. S3 bucket - name of alias record must be same as name of S3 bucket (should be configure as statis website hosting bucket )  
+***
 Section 16 udemy
