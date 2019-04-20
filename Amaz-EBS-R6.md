@@ -294,4 +294,6 @@ To preserve the root volume when an instance is terminated, change the DeleteOnT
 Change delete of termination while launching an instance using CLI or COnsole; however fto hange this attribute for running instance you need to use CLI   
 ou can use the following modify-instance-attribute AWS CLI command to update the block device mapping of a running instance. Note that you do not need to stop the instance before changing this attribute.    
 
-   
+  ***
+
+Instanceinitiatedshutdownbehaviour - can be change for stopped as well as runing instance 
