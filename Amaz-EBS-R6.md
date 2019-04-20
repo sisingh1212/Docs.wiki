@@ -291,4 +291,6 @@ y default, the DeleteOnTermination attribute for the root volume of an instance 
 
 To preserve the root volume when an instance is terminated, change the DeleteOnTermination attribute for the root volume to false.  
 
+Change delete of termination while launching an instance using CLI or COnsole; however fto hange this attribute for running instance you need to use CLI   
+
    
