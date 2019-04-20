@@ -284,4 +284,4 @@ New EBS volumes receive their maximum performance the moment that they are avail
 
 Changing properties of stopped instance:
 1. Using management console you can change - Instance Types, EBS optimized attributes and User data  
-2. Cant use management console to change - Kernel, RAM and DoT - delete on termination    
+2. Cant use management console to change - Kernel, RAM disk and DoT - delete on termination    
