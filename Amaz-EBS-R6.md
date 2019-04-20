@@ -279,3 +279,9 @@ You can also use Amazon EMR to analyze and work with public data sets.
 ***
 
 New EBS volumes receive their maximum performance the moment that they are available and do not require initialization (formerly known as pre-warming). However, storage blocks on volumes that were restored from snapshots must be initialized (pulled down from Amazon S3 and written to the volume) before you can access the block. This preliminary action takes time and can cause a significant increase in the latency of an I/O operation the first time each block is accessed. Performance is restored after the data is accessed once. 
+
+***
+
+Changing properties of stopped instance:
+1. Using management console you can change - Instance Types, EBS optimized attributes and User data  
+2. Cant use management console to change - Kernel, RAM and DoT - delete on termination    
