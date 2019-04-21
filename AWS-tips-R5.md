@@ -476,4 +476,6 @@ Networking issues between agent and ECS
 Host issues or docker daemon not running
 Lacks IAM permission to connect to ECS endpoint  
 ***
+ECS log collector - docker logs + ECS container agent logs
+***
 Section 16 udemy
