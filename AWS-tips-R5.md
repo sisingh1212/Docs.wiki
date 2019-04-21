@@ -470,6 +470,10 @@ Alias record:
 
 Create an alias resource record set. With an alias resource record set, you don't pay for Route 53 queries.   
 
-
+***
+ECS COntainer agent disconnected:
+Networking issues between agent and ECS  
+Host issues or docker daemon not running
+Lacks IAM permission to connect to ECS endpoint  
 ***
 Section 16 udemy
