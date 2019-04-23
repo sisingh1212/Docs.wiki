@@ -65,7 +65,7 @@ cooldown only used with simple scaling policy
 When you manually scale your Auto Scaling group, the default is not to wait for the cooldown period, but you can override the default and honor the cooldown period. If an instance becomes unhealthy, the Auto Scaling group does not wait for the cooldown period to complete before replacing the unhealthy instance.   
 ***
 To specify which instances to terminate first during scale in, configure a termination policy for the Auto Scaling group.
-You can also optionally use **instance protection** to prevent specific instances from being terminated during automatic scale in. For instances in an Auto Scaling group, use Amazon EC2 Auto Scaling features to protect an instance if a scale in occurs instead of Amazon EC2 termination protection.  
+You can also optionally use **instance protection/termination protection** to prevent specific instances from being terminated during automatic scale in. For instances in an Auto Scaling group, use Amazon EC2 Auto Scaling features to protect an instance if a scale in occurs instead of Amazon EC2 termination protection.  
 
 Default termination policy:  
 * AZ with most instances and at least an instance with that is not protected from scale in 
