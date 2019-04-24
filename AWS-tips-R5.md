@@ -478,4 +478,8 @@ Lacks IAM permission to connect to ECS endpoint
 ***
 ECS log collector - docker logs + ECS container agent logs
 ***
+Reserved - POP -IT T2 -   
+Modify - NISA - Networking, instance size, AZ  
+Convertible - F-OS-t- Family, OS(platform), Tenancy  
+***
 Section 16 udemy
