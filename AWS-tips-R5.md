@@ -482,15 +482,22 @@ Reserved - POP -IT T2 -
 Modify - NISA - Networking, instance size, AZ  
 Convertible - F-OS-t- Family, OS(platform), Tenancy  
 ***
-You **cannot directly** share an AMI that contains a snapshot of an **encrypted volume**. You can share your **encrypted snapshots** with other AWS accounts. This enables the other account to copy the snapshots to other regions, re-encrypt the snapshots, and create AMIs using the encrypted snapshots.
-Encrypted or product id AMIs
+Sharing is only in one region, if you want to share in other regio , first copy the AMI in another region.
+You **cannot directly** share an AMI that contains a snapshot of an **encrypted volume**. You can share your **encrypted snapshots** with other AWS accounts. This enables the other account to copy the snapshots to other regions, re-encrypt the snapshots, and create AMIs using the encrypted snapshots.  
+
+Encrypted or product id AMIs - If an AMI has a product code, or contains a snapshot of an encrypted volume, you can't make it public. You must share the AMI with only specific AWS accounts.  
+
 Copying a source AMI results in an identical but distinct target AMI with its own unique identifier. In the case of an Amazon EBS-backed AMI, each of its backing snapshots is, by default, copied to an identical but distinct target snapshot. (The one exception is when you choose to encrypt the snapshot.) You can change or deregister the source AMI with no effect on the target AMI. The reverse is also true.
 
 There are no charges for copying an AMI. However, standard storage and data transfer rates apply.
 
-AWS does not copy launch permissions, user-defined tags, or Amazon S3 bucket permissions from the source AMI to the new AMI. After the copy operation is complete, you can apply launch permissions, user-defined tags, and Amazon S3 bucket permissions to the new AMI.  
+AWS does not copy **launch permissions**, **user-defined tags**, or **Amazon S3 bucket permissions** from the source AMI to the new AMI. After the copy operation is complete, you can apply launch permissions, user-defined tags, and Amazon S3 bucket permissions to the new AMI.  
 
+### Copying  AMI: - The owner must have  given read permission on the storage  that backs the AMI 
 
+Copying encrypted AMI - Cant copy encrypted AMI, instead if  underlying snapshot and encrypted keys are shared , u can  copy the snapshot while  re-encryting the snapshot with yr own key , u can later register it with your own AMMI
+
+Copying AMIs with billing product - Cant copy like normal APIs- you have to Launch EC2 instance in your account  using shared AMI create AMI form this instance 
 ***
 
 
