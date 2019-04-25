@@ -499,6 +499,6 @@ Copying encrypted AMI - Cant copy encrypted AMI, instead if  underlying snapshot
 
 Copying AMIs with billing product - Cant copy like normal APIs- you have to Launch EC2 instance in your account  using shared AMI create AMI form this instance 
 ***
-
-
+When you use **server-side encryption**, Amazon **S3 encrypts an object before saving it to disk** in its data centers and **decrypts it when you download the objects**. For more information about protecting data using server-side encryption and encryption key management   
+***
 Section 16 udemy
