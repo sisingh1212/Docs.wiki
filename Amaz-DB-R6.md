@@ -82,7 +82,8 @@ RR allows you to have read only copy of your prod DB. Achived by **asynchrounous
 * You can create read replicas of multi-AZ source dbs 
 * RR can be promoted to be their own DBs- this breaks replication.
 * RR ccan be set in another region.  
-* RR  not supported for Oracle and MS SQL
+* RR  not supported for  MS SQL nd aurora
+* RR of RR not supported for oracle, mssql, postgres and aurora
 MPMA - RR  
 
 
