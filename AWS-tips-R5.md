@@ -501,5 +501,6 @@ Copying AMIs with billing product - Cant copy like normal APIs- you have to Laun
 ***
 **Amazon S3 default encryption**   
 When you use **server-side encryption**, Amazon **S3 encrypts an object before saving it to disk** in its data centers and **decrypts it when you download the objects**. For more information about protecting data using server-side encryption and encryption key management   
+(earlier we used to have bucket policy in place to reject any storage request which does not have aencyption inforamtion)
 ***
 Section 16 udemy
