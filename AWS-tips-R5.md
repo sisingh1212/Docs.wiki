@@ -503,4 +503,15 @@ Copying AMIs with billing product - Cant copy like normal APIs- you have to Laun
 When you use **server-side encryption**, Amazon **S3 encrypts an object before saving it to disk** in its data centers and **decrypts it when you download the objects**. For more information about protecting data using server-side encryption and encryption key management   
 (earlier we used to have bucket policy in place to reject any storage request which does not have aencyption inforamtion)
 ***
+Kinesis:
+**ProvisionedThroughputExceeded Exceptions**
+• Happens when sending more data (exceeding MB/s or TPS for any shard)
+• Make sure you don’t have a hot shard (such as your partition key is bad and too
+much data goes to that partition)
+
+• Solution:
+• Retries with backoff
+• Increase shards (scaling)
+• Ensure your partition key is a good one
+***
 Section 16 udemy
