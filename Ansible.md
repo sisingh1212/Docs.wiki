@@ -9,6 +9,11 @@ web ansible_host=IP/FQDN
 IP/FQDN
 IP/FQDN
 
+# Inventory parameters  
+ansible_connection
+ansible_port
+ansible_user
+ansible_ssh_pass 
 # to ckeck all hosts are reachable:
 ansible -m ping all
 
