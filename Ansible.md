@@ -1,13 +1,19 @@
 ### Create inventory
-/etc/ansible/hosts  
+/etc/ansible/hosts   
+Example of host entry - vm1 ansible_host=hostmyvm1.hgtp.hfcbd.com ansible_user=root   
+
+***
+
 * You can enter one server 
 IP/FQDN
-* You can create an alias
-web ansible_host=IP/FQDN
+* You can create an alias  
+web ansible_host=IP/FQDN  
 * You can create a group
-[webserver]
-IP/FQDN
-IP/FQDN
+[webserver]  
+IP/FQDN  
+IP/FQDN  
+
+***
 
 # Inventory parameters  
 ansible_connection
@@ -20,4 +26,5 @@ ansible -m ping all
 # Create any runbook with extension .yml and run
 vi apache.yml
 ansible-playbook apache.yml
+ansible-playbook yaml_command.yml
 
