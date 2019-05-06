@@ -20,11 +20,26 @@ ansible_connection
 ansible_port
 ansible_user
 ansible_ssh_pass 
-# to ckeck all hosts are reachable:
+***
+### to ckeck all hosts are reachable:
 ansible -m ping all
 
-# Create any runbook with extension .yml and run
+### Create any runbook with extension .yml and run
 vi apache.yml
 ansible-playbook apache.yml
 ansible-playbook yaml_command.yml
+
+***
+[reference](http://www.mydailytutorials.com/introduction-shell-command-module-ansible/)
+### Modules example:
+- name: Executing a Command Using Shell Module 
+  shell: ls -lrt > temp.txt  
+
+- hosts: loc
+  tasks:
+  - name: Ansible Shell chdir and executable parameters 
+    shell: ls -lrt > temp.txt 
+    args:
+      chdir: /root/ansible/shell_chdir_example 
+      executable: /bin/bash
 
