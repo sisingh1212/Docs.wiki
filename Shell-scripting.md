@@ -1,0 +1,1 @@
+* Executing funtion with return value returns the value if you run $?
