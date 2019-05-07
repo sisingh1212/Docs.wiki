@@ -1,2 +1,2 @@
 * Executing funtion with return value returns the value if you run $?
-*  Loading contents of  a file as variables use = . filename
+*  Loading contents of  a file as variables use = . filename - Very very usefule if you have a test file say -  file.txt containing variables like - version =9, name = filename , class=8 and you want to load its contents in a shell script pass the file name as parameter say $1 and in shell script write down - . $1 - all the variables will be set during the execution of the script.   
