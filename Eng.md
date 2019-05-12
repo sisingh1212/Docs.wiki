@@ -48,5 +48,7 @@ u are going to give us some samples, arent u
 theres more infomation on website inste there  
 thes session runs for 2 hours doesnt it   
 your not going to the conference , are you   
+***
+Pure speculation, but perhaps an adoption or surrogate situation that had unpredictable timing
 
 
