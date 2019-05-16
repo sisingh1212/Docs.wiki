@@ -36,6 +36,8 @@ The server where contianers(workloads) are deployed is called worker node. Minio
 ### Kubelet - 
 It is reposnsible for whats running on an indivdidual node.. Woks as a process supervisor, but more focused on running containers.- It has one job, given a set of containers to run , make sure thay all ar erunning.
 
+### Kubernetes objects   
+Single unit that  exists in  the cluster  and include  deployments, replica sets,  services,  pods and much more.
 
 
 ***
