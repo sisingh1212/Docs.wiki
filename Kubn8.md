@@ -1,7 +1,8 @@
  K8s, is a system for automating deployment, scaling and management of containerized applications.
 
 Links:  
-https://medium.freecodecamp.org/learn-kubernetes-in-under-3-hours-a-detailed-guide-to-orchestrating-containers-114ff420e882  
+https://medium.freecodecamp.org/learn-kubernetes-in-under-3-hours-a-detailed-guide-to-orchestrating-containers-114ff420e882 
+ [Link2](https://blog.sourcerer.io/a-kubernetes-quick-start-for-people-who-know-just-enough-about-docker-to-get-by-71c5933b4633)
 
 
 Kubernetes is open source system for automating deployments, scaling,  and management of containerrized applications
@@ -69,12 +70,12 @@ launch
 `kubectl create --namespace=test -f https://raw.githubusercontent.com/mhausenblas/kbe/master/specs/ns/pod.yaml`
 
 
-PODs are collection of containers sharing network and namespaces and is basic unit of kubernetes.
 
-### PODs
+
+### PODs  - PODs are collection of one or more containers sharing network(storage and specification on how to run containers) and namespaces and is basic unit of kubernetes.  
 `kubectl get pods`
 
-
+### Replicasets - give pods a label and  control their replication
 ### Labels 
 
 Labels are a mechanism you use to organize Kubernetes objects
