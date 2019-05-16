@@ -19,7 +19,7 @@ Architecture:
 ### Kubernetes Master: 
 Main controlling unit. It runs multiple components to manage cluster wide workload and directs communication across system.
 
-### Etcd
+### Etcd - Global configuration store  
  - Data store, Configuration representing the overall state of the cluster at any point of time is stored in etcd.
 
 ### API server:
