@@ -1,3 +1,9 @@
+ K8s, is a system for automating deployment, scaling and management of containerized applications.
+
+Links:  
+https://medium.freecodecamp.org/learn-kubernetes-in-under-3-hours-a-detailed-guide-to-orchestrating-containers-114ff420e882  
+
+
 Kubernetes is open source system for automating deployments, scaling,  and management of containerrized applications
 
 Groups containers that make up an appllication into  logical units,  for easy management and discovery
